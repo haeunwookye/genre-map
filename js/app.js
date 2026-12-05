@@ -1,0 +1,294 @@
+/* Genre Map — 데이터는 data/genres.json, data/artists.json 에서 불러옵니다. */
+
+const state = {
+  root: null,          // 장르 트리 (원본)
+  genres: new Map(),   // id → { id, name, desc, parent, children }
+  artists: [],
+  artistById: new Map(),
+};
+
+const app = document.getElementById("app");
+const regionNames = new Intl.DisplayNames(["ko"], { type: "region" });
+
+/* ---------- 유틸 ---------- */
+const esc = (s) =>
+  String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+
+function flag(code) {
+  if (!code || code.length !== 2) return "";
+  return String.fromCodePoint(...[...code.toUpperCase()].map((c) => 0x1f1e6 + c.charCodeAt(0) - 65));
+}
+function countryName(code) {
+  if (!code) return "";
+  try { return regionNames.of(code.toUpperCase()); } catch { return code; }
+}
+const decadeOf = (y) => (y ? Math.floor(y / 10) * 10 : null);
+
+/* 장르 id와 그 하위 장르 id 전부 */
+function descendantIds(id) {
+  const out = [];
+  (function walk(g) {
+    out.push(g.id);
+    (g.children || []).forEach(walk);
+  })(state.genres.get(id));
+  return out;
+}
+function genrePath(id) {
+  const path = [];
+  let g = state.genres.get(id);
+  while (g) { path.unshift(g); g = g.parent; }
+  return path;
+}
+function artistsIn(id, includeSub = true) {
+  const ids = new Set(includeSub ? descendantIds(id) : [id]);
+  return state.artists.filter((a) => (a.genres || []).some((g) => ids.has(g)));
+}
+
+/* 링크가 비어 있으면 각 사이트 검색 결과로 연결 */
+const LINK_SITES = [
+  { key: "spotify", label: "Spotify", search: (n) => `https://open.spotify.com/search/${encodeURIComponent(n)}` },
+  { key: "rym", label: "Rate Your Music", search: (n) => `https://rateyourmusic.com/search?searchterm=${encodeURIComponent(n)}&searchtype=a` },
+  { key: "wikipedia", label: "Wikipedia", search: (n) => `https://en.wikipedia.org/w/index.php?search=${encodeURIComponent(n)}` },
+  { key: "youtube", label: "YouTube", search: (n) => `https://www.youtube.com/results?search_query=${encodeURIComponent(n)}` },
+];
+
+/* ---------- 데이터 로드 ---------- */
+async function load() {
+  const [genres, artists] = await Promise.all([
+    fetch("data/genres.json").then((r) => r.json()),
+    fetch("data/artists.json").then((r) => r.json()),
+  ]);
+  state.root = genres;
+  (function index(g, parent) {
+    const node = { ...g, parent };
+    state.genres.set(g.id, node);
+    node.children = (g.children || []).map((c) => index(c, node));
+    return node;
+  })(genres, null);
+
+  state.artists = artists;
+  artists.forEach((a) => {
+    state.artistById.set(a.id, a);
+    (a.genres || []).forEach((g) => {
+      if (!state.genres.has(g)) console.warn(`[genre-map] ${a.name}: 장르 id "${g}" 가 genres.json 에 없습니다`);
+    });
+  });
+}
+
+/* ---------- 라우터 ---------- */
+function route() {
+  const parts = location.hash.replace(/^#\/?/, "").split("/").map(decodeURIComponent);
+  document.querySelectorAll("[data-nav]").forEach((a) => a.classList.remove("active"));
+  window.scrollTo(0, 0);
+
+  if (parts[0] === "genre" && state.genres.has(parts[1])) return renderGenre(parts[1]);
+  if (parts[0] === "artist" && state.artistById.has(parts[1])) return renderArtist(parts[1]);
+  if (parts[0] === "map") return renderMap();
+  return renderHome();
+}
+const setNav = (k) => document.querySelector(`[data-nav="${k}"]`)?.classList.add("active");
+
+/* ---------- 홈: 장르 트리 ---------- */
+function renderHome() {
+  setNav("home");
+  app.innerHTML = `
+    <h1>장르 트리</h1>
+    <p class="lead">장르 이름을 누르면 해당 장르의 아티스트로 이동해요. 점을 누르면 가지를 접고 펼 수 있어요.</p>
+    <div class="tree-wrap">
+      <div class="tree-tools">
+        <button class="btn" id="expand-all">모두 펼치기</button>
+        <button class="btn" id="fit">화면에 맞추기</button>
+      </div>
+      <svg id="tree"></svg>
+      <div class="tree-hint">드래그로 이동 · 스크롤로 확대/축소</div>
+    </div>`;
+
+  const svg = d3.select("#tree");
+  const g = svg.append("g");
+  const linkLayer = g.append("g");
+  const nodeLayer = g.append("g");
+
+  const zoom = d3.zoom().scaleExtent([0.3, 2.5]).on("zoom", (e) => g.attr("transform", e.transform));
+  svg.call(zoom).on("dblclick.zoom", null);
+
+  const root = d3.hierarchy(state.root);
+  root.each((d) => { d.count = artistsIn(d.data.id).length; });
+
+  const DX = 34, DY = 210;
+  const layout = d3.tree().nodeSize([DX, DY]);
+
+  function update() {
+    layout(root);
+    const nodes = root.descendants();
+    const links = root.links();
+
+    linkLayer.selectAll("path")
+      .data(links, (d) => d.target.data.id)
+      .join("path")
+      .attr("class", "link")
+      .attr("d", d3.linkHorizontal().x((d) => d.y).y((d) => d.x));
+
+    const node = nodeLayer.selectAll("g.node")
+      .data(nodes, (d) => d.data.id)
+      .join((enter) => {
+        const n = enter.append("g");
+        n.append("circle").attr("r", 6).on("click", (e, d) => {
+          e.stopPropagation();
+          if (d.children) { d._children = d.children; d.children = null; }
+          else if (d._children) { d.children = d._children; d._children = null; }
+          update();
+        });
+        const t = n.append("text").attr("dy", "0.32em").attr("x", 12)
+          .on("click", (e, d) => { location.hash = `#/genre/${d.data.id}`; });
+        t.append("tspan").attr("class", "label");
+        t.append("tspan").attr("class", "count").attr("dx", 6);
+        return n;
+      });
+
+    node
+      .attr("class", (d) => `node${d._children ? " collapsed" : ""}${!d.children && !d._children ? " leaf" : ""}`)
+      .attr("transform", (d) => `translate(${d.y},${d.x})`);
+    node.select(".label").text((d) => d.data.name);
+    node.select(".count").text((d) => (d.count ? d.count : ""));
+  }
+
+  function fit() {
+    const box = g.node().getBBox();
+    const { width, height } = svg.node().getBoundingClientRect();
+    const k = Math.min(1.4, 0.9 * Math.min(width / box.width, height / box.height));
+    const tx = width / 2 - k * (box.x + box.width / 2);
+    const ty = height / 2 - k * (box.y + box.height / 2);
+    svg.transition().duration(400).call(zoom.transform, d3.zoomIdentity.translate(tx, ty).scale(k));
+  }
+
+  document.getElementById("expand-all").onclick = () => {
+    root.each((d) => { if (d._children) { d.children = d._children; d._children = null; } });
+    update(); fit();
+  };
+  document.getElementById("fit").onclick = fit;
+
+  update();
+  fit();
+}
+
+/* ---------- 장르 페이지 ---------- */
+function renderGenre(id) {
+  const genre = state.genres.get(id);
+  const path = genrePath(id);
+  const crumbs = [`<a href="#/">장르 트리</a>`]
+    .concat(path.map((g) => `<a href="#/genre/${g.id}">${esc(g.name)}</a>`))
+    .join(`<span class="sep">›</span>`);
+
+  const pool = artistsIn(id, true);
+  const decades = [...new Set(pool.map((a) => decadeOf(a.debut)).filter(Boolean))].sort();
+  const countries = [...new Set(pool.map((a) => a.country).filter(Boolean))]
+    .sort((a, b) => countryName(a).localeCompare(countryName(b), "ko"));
+
+  app.innerHTML = `
+    <div class="crumbs">${crumbs}</div>
+    <h1>${esc(genre.name)}</h1>
+    ${genre.desc ? `<p class="lead">${esc(genre.desc)}</p>` : ""}
+    ${genre.children.length ? `
+      <div class="chips" style="margin-bottom:18px">
+        ${genre.children.map((c) => `<a class="chip" href="#/genre/${c.id}">${esc(c.name)} <span style="color:var(--muted)">${artistsIn(c.id).length || ""}</span></a>`).join("")}
+      </div>` : ""}
+    <div class="filters">
+      <label>데뷔 연대
+        <select id="f-decade"><option value="">전체</option>${decades.map((d) => `<option value="${d}">${d}년대</option>`).join("")}</select>
+      </label>
+      <label>나라
+        <select id="f-country"><option value="">전체</option>${countries.map((c) => `<option value="${c}">${flag(c)} ${esc(countryName(c))}</option>`).join("")}</select>
+      </label>
+      <label>정렬
+        <select id="f-sort"><option value="debut">데뷔 연도순</option><option value="name">이름순</option></select>
+      </label>
+      ${genre.children.length ? `<label><input type="checkbox" id="f-sub" checked> 하위 장르 포함</label>` : ""}
+      <span class="result-count" id="count"></span>
+    </div>
+    <div class="grid" id="list"></div>`;
+
+  const $ = (s) => document.getElementById(s);
+  function draw() {
+    const includeSub = $("f-sub") ? $("f-sub").checked : true;
+    const dec = $("f-decade").value;
+    const cty = $("f-country").value;
+    let list = artistsIn(id, includeSub)
+      .filter((a) => !dec || decadeOf(a.debut) === +dec)
+      .filter((a) => !cty || a.country === cty);
+    list.sort($("f-sort").value === "name"
+      ? (a, b) => a.name.localeCompare(b.name)
+      : (a, b) => (a.debut || 9999) - (b.debut || 9999));
+
+    $("count").textContent = `${list.length}팀`;
+    $("list").innerHTML = list.length
+      ? list.map(artistCard).join("")
+      : `<p class="empty">아직 등록된 아티스트가 없어요. data/artists.json 에 추가해 주세요.</p>`;
+  }
+  ["f-decade", "f-country", "f-sort", "f-sub"].forEach((s) => $(s)?.addEventListener("change", draw));
+  draw();
+}
+
+function artistCard(a) {
+  const tags = (a.genres || []).map((g) => state.genres.get(g)?.name || g).join(" · ");
+  return `
+    <a class="card" href="#/artist/${a.id}">
+      <div class="name">${esc(a.name)}</div>
+      <div class="meta">${flag(a.country)} ${esc(countryName(a.country))}${a.debut ? ` · ${a.debut}` : ""}</div>
+      <div class="tag">${esc(tags)}</div>
+    </a>`;
+}
+
+/* ---------- 아티스트 페이지 ---------- */
+function renderArtist(id) {
+  const a = state.artistById.get(id);
+  const main = a.genres?.[0];
+  const crumbs = [`<a href="#/">장르 트리</a>`]
+    .concat(main ? genrePath(main).map((g) => `<a href="#/genre/${g.id}">${esc(g.name)}</a>`) : [])
+    .join(`<span class="sep">›</span>`);
+
+  const related = main
+    ? artistsIn(main, false).filter((x) => x.id !== a.id).slice(0, 8)
+    : [];
+
+  const links = LINK_SITES.map((s) => {
+    const url = a.links?.[s.key];
+    return `<a class="btn" href="${esc(url || s.search(a.name))}" target="_blank" rel="noopener">
+      ${s.label}${url ? "" : ` <span class="sub">검색</span>`} ↗</a>`;
+  }).join("");
+
+  app.innerHTML = `
+    <div class="crumbs">${crumbs}</div>
+    <section class="artist-head">
+      <h1>${esc(a.name)}</h1>
+      <dl class="facts">
+        <div><dt>나라</dt><dd>${a.country ? `${flag(a.country)} ${esc(countryName(a.country))}` : "-"}</dd></div>
+        <div><dt>데뷔</dt><dd>${a.debut || "-"}</dd></div>
+        <div><dt>장르</dt><dd class="chips">${(a.genres || []).map((g) =>
+          `<a class="chip" href="#/genre/${g}">${esc(state.genres.get(g)?.name || g)}</a>`).join("")}</dd></div>
+      </dl>
+      ${a.summary ? `<p class="summary">${esc(a.summary)}</p>` : ""}
+    </section>
+
+    <h2>더 알아보기</h2>
+    <div class="links">${links}</div>
+
+    ${related.length ? `
+      <h2>같은 장르의 아티스트</h2>
+      <div class="grid">${related.map(artistCard).join("")}</div>` : ""}`;
+}
+
+/* ---------- 세계지도 (다음 단계) ---------- */
+function renderMap() {
+  setNav("map");
+  app.innerHTML = `
+    <h1>세계지도</h1>
+    <div class="placeholder">다음 단계에서 만들 화면이에요. 나라별 아티스트가 지도 위에 표시됩니다.</div>`;
+}
+
+/* ---------- 시작 ---------- */
+load()
+  .then(() => { window.addEventListener("hashchange", route); route(); })
+  .catch((err) => {
+    console.error(err);
+    app.innerHTML = `<p class="empty">데이터를 불러오지 못했어요. JSON 문법(쉼표, 따옴표)을 확인해 주세요.<br><code>${esc(err.message)}</code></p>`;
+  });

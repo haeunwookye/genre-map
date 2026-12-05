@@ -1,0 +1,16 @@
+[
+  {
+    "id": "example-band",
+    "name": "Example Band",
+    "genres": ["shoegaze"],
+    "country": "KR",
+    "debut": 2001,
+    "summary": "양식 예시입니다. 실제 아티스트를 채우면서 이 항목은 지워 주세요.",
+    "links": {
+      "spotify": "",
+      "rym": "",
+      "wikipedia": "",
+      "youtube": ""
+    }
+  }
+]
