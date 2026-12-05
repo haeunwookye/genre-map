@@ -95,6 +95,11 @@
           "id": "hardcore-punk",
           "name": "Hardcore Punk",
           "desc": ""
+        },
+        {
+          "id": "post-punk",
+          "name": "Post Punk",
+          "desc": ""
         }
       ]
     }
