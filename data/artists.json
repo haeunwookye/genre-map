@@ -52,5 +52,23 @@
       "wikipedia": "https://en.wikipedia.org/wiki/Rage_Against_the_Machine",
       "youtube": "https://www.youtube.com/@rageagainstthemachineofficial/videos"
     }
+  },
+  {
+    "id": "van-halen",
+    "name": "Van halen",
+    "genres": [
+      "hard-rock",
+      "heavy-metal"
+    ],
+    "country": "US",
+    "debut": 1975,
+    "image": "",
+    "summary": "멤버\nEddie Van Halen (리드 기타)\nMichael Anthony (베이스 기타)\nDavid Lee Roth (보컬) (6집 1984까지, 해체 직전)\nAlex Van Halen (드럼)\nSammy Hager (보컬) (1985~2007)",
+    "links": {
+      "spotify": "https://open.spotify.com/intl-ko/artist/2cnMpRsOVqtPMfq7YiFE6K",
+      "rym": "https://rateyourmusic.com/artist/van-halen",
+      "wikipedia": "https://en.wikipedia.org/wiki/Van_Halen",
+      "youtube": "https://www.youtube.com/@VanHalen/videos"
+    }
   }
 ]
