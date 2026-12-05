@@ -82,7 +82,14 @@
         {
           "id": "alternative-metal",
           "name": "Alternative Metal",
-          "desc": ""
+          "desc": "",
+          "children": [
+            {
+              "id": "rap-metal",
+              "name": "Rap Metal",
+              "desc": ""
+            }
+          ]
         }
       ]
     },
