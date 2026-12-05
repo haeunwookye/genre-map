@@ -178,7 +178,7 @@ function renderTokenSetup() {
         <li><a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">GitHub 토큰 만들기 페이지 ↗</a>를 열어요.</li>
         <li><b>Token name</b>은 아무거나(예: genre-map 편집), <b>Expiration</b>은 원하는 기간으로 정해요.</li>
         <li><b>Repository access</b> → <b>Only select repositories</b> → <code>genre-map</code> 하나만 골라요.</li>
-        <li><b>Permissions</b> → Repository permissions → <b>Contents</b>를 <b>Read and write</b>로 바꿔요.</li>
+        <li><b>Permissions</b>에서 <b>+ Add permissions</b> → <b>Contents</b> 체크 → 접근 수준을 <b>Read and write</b>로 바꿔요. (Metadata: Read-only는 자동으로 붙으니 그대로 두세요)</li>
         <li><b>Generate token</b>을 누르고, 나온 토큰(<code>github_pat_…</code>)을 복사해서 아래에 붙여 넣어요.</li>
       </ol>
       <div class="field-row">
