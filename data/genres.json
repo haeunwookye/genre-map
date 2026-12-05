@@ -22,6 +22,11 @@
       "id": "hard-rock",
       "name": "Hard Rock",
       "desc": ""
+    },
+    {
+      "id": "exeperimental-rock",
+      "name": "Exeperimental Rock",
+      "desc": ""
     }
   ]
 }
