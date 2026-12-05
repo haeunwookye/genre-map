@@ -13,10 +13,26 @@
       "name": "Classic Rock",
       "desc": "",
       "children": [
-        { "id": "blues-rock", "name": "Blues Rock", "desc": "" },
-        { "id": "psychedelic-rock", "name": "Psychedelic Rock", "desc": "" },
-        { "id": "hard-rock", "name": "Hard Rock", "desc": "" },
-        { "id": "folk-rock", "name": "Folk Rock", "desc": "" }
+        {
+          "id": "blues-rock",
+          "name": "Blues Rock",
+          "desc": ""
+        },
+        {
+          "id": "psychedelic-rock",
+          "name": "Psychedelic Rock",
+          "desc": ""
+        },
+        {
+          "id": "hard-rock",
+          "name": "Hard Rock",
+          "desc": ""
+        },
+        {
+          "id": "folk-rock",
+          "name": "Folk Rock",
+          "desc": ""
+        }
       ]
     },
     {
@@ -24,8 +40,16 @@
       "name": "Progressive Rock",
       "desc": "",
       "children": [
-        { "id": "art-rock", "name": "Art Rock", "desc": "" },
-        { "id": "krautrock", "name": "Krautrock", "desc": "" }
+        {
+          "id": "art-rock",
+          "name": "Art Rock",
+          "desc": ""
+        },
+        {
+          "id": "krautrock",
+          "name": "Krautrock",
+          "desc": ""
+        }
       ]
     },
     {
@@ -33,14 +57,26 @@
       "name": "Punk",
       "desc": "",
       "children": [
-        { "id": "punk-rock", "name": "Punk Rock", "desc": "" },
+        {
+          "id": "punk-rock",
+          "name": "Punk Rock",
+          "desc": ""
+        },
         {
           "id": "post-punk",
           "name": "Post-Punk",
           "desc": "",
           "children": [
-            { "id": "gothic-rock", "name": "Gothic Rock", "desc": "" },
-            { "id": "new-wave", "name": "New Wave", "desc": "" }
+            {
+              "id": "gothic-rock",
+              "name": "Gothic Rock",
+              "desc": ""
+            },
+            {
+              "id": "new-wave",
+              "name": "New Wave",
+              "desc": ""
+            }
           ]
         },
         {
@@ -48,7 +84,11 @@
           "name": "Hardcore Punk",
           "desc": "",
           "children": [
-            { "id": "emo", "name": "Emo", "desc": "" }
+            {
+              "id": "emo",
+              "name": "Emo",
+              "desc": ""
+            }
           ]
         }
       ]
@@ -58,16 +98,36 @@
       "name": "Alternative Rock",
       "desc": "",
       "children": [
-        { "id": "indie-rock", "name": "Indie Rock", "desc": "" },
-        { "id": "grunge", "name": "Grunge", "desc": "" },
-        { "id": "britpop", "name": "Britpop", "desc": "" },
-        { "id": "noise-rock", "name": "Noise Rock", "desc": "" },
+        {
+          "id": "indie-rock",
+          "name": "Indie Rock",
+          "desc": ""
+        },
+        {
+          "id": "grunge",
+          "name": "Grunge",
+          "desc": ""
+        },
+        {
+          "id": "britpop",
+          "name": "Britpop",
+          "desc": ""
+        },
+        {
+          "id": "noise-rock",
+          "name": "Noise Rock",
+          "desc": ""
+        },
         {
           "id": "dream-pop",
           "name": "Dream Pop",
           "desc": "",
           "children": [
-            { "id": "shoegaze", "name": "Shoegaze", "desc": "" }
+            {
+              "id": "shoegaze",
+              "name": "Shoegaze",
+              "desc": ""
+            }
           ]
         }
       ]
@@ -77,7 +137,11 @@
       "name": "Post-Rock",
       "desc": "",
       "children": [
-        { "id": "math-rock", "name": "Math Rock", "desc": "" }
+        {
+          "id": "math-rock",
+          "name": "Math Rock",
+          "desc": ""
+        }
       ]
     },
     {
@@ -85,11 +149,36 @@
       "name": "Metal",
       "desc": "",
       "children": [
-        { "id": "heavy-metal", "name": "Heavy Metal", "desc": "" },
-        { "id": "thrash-metal", "name": "Thrash Metal", "desc": "" },
-        { "id": "doom-metal", "name": "Doom Metal", "desc": "" },
-        { "id": "death-metal", "name": "Death Metal", "desc": "" },
-        { "id": "black-metal", "name": "Black Metal", "desc": "" }
+        {
+          "id": "heavy-metal",
+          "name": "Heavy Metal",
+          "desc": ""
+        },
+        {
+          "id": "thrash-metal",
+          "name": "Thrash Metal",
+          "desc": ""
+        },
+        {
+          "id": "doom-metal",
+          "name": "Doom Metal",
+          "desc": ""
+        },
+        {
+          "id": "death-metal",
+          "name": "Death Metal",
+          "desc": ""
+        },
+        {
+          "id": "black-metal",
+          "name": "Black Metal",
+          "desc": ""
+        },
+        {
+          "id": "alternative-metal",
+          "name": "Alternative metal",
+          "desc": ""
+        }
       ]
     }
   ]
