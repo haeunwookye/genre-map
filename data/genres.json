@@ -65,7 +65,14 @@
         {
           "id": "heavy-metal",
           "name": "Heavy Metal",
-          "desc": ""
+          "desc": "",
+          "children": [
+            {
+              "id": "extreme-metal",
+              "name": "Extreme Metal",
+              "desc": ""
+            }
+          ]
         }
       ]
     }
