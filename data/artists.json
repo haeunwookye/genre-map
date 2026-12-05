@@ -27,7 +27,67 @@
     "country": "UK",
     "debut": 2004,
     "image": "https://cdn-p.smehost.net/sites/5cfaf3980b294dd89a79248f35560b2f/wp-content/uploads/2024/05/BMTHVV11-_MAIN-IMAGE_-scaled.jpg",
-    "summary": "멤버\n- Oli Sykes (리드보컬, 키보드)\n- Matt Kean (베이스 기타)\n- Lee Malia (리드 기타)\n- Matt Nicholes (드럼)",
+    "summary": "현대 헤비니스신의 대표주자\n\n메탈코어부터 얼터너티브록까지 여러 실험적인 사운드를 매 앨범마다 선보이고 있으며, 대규모 투어도 다니는 등 현대 밴드 중 손에 꼽히는 인기를 자랑한다. 현재는 Post human 시리즈를 2020년부터 진행하여 총 4장의 앨범이 예정되어 있다.",
+    "members": [
+      {
+        "name": "Oli Sykes",
+        "role": "리드보컬"
+      },
+      {
+        "name": "Matt Kean",
+        "role": "베이스 기타"
+      },
+      {
+        "name": "Lee Malia",
+        "role": "리드 기타"
+      },
+      {
+        "name": "Matt Nicholes",
+        "role": "드럼"
+      }
+    ],
+    "albums": [
+      {
+        "title": "Count Your Blessings",
+        "year": 2006,
+        "image": "https://i.scdn.co/image/ab67616d0000b273f71b9303698be44cdede2ac8"
+      },
+      {
+        "title": "Suicide Season",
+        "year": 2008,
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUZzVwGHu7Yc_u45ptwpNkX7TvIWDUsbxTBkX8NyO7lMOTtzY67Nrmmcc&s=10"
+      },
+      {
+        "title": "There Is a Hell, Believe Me I've Seen It. There Is a Heaven, Let's Keep It a Secret",
+        "year": 2010,
+        "image": "https://static.wikia.nocookie.net/scream-it-like-you-mean-it/images/c/c7/There_Is_a_Hell%2C_Believe_Me_I%27ve_Seen_It..jpg/revision/latest?cb=20121117011216"
+      },
+      {
+        "title": "Sempiternal",
+        "year": 2013,
+        "image": "https://upload.wikimedia.org/wikipedia/en/b/bb/BMTH_Sempiternal.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original"
+      },
+      {
+        "title": "That's the Spirit",
+        "year": 2015,
+        "image": "https://i.scdn.co/image/ab67616d0000b27390b88187a9831d91f2438927"
+      },
+      {
+        "title": "Amo",
+        "year": 2019,
+        "image": "https://i.scdn.co/image/ab67616d00001e0280e541ced42d5d6300745735"
+      },
+      {
+        "title": "Post Human: Survival Horror (EP)",
+        "year": 2020,
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQaYPfA2NWp-a1oDYHa7NfLVQrl-jSOE3P56IZzbwicpR0eVsa8WG9ZR9c&s=10"
+      },
+      {
+        "title": "Post Human: Nex Gen",
+        "year": 2024,
+        "image": "https://i.scdn.co/image/ab67616d0000b273df51a3d66223e5b01813e0c4"
+      }
+    ],
     "links": {
       "spotify": "https://open.spotify.com/intl-ko/artist/1Ffb6ejR6Fe5IamqA5oRUF",
       "rym": "https://rateyourmusic.com/artist/bring-me-the-horizon",
