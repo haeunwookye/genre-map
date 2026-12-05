@@ -16,7 +16,14 @@
     {
       "id": "folk-rock",
       "name": "Folk Rock",
-      "desc": ""
+      "desc": "",
+      "children": [
+        {
+          "id": "roots-rock",
+          "name": "Roots Rock",
+          "desc": ""
+        }
+      ]
     },
     {
       "id": "hard-rock",
