@@ -39,6 +39,11 @@
       "id": "psychedelic-rock",
       "name": "Psychedelic Rock",
       "desc": ""
+    },
+    {
+      "id": "progressive-rock",
+      "name": "Progressive Rock",
+      "desc": ""
     }
   ]
 }
