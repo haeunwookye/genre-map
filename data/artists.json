@@ -2,7 +2,9 @@
   {
     "id": "example-band",
     "name": "Example Band",
-    "genres": ["shoegaze"],
+    "genres": [
+      "shoegaze"
+    ],
     "country": "KR",
     "debut": 2001,
     "image": "",
@@ -12,6 +14,24 @@
       "rym": "",
       "wikipedia": "",
       "youtube": ""
+    }
+  },
+  {
+    "id": "twenty-one-pilots",
+    "name": "Twenty one pilots",
+    "genres": [
+      "alternative-rock",
+      "indie-rock"
+    ],
+    "country": "US",
+    "debut": 2009,
+    "image": "https://dynamicmedia.livenationinternational.com/n/j/r/28ad095b-c0ec-4ef9-a96f-f0a9146c1b35.jpg?format=webp&width=3840&quality=75",
+    "summary": "멤버\n- Tyler Joseph (보컬, 피아노, 베이스)\n- Josh Dun (드럼, 퍼커션)",
+    "links": {
+      "spotify": "https://open.spotify.com/intl-ko/artist/3YQKmKGau1PzlVlkL1iodx",
+      "rym": "https://rateyourmusic.com/artist/twenty-one-pilots",
+      "wikipedia": "https://ko.wikipedia.org/wiki/%ED%8A%B8%EC%9B%AC%ED%8B%B0_%EC%9B%90_%ED%8C%8C%EC%9D%BC%EB%9F%BF%EC%B8%A0",
+      "youtube": "https://www.youtube.com/@twentyonepilots"
     }
   }
 ]
