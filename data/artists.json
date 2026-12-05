@@ -16,5 +16,23 @@
       "wikipedia": "https://ko.wikipedia.org/wiki/%ED%8A%B8%EC%9B%AC%ED%8B%B0_%EC%9B%90_%ED%8C%8C%EC%9D%BC%EB%9F%BF%EC%B8%A0",
       "youtube": "https://www.youtube.com/@twentyonepilots"
     }
+  },
+  {
+    "id": "bring-me-the-horizon",
+    "name": "Bring Me The Horizon",
+    "genres": [
+      "alternative-metal",
+      "alternative-rock"
+    ],
+    "country": "UK",
+    "debut": 2004,
+    "image": "https://cdn-p.smehost.net/sites/5cfaf3980b294dd89a79248f35560b2f/wp-content/uploads/2024/05/BMTHVV11-_MAIN-IMAGE_-scaled.jpg",
+    "summary": "멤버\n- Oli Sykes (리드보컬, 키보드)\n- Matt Kean (베이스 기타)\n- Lee Malia (리드 기타)\n- Matt Nicholes (드럼)",
+    "links": {
+      "spotify": "https://open.spotify.com/intl-ko/artist/1Ffb6ejR6Fe5IamqA5oRUF",
+      "rym": "https://rateyourmusic.com/artist/bring-me-the-horizon",
+      "wikipedia": "https://ko.wikipedia.org/wiki/%EB%B8%8C%EB%A7%81_%EB%AF%B8_%EB%8D%94_%ED%98%B8%EB%9D%BC%EC%9D%B4%EC%A6%8C",
+      "youtube": "https://www.youtube.com/@BringMeTheHorizon"
+    }
   }
 ]
