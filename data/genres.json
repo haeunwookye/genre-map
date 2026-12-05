@@ -122,6 +122,11 @@
           "id": "indie-rock",
           "name": "Indie Rock",
           "desc": ""
+        },
+        {
+          "id": "post-rock",
+          "name": "Post Rock",
+          "desc": ""
         }
       ]
     }
