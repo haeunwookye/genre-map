@@ -235,6 +235,8 @@ function artistForm(a) {
   const isNew = !a;
   const d = a ? structuredClone(a) : { id: "", name: "", genres: [], country: "", debut: "", image: "", summary: "", links: {} };
   d.links = d.links || {};
+  d.members = (d.members || []).map((m) => ({ ...m }));
+  d.albums = (d.albums || []).map((x) => ({ ...x }));
   const form = document.getElementById("ed-form");
   const genreOptions = flatGenres()
     .map(({ g, depth }) => `<option value="${esc(g.id)}">${"　".repeat(depth)}${esc(g.name)}</option>`).join("");
@@ -265,6 +267,14 @@ function artistForm(a) {
       </div>
     </div>
     <label class="f">간략 소개<textarea id="f-summary" rows="4">${esc(d.summary || "")}</textarea></label>
+
+    <h3>멤버</h3>
+    <div id="f-members" class="rows"></div>
+    <button class="btn" id="f-member-add" type="button">+ 멤버 추가</button>
+
+    <h3>앨범 <small>— 위에서부터 보이는 순서예요. ↑로 순서를 바꿀 수 있어요</small></h3>
+    <div id="f-albums" class="album-rows"></div>
+    <button class="btn" id="f-album-add" type="button">+ 앨범 추가</button>
     <h3>링크 <small>— 비워 두면 각 사이트 검색 결과로 연결돼요</small></h3>
     <div class="f-2">
       ${LINK_SITES.map((s) => `<label class="f">${s.label}<input data-link="${s.key}" value="${esc(d.links[s.key] || "")}" placeholder="https://…"></label>`).join("")}
@@ -289,6 +299,61 @@ function artistForm(a) {
         <button data-rm="${i}" title="빼기">×</button>
       </span>`).join("") || `<span class="hint">장르를 하나 이상 골라 주세요.</span>`;
   };
+  /* 멤버 */
+  const drawMembers = () => {
+    $("f-members").innerHTML = d.members.map((m, i) => `
+      <div class="row">
+        <input data-m="${i}" data-k="name" value="${esc(m.name || "")}" placeholder="이름 (예: Tyler Joseph)">
+        <input data-m="${i}" data-k="role" value="${esc(m.role || "")}" placeholder="역할 (예: 보컬, 피아노)">
+        <button class="btn icon" data-m-up="${i}" type="button" title="위로" ${i ? "" : "disabled"}>↑</button>
+        <button class="btn icon" data-m-rm="${i}" type="button" title="빼기">×</button>
+      </div>`).join("") || `<p class="hint">등록된 멤버가 없어요.</p>`;
+  };
+  $("f-members").oninput = (e) => { const t = e.target; if (t.dataset.m) d.members[+t.dataset.m][t.dataset.k] = t.value; };
+  $("f-members").onclick = (e) => {
+    const up = e.target.closest("[data-m-up]"), rm = e.target.closest("[data-m-rm]");
+    if (up) { const i = +up.dataset.mUp; [d.members[i - 1], d.members[i]] = [d.members[i], d.members[i - 1]]; drawMembers(); }
+    if (rm) { d.members.splice(+rm.dataset.mRm, 1); drawMembers(); }
+  };
+  $("f-member-add").onclick = () => { d.members.push({ name: "", role: "" }); drawMembers(); $("f-members").querySelector(".row:last-child input")?.focus(); };
+
+  /* 앨범 */
+  const cover = (url) => url
+    ? `<img class="cover" src="${esc(url)}" alt="" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'cover empty',textContent:'사진 오류'}))">`
+    : `<div class="cover empty">표지 없음</div>`;
+  const drawAlbums = () => {
+    $("f-albums").innerHTML = d.albums.map((al, i) => `
+      <div class="album-row">
+        <div data-cover="${i}">${cover(al.image)}</div>
+        <div class="album-fields">
+          <input data-al="${i}" data-k="title" value="${esc(al.title || "")}" placeholder="앨범 이름">
+          <div class="row">
+            <input data-al="${i}" data-k="year" type="number" min="1900" max="2100" value="${esc(al.year ?? "")}" placeholder="발매 연도 (선택)" style="max-width:170px">
+            <input data-al="${i}" data-k="image" value="${esc(al.image || "")}" placeholder="앨범 사진 주소 (URL)">
+          </div>
+        </div>
+        <div class="album-btns">
+          <button class="btn icon" data-al-up="${i}" type="button" title="위로" ${i ? "" : "disabled"}>↑</button>
+          <button class="btn icon" data-al-rm="${i}" type="button" title="빼기">×</button>
+        </div>
+      </div>`).join("") || `<p class="hint">등록된 앨범이 없어요.</p>`;
+  };
+  $("f-albums").oninput = (e) => {
+    const t = e.target;
+    if (!t.dataset.al) return;
+    const i = +t.dataset.al;
+    d.albums[i][t.dataset.k] = t.value;
+    if (t.dataset.k === "image") $("f-albums").querySelector(`[data-cover="${i}"]`).innerHTML = cover(t.value.trim());
+  };
+  $("f-albums").onclick = (e) => {
+    const up = e.target.closest("[data-al-up]"), rm = e.target.closest("[data-al-rm]");
+    if (up) { const i = +up.dataset.alUp; [d.albums[i - 1], d.albums[i]] = [d.albums[i], d.albums[i - 1]]; drawAlbums(); }
+    if (rm) { d.albums.splice(+rm.dataset.alRm, 1); drawAlbums(); }
+  };
+  $("f-album-add").onclick = () => { d.albums.push({ title: "", year: "", image: "" }); drawAlbums(); $("f-albums").querySelector(".album-row:last-child input")?.focus(); };
+  drawMembers();
+  drawAlbums();
+
   $("f-genres").onclick = (e) => {
     const star = e.target.closest("[data-star]"), rm = e.target.closest("[data-rm]");
     if (star) { const [g] = d.genres.splice(+star.dataset.star, 1); d.genres.unshift(g); }
@@ -319,6 +384,12 @@ function artistForm(a) {
       debut: $("f-debut").value ? +$("f-debut").value : null,
       image: $("f-image").value.trim(),
       summary: $("f-summary").value.trim(),
+      members: d.members
+        .map((m) => ({ name: (m.name || "").trim(), role: (m.role || "").trim() }))
+        .filter((m) => m.name),
+      albums: d.albums
+        .map((x) => ({ title: (x.title || "").trim(), year: x.year ? +x.year : null, image: (x.image || "").trim() }))
+        .filter((x) => x.title || x.image),
       links: {},
     };
     document.querySelectorAll("[data-link]").forEach((i) => { out.links[i.dataset.link] = i.value.trim(); });

@@ -290,6 +290,30 @@ function artistCard(a) {
     </button>`;
 }
 
+/* 멤버, 앨범 */
+function membersHtml(a, compact = false) {
+  const ms = a.members || [];
+  if (!ms.length) return "";
+  return `
+    ${compact ? `<div class="mini-title">멤버</div>` : ""}
+    <ul class="members ${compact ? "compact" : ""}">
+      ${ms.map((m) => `<li><b>${esc(m.name)}</b>${m.role ? `<span>${esc(m.role)}</span>` : ""}</li>`).join("")}
+    </ul>`;
+}
+function albumsHtml(a, compact = false) {
+  const al = a.albums || [];
+  if (!al.length) return "";
+  return `
+    ${compact ? `<div class="mini-title">앨범</div>` : ""}
+    <div class="albums ${compact ? "compact" : ""}">
+      ${al.map((x) => `
+        <figure class="album">
+          ${x.image ? `<img src="${esc(x.image)}" alt="${esc(x.title)}" loading="lazy">` : `<div class="album-blank">♪</div>`}
+          <figcaption>${esc(x.title)}${x.year ? `<span>${x.year}</span>` : ""}</figcaption>
+        </figure>`).join("")}
+    </div>`;
+}
+
 /* 아티스트 미리보기 카드 (팝업) — 카드에 넣을 정보는 추후 확정 */
 function openArtistPopup(id) {
   const a = state.artistById.get(id);
@@ -309,6 +333,8 @@ function openArtistPopup(id) {
         <div class="chips">${(a.genres || []).map((g) =>
           `<a class="chip" href="#/genre/${g}">${esc(state.genres.get(g)?.name || g)}</a>`).join("")}</div>
         ${a.summary ? `<p class="summary">${esc(a.summary)}</p>` : ""}
+        ${membersHtml(a, true)}
+        ${albumsHtml(a, true)}
         <a class="btn primary more" href="#/artist/${esc(a.id)}">더보기 →</a>
       </div>
     </div>`;
@@ -361,6 +387,9 @@ function renderArtist(id) {
       ${a.summary ? `<p class="summary">${esc(a.summary)}</p>` : ""}
       </div>
     </section>
+
+    ${(a.members || []).length ? `<h2>멤버</h2>${membersHtml(a)}` : ""}
+    ${(a.albums || []).length ? `<h2>앨범</h2>${albumsHtml(a)}` : ""}
 
     <h2>더 알아보기</h2>
     <div class="links">${links}</div>

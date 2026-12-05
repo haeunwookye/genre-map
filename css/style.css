@@ -431,3 +431,76 @@ code { background: var(--panel-2); padding: 1px 6px; border-radius: 5px; font-si
   .ed-grid { grid-template-columns: 1fr; }
   .f-2 { grid-template-columns: 1fr; }
 }
+
+/* ---------- 멤버, 앨범 ---------- */
+.summary { white-space: pre-line; }
+.mini-title { margin: 18px 0 8px; font-size: 12px; color: var(--muted); font-weight: 700; letter-spacing: 0.04em; }
+.members { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 8px; }
+.members li { padding: 12px 14px; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; }
+.members li span { display: block; color: var(--muted); font-size: 13px; margin-top: 2px; }
+.members.compact { grid-template-columns: 1fr; gap: 4px; }
+.members.compact li { padding: 0; background: none; border: 0; font-size: 14px; }
+.members.compact li span { display: inline; margin: 0 0 0 8px; }
+
+.albums { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 18px; }
+.album { margin: 0; }
+.album img, .album-blank {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 8px;
+  background: var(--panel-2);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.4);
+}
+.album-blank { display: flex; align-items: center; justify-content: center; font-size: 34px; color: var(--muted); }
+.album figcaption { margin-top: 8px; font-size: 14px; font-weight: 600; line-height: 1.35; }
+.album figcaption span { display: block; color: var(--muted); font-size: 12px; font-weight: 400; }
+.albums.compact { display: flex; gap: 12px; overflow-x: auto; padding-bottom: 6px; }
+.albums.compact .album { flex: 0 0 104px; }
+.albums.compact figcaption { font-size: 12px; }
+
+/* 편집: 멤버·앨범 행 */
+.rows { display: flex; flex-direction: column; gap: 8px; margin-bottom: 10px; }
+.row { display: flex; gap: 8px; align-items: center; }
+.row input, .album-fields input {
+  flex: 1;
+  min-width: 0;
+  padding: 8px 10px;
+  background: var(--bg);
+  color: var(--text);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  font: inherit;
+  font-size: 14px;
+}
+.row input:focus, .album-fields input:focus { outline: none; border-color: var(--accent); }
+.btn.icon { width: 34px; height: 34px; padding: 0; justify-content: center; flex-shrink: 0; }
+.album-rows { display: flex; flex-direction: column; gap: 10px; margin-bottom: 10px; }
+.album-row {
+  display: grid;
+  grid-template-columns: 84px 1fr auto;
+  gap: 12px;
+  align-items: center;
+  padding: 10px;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+.album-row .cover { width: 84px; height: 84px; border-radius: 6px; object-fit: cover; display: block; }
+.album-row .cover.empty {
+  display: flex; align-items: center; justify-content: center;
+  background: var(--panel-2); color: var(--muted); font-size: 11px; text-align: center;
+}
+.album-fields { display: flex; flex-direction: column; gap: 8px; }
+.album-fields > input { width: 100%; }
+.album-btns { display: flex; flex-direction: column; gap: 6px; }
+.album-fields input { background: var(--panel); }
+
+@media (max-width: 640px) {
+  .album-row { grid-template-columns: 64px 1fr; }
+  .album-row .cover { width: 64px; height: 64px; }
+  .album-btns { grid-column: 1 / -1; flex-direction: row; justify-content: flex-end; }
+  .albums { grid-template-columns: repeat(2, 1fr); }
+}
+img.avatar, .album img, .popup-photo img, .album-row img { font-size: 0; color: transparent; background: var(--panel-2); }

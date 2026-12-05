@@ -72,3 +72,12 @@ python3 -m http.server 8000
 ## 배포 (GitHub Pages)
 
 저장소 **Settings → Pages → Build and deployment**에서 Source를 `Deploy from a branch`, 브랜치를 `main` / `(root)`로 고르면 `https://haeunwookye.github.io/genre-map/` 주소로 열려요.
+
+### 멤버와 앨범
+
+편집 화면의 아티스트 양식에서 **멤버**(이름, 역할)와 **앨범**(앨범 사진 주소, 앨범 이름, 발매 연도)을 추가할 수 있어요. 둘 다 미리보기 카드와 아티스트 페이지에 표시돼요. 파일로 직접 쓸 때는 이렇게 써요.
+
+```json
+"members": [{ "name": "Tyler Joseph", "role": "보컬, 피아노" }],
+"albums": [{ "title": "Blurryface", "year": 2015, "image": "https://…jpg" }]
+```
