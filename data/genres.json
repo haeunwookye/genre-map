@@ -1,5 +1,12 @@
 {
   "id": "rock",
   "name": "Rock",
-  "desc": ""
+  "desc": "",
+  "children": [
+    {
+      "id": "rock-n-roll",
+      "name": "Rock'n Roll",
+      "desc": ""
+    }
+  ]
 }
