@@ -598,3 +598,7 @@ img.avatar, .album img, .popup-photo img, .album-row img { font-size: 0; color: 
   display: inline-block;
 }
 .side-title .flag-img { width: 1.2em; height: 0.9em; }
+
+/* 트리 노드 색 바뀔 때 부드럽게 */
+.node circle { transition: fill 0.3s ease, stroke 0.3s ease, r 0.2s ease; }
+.node circle:hover { r: 8; }

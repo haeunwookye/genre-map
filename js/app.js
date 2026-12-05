@@ -141,62 +141,108 @@ function renderHome() {
   const DX = 34, DY = 210;
   const layout = d3.tree().nodeSize([DX, DY]);
 
-  function update() {
+  const DUR = 550;
+  const EASE = d3.easeCubicInOut;
+  const diagonal = d3.linkHorizontal().x((p) => p.y).y((p) => p.x);
+  const labelW = new Map(); // 장르 id → 글자 폭 (화면 맞추기 계산용)
+
+  function toggle(d) {
+    if (d.children) { d._children = d.children; d.children = null; }
+    else if (d._children) { d.children = d._children; d._children = null; }
+  }
+
+  /* source: 펼치거나 접은 기준 노드 — 새 가지는 여기서 자라나고, 접힌 가지는 여기로 들어감 */
+  function update(source = root) {
     layout(root);
     const nodes = root.descendants();
     const links = root.links();
+    const t = d3.transition().duration(DUR).ease(EASE);
+    const visible = new Set(nodes);
+    // 화면에 남아 있는 가장 가까운 조상: 새 가지는 그 조상의 예전 자리에서 자라나고, 접히는 가지는 그 조상의 새 자리로 들어감
+    const anchor = (d) => { let a = d.parent; while (a && !visible.has(a)) a = a.parent; return a || source; };
+    const oldPos = (d) => { const a = anchor(d); return { x: a.x0 ?? a.x, y: a.y0 ?? a.y }; };
+    const newPos = (d) => { const a = anchor(d); return { x: a.x, y: a.y }; };
 
     linkLayer.selectAll("path")
       .data(links, (d) => d.target.data.id)
-      .join("path")
-      .attr("class", "link")
-      .attr("d", d3.linkHorizontal().x((d) => d.y).y((d) => d.x));
+      .join(
+        (enter) => enter.append("path").attr("class", "link")
+          .attr("d", (l) => { const p = oldPos(l.target); return diagonal({ source: p, target: p }); })
+          .style("opacity", 0),
+        (upd) => upd,
+        (exit) => exit.transition(t)
+          .attr("d", (l) => { const p = newPos(l.target); return diagonal({ source: p, target: p }); })
+          .style("opacity", 0)
+          .remove()
+      )
+      .transition(t)
+      .attr("d", diagonal)
+      .style("opacity", 1);
 
     const node = nodeLayer.selectAll("g.node")
       .data(nodes, (d) => d.data.id)
-      .join((enter) => {
-        const n = enter.append("g");
-        n.append("circle").attr("r", 6).on("click", (e, d) => {
-          e.stopPropagation();
-          if (d.children) { d._children = d.children; d.children = null; }
-          else if (d._children) { d.children = d._children; d._children = null; }
-          update();
-        });
-        const t = n.append("text").attr("dy", "0.32em").attr("x", 12)
-          .on("click", (e, d) => { location.hash = `#/genre/${d.data.id}`; });
-        t.append("tspan").attr("class", "label");
-        t.append("tspan").attr("class", "count").attr("dx", 6);
-        return n;
-      });
+      .join(
+        (enter) => {
+          const n = enter.append("g")
+            .attr("transform", (d) => { const p = oldPos(d); return `translate(${p.y},${p.x})`; })
+            .style("opacity", 0);
+          n.append("circle").attr("r", 6).on("click", (e, d) => {
+            e.stopPropagation();
+            toggle(d);
+            update(d);
+          });
+          const txt = n.append("text").attr("dy", "0.32em").attr("x", 12)
+            .on("click", (e, d) => { location.hash = `#/genre/${d.data.id}`; });
+          txt.append("tspan").attr("class", "label");
+          txt.append("tspan").attr("class", "count").attr("dx", 6);
+          return n;
+        },
+        (upd) => upd,
+        (exit) => exit.transition(t)
+          .attr("transform", (d) => { const p = newPos(d); return `translate(${p.y},${p.x})`; })
+          .style("opacity", 0)
+          .remove()
+      );
 
-    node
-      .attr("class", (d) => `node${d._children ? " collapsed" : ""}${!d.children && !d._children ? " leaf" : ""}`)
-      .attr("transform", (d) => `translate(${d.y},${d.x})`);
+    node.attr("class", (d) => `node${d._children ? " collapsed" : ""}${!d.children && !d._children ? " leaf" : ""}`);
     node.select(".label").text((d) => d.data.name);
     node.select(".count").text((d) => (d.count ? d.count : ""));
+    node.each(function (d) {
+      if (!labelW.has(d.data.id)) labelW.set(d.data.id, this.querySelector("text").getComputedTextLength());
+    });
+    node.transition(t)
+      .attr("transform", (d) => `translate(${d.y},${d.x})`)
+      .style("opacity", 1);
+
+    nodes.forEach((d) => { d.x0 = d.x; d.y0 = d.y; });
   }
 
+  /* 화면에 맞추기: 애니메이션 도중에도 정확하도록 최종 배치 좌표로 계산 */
   function fit() {
     if (!svg.node().isConnected) return; // 다른 화면으로 이동한 뒤에는 무시
-    const box = g.node().getBBox();
-    if (!box.width || !box.height) return;
+    const nodes = root.descendants();
+    const x0 = d3.min(nodes, (d) => d.x) - DX / 2;
+    const x1 = d3.max(nodes, (d) => d.x) + DX / 2;
+    const y0 = d3.min(nodes, (d) => d.y) - 12;
+    const y1 = d3.max(nodes, (d) => d.y + 20 + (labelW.get(d.data.id) || 80));
     const { width, height } = svg.node().getBoundingClientRect();
-    const k = Math.min(1.4, 0.9 * Math.min(width / box.width, height / box.height));
-    const tx = width / 2 - k * (box.x + box.width / 2);
-    const ty = height / 2 - k * (box.y + box.height / 2);
-    svg.transition().duration(400).call(zoom.transform, d3.zoomIdentity.translate(tx, ty).scale(k));
+    if (!width || !height) return;
+    const k = Math.min(1.4, 0.9 * Math.min(width / (y1 - y0), height / (x1 - x0)));
+    const tx = width / 2 - k * ((y0 + y1) / 2);
+    const ty = height / 2 - k * ((x0 + x1) / 2);
+    svg.transition().duration(DUR).ease(EASE).call(zoom.transform, d3.zoomIdentity.translate(tx, ty).scale(k));
   }
 
   document.getElementById("expand-all").onclick = () => {
     root.each((d) => { if (d._children) { d.children = d._children; d._children = null; } });
-    update(); fit();
+    update(root); fit();
   };
   // 모두 접기: 최상위(Rock)와 바로 아래 큰 갈래만 남기고 접기
   document.getElementById("collapse-all").onclick = () => {
     root.each((d) => {
       if (d.depth >= 1 && d.children) { d._children = d.children; d.children = null; }
     });
-    update(); fit();
+    update(root); fit();
   };
   document.getElementById("fit").onclick = fit;
 
