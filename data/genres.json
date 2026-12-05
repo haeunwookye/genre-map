@@ -106,7 +106,14 @@
     {
       "id": "alternative-rock",
       "name": "Alternative Rock",
-      "desc": ""
+      "desc": "",
+      "children": [
+        {
+          "id": "grunge",
+          "name": "Grunge",
+          "desc": ""
+        }
+      ]
     }
   ]
 }
