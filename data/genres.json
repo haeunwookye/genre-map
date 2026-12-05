@@ -12,6 +12,11 @@
       "id": "pop-rock",
       "name": "Pop Rock",
       "desc": ""
+    },
+    {
+      "id": "folk-rock",
+      "name": "Folk Rock",
+      "desc": ""
     }
   ]
 }
