@@ -56,6 +56,11 @@
           "desc": ""
         }
       ]
+    },
+    {
+      "id": "metal",
+      "name": "Metal",
+      "desc": ""
     }
   ]
 }
