@@ -34,6 +34,11 @@
       "id": "exeperimental-rock",
       "name": "Exeperimental Rock",
       "desc": ""
+    },
+    {
+      "id": "psychedelic-rock",
+      "name": "Psychedelic Rock",
+      "desc": ""
     }
   ]
 }
