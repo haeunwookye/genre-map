@@ -34,5 +34,23 @@
       "wikipedia": "https://ko.wikipedia.org/wiki/%EB%B8%8C%EB%A7%81_%EB%AF%B8_%EB%8D%94_%ED%98%B8%EB%9D%BC%EC%9D%B4%EC%A6%8C",
       "youtube": "https://www.youtube.com/@BringMeTheHorizon"
     }
+  },
+  {
+    "id": "rage-against-the-machine",
+    "name": "Rage Against the Machine",
+    "genres": [
+      "rap-metal",
+      "nu-metal"
+    ],
+    "country": "US",
+    "debut": 1991,
+    "image": "https://cdn.hmmagazine.com/wp-content/uploads/2015/11/17142133/ratm-live-at-finsbury-park.jpg",
+    "summary": "멤버\n- Zack de la Rocha (보컬, 랩)\n- Tom Morello (기타)\n- Tim Commerford (베이스)\n- Brad Wilk (드럼)",
+    "links": {
+      "spotify": "https://open.spotify.com/intl-ko/artist/2d0hyoQ5ynDBnkvAbJKORj",
+      "rym": "https://rateyourmusic.com/artist/rage-against-the-machine",
+      "wikipedia": "https://en.wikipedia.org/wiki/Rage_Against_the_Machine",
+      "youtube": "https://www.youtube.com/@rageagainstthemachineofficial/videos"
+    }
   }
 ]
