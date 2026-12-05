@@ -44,6 +44,11 @@
       "id": "progressive-rock",
       "name": "Progressive Rock",
       "desc": ""
+    },
+    {
+      "id": "art-rock",
+      "name": "Art Rock",
+      "desc": ""
     }
   ]
 }
