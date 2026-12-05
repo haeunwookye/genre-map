@@ -48,7 +48,14 @@
     {
       "id": "art-rock",
       "name": "Art Rock",
-      "desc": ""
+      "desc": "",
+      "children": [
+        {
+          "id": "glam-rock",
+          "name": "Glam Rock",
+          "desc": ""
+        }
+      ]
     }
   ]
 }
