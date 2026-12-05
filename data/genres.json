@@ -89,7 +89,14 @@
     {
       "id": "punk-rock",
       "name": "Punk Rock",
-      "desc": ""
+      "desc": "",
+      "children": [
+        {
+          "id": "hardcore-punk",
+          "name": "Hardcore Punk",
+          "desc": ""
+        }
+      ]
     }
   ]
 }
