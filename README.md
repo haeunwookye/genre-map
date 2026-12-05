@@ -4,9 +4,9 @@
 
 - **장르 트리** (홈): 장르 이름을 누르면 장르 페이지, 점을 누르면 가지 접기/펼치기, 모두 펼치기/접기, 전체 화면
 - **장르 페이지**: 하위 장르, 아티스트 목록, 데뷔 연대·나라 필터
-- **아티스트 카드**: 목록에서 아티스트를 누르면 간략 정보 카드가 뜨고, 더보기로 상세 페이지 이동
+- **아티스트 카드**: 목록에서 아티스트를 누르면 카드(사진, 나라, 데뷔, 장르, 멤버, 앨범)가 뜨고, 더보기로 상세 페이지 이동
 - **아티스트 페이지**: 간략 정보와 Spotify · Rate Your Music · Wikipedia · YouTube 링크
-- **세계지도**: 다음 단계
+- **세계지도**: 나라별 아티스트 수를 색으로 표시, 장르 필터, 나라를 누르면 그 나라 아티스트를 장르별로 보기
 
 ## 사이트에서 편집하기 (추천)
 
@@ -81,3 +81,7 @@ python3 -m http.server 8000
 "members": [{ "name": "Tyler Joseph", "role": "보컬, 피아노" }],
 "albums": [{ "title": "Blurryface", "year": 2015, "image": "https://…jpg" }]
 ```
+
+## 출처
+
+세계지도 경계 데이터: [Natural Earth](https://www.naturalearthdata.com/) (퍼블릭 도메인), [world-atlas](https://github.com/topojson/world-atlas) (ISC 라이선스)를 국가 코드 기준으로 변환해 `data/world-110m.json`에 넣었어요.

@@ -115,7 +115,7 @@ function parseCountry(v) {
   v = v.trim();
   const m = v.match(/\(([A-Za-z]{2})\)\s*$/);
   if (m) return m[1].toUpperCase();
-  if (/^[A-Za-z]{2}$/.test(v)) return v.toUpperCase();
+  if (/^[A-Za-z]{2}$/.test(v)) return normCountry(v);
   return countryList().find((c) => c.name === v)?.code || "";
 }
 

@@ -22,6 +22,14 @@ function countryName(code) {
   if (!code) return "";
   try { return regionNames.of(code.toUpperCase()); } catch { return code; }
 }
+/* 표준이 아닌 국가 코드 보정 (UK → GB) */
+const COUNTRY_ALIAS = { UK: "GB", EN: "GB" };
+const normCountry = (c) => {
+  if (!c) return "";
+  c = String(c).trim().toUpperCase();
+  return COUNTRY_ALIAS[c] || c;
+};
+
 const decadeOf = (y) => (y ? Math.floor(y / 10) * 10 : null);
 
 /* 장르 id와 그 하위 장르 id 전부 */
@@ -73,6 +81,7 @@ function setData(genres, artists) {
     return node;
   })(genres, null);
 
+  artists.forEach((a) => { a.country = normCountry(a.country); });
   state.artists = artists;
   artists.forEach((a) => {
     state.artistById.set(a.id, a);
@@ -93,7 +102,7 @@ function route() {
 
   if (parts[0] === "genre" && state.genres.has(parts[1])) return renderGenre(parts[1]);
   if (parts[0] === "artist" && state.artistById.has(parts[1])) return renderArtist(parts[1]);
-  if (parts[0] === "map") return renderMap();
+  if (parts[0] === "map") return renderMap(parts[1]);
   if (parts[0] === "edit") return renderEditor(parts[1], parts[2]);
   return renderHome();
 }
@@ -332,7 +341,7 @@ function openArtistPopup(id) {
         <div class="meta">${a.country ? `${flag(a.country)} ${esc(countryName(a.country))}` : ""}${a.debut ? ` · ${a.debut} 데뷔` : ""}</div>
         <div class="chips">${(a.genres || []).map((g) =>
           `<a class="chip" href="#/genre/${g}">${esc(state.genres.get(g)?.name || g)}</a>`).join("")}</div>
-        ${a.summary ? `<p class="summary">${esc(a.summary)}</p>` : ""}
+        
         ${membersHtml(a, true)}
         ${albumsHtml(a, true)}
         <a class="btn primary more" href="#/artist/${esc(a.id)}">더보기 →</a>
@@ -398,14 +407,6 @@ function renderArtist(id) {
     ${related.length ? `
       <h2>같은 장르의 아티스트</h2>
       <div class="artist-grid">${related.map(artistCard).join("")}</div>` : ""}`;
-}
-
-/* ---------- 세계지도 (다음 단계) ---------- */
-function renderMap() {
-  setNav("map");
-  app.innerHTML = `
-    <h1>세계지도</h1>
-    <div class="placeholder">다음 단계에서 만들 화면이에요. 나라별 아티스트가 지도 위에 표시됩니다.</div>`;
 }
 
 /* ---------- 시작 ---------- */
