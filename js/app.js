@@ -80,6 +80,9 @@ function route() {
   const parts = location.hash.replace(/^#\/?/, "").split("/").map(decodeURIComponent);
   document.querySelectorAll("[data-nav]").forEach((a) => a.classList.remove("active"));
   window.scrollTo(0, 0);
+  closeArtistPopup();
+  if (document.fullscreenElement) document.exitFullscreen();
+  document.body.classList.remove("no-scroll");
 
   if (parts[0] === "genre" && state.genres.has(parts[1])) return renderGenre(parts[1]);
   if (parts[0] === "artist" && state.artistById.has(parts[1])) return renderArtist(parts[1]);
@@ -97,7 +100,9 @@ function renderHome() {
     <div class="tree-wrap">
       <div class="tree-tools">
         <button class="btn" id="expand-all">모두 펼치기</button>
+        <button class="btn" id="collapse-all">모두 접기</button>
         <button class="btn" id="fit">화면에 맞추기</button>
+        <button class="btn" id="fullscreen">전체 화면</button>
       </div>
       <svg id="tree"></svg>
       <div class="tree-hint">드래그로 이동 · 스크롤로 확대/축소</div>
@@ -153,7 +158,9 @@ function renderHome() {
   }
 
   function fit() {
+    if (!svg.node().isConnected) return; // 다른 화면으로 이동한 뒤에는 무시
     const box = g.node().getBBox();
+    if (!box.width || !box.height) return;
     const { width, height } = svg.node().getBoundingClientRect();
     const k = Math.min(1.4, 0.9 * Math.min(width / box.width, height / box.height));
     const tx = width / 2 - k * (box.x + box.width / 2);
@@ -165,7 +172,36 @@ function renderHome() {
     root.each((d) => { if (d._children) { d.children = d._children; d._children = null; } });
     update(); fit();
   };
+  // 모두 접기: 최상위(Rock)와 바로 아래 큰 갈래만 남기고 접기
+  document.getElementById("collapse-all").onclick = () => {
+    root.each((d) => {
+      if (d.depth >= 1 && d.children) { d._children = d.children; d.children = null; }
+    });
+    update(); fit();
+  };
   document.getElementById("fit").onclick = fit;
+
+  // 전체 화면: 브라우저 전체 화면 API, 지원하지 않으면 창 안에서 꽉 채우기
+  const wrap = document.querySelector(".tree-wrap");
+  const fsBtn = document.getElementById("fullscreen");
+  const isFull = () => document.fullscreenElement === wrap || wrap.classList.contains("is-full");
+  const syncFs = () => {
+    fsBtn.textContent = isFull() ? "전체 화면 끝내기" : "전체 화면";
+    setTimeout(fit, 120);
+  };
+  fsBtn.onclick = () => {
+    if (wrap.requestFullscreen && document.fullscreenEnabled) {
+      document.fullscreenElement ? document.exitFullscreen() : wrap.requestFullscreen();
+    } else {
+      wrap.classList.toggle("is-full");
+      document.body.classList.toggle("no-scroll", wrap.classList.contains("is-full"));
+      syncFs();
+    }
+  };
+  document.onfullscreenchange = syncFs;
+  document.onkeydown = (e) => {
+    if (e.key === "Escape" && wrap.classList.contains("is-full")) fsBtn.click();
+  };
 
   update();
   fit();
@@ -205,7 +241,7 @@ function renderGenre(id) {
       ${genre.children.length ? `<label><input type="checkbox" id="f-sub" checked> 하위 장르 포함</label>` : ""}
       <span class="result-count" id="count"></span>
     </div>
-    <div class="grid" id="list"></div>`;
+    <div class="artist-grid" id="list"></div>`;
 
   const $ = (s) => document.getElementById(s);
   function draw() {
@@ -228,15 +264,61 @@ function renderGenre(id) {
   draw();
 }
 
+/* 사진: 있으면 사진, 없으면 이름 머리글자 원 */
+function avatar(a, cls = "avatar") {
+  if (a.image) return `<img class="${cls}" src="${esc(a.image)}" alt="${esc(a.name)}" loading="lazy">`;
+  let h = 0;
+  for (const c of a.name) h = (h * 31 + c.charCodeAt(0)) % 360;
+  const initials = a.name.replace(/^the\s+/i, "").split(/\s+/).slice(0, 2).map((w) => w[0]).join("").toUpperCase();
+  return `<div class="${cls} initials" style="background:hsl(${h} 45% 32%)">${esc(initials)}</div>`;
+}
+
 function artistCard(a) {
-  const tags = (a.genres || []).map((g) => state.genres.get(g)?.name || g).join(" · ");
   return `
-    <a class="card" href="#/artist/${a.id}">
+    <button class="artist-tile" data-artist="${esc(a.id)}">
+      ${avatar(a)}
       <div class="name">${esc(a.name)}</div>
       <div class="meta">${flag(a.country)} ${esc(countryName(a.country))}${a.debut ? ` · ${a.debut}` : ""}</div>
-      <div class="tag">${esc(tags)}</div>
-    </a>`;
+    </button>`;
 }
+
+/* 아티스트 미리보기 카드 (팝업) — 카드에 넣을 정보는 추후 확정 */
+function openArtistPopup(id) {
+  const a = state.artistById.get(id);
+  if (!a) return;
+  closeArtistPopup();
+  const el = document.createElement("div");
+  el.className = "popup-backdrop";
+  el.innerHTML = `
+    <div class="popup" role="dialog" aria-label="${esc(a.name)}">
+      <button class="popup-close" aria-label="닫기">×</button>
+      <div class="popup-photo">${a.image
+        ? `<img src="${esc(a.image)}" alt="${esc(a.name)}">`
+        : avatar(a, "avatar big")}</div>
+      <div class="popup-body">
+        <h3>${esc(a.name)}</h3>
+        <div class="meta">${a.country ? `${flag(a.country)} ${esc(countryName(a.country))}` : ""}${a.debut ? ` · ${a.debut} 데뷔` : ""}</div>
+        <div class="chips">${(a.genres || []).map((g) =>
+          `<a class="chip" href="#/genre/${g}">${esc(state.genres.get(g)?.name || g)}</a>`).join("")}</div>
+        ${a.summary ? `<p class="summary">${esc(a.summary)}</p>` : ""}
+        <a class="btn primary more" href="#/artist/${esc(a.id)}">더보기 →</a>
+      </div>
+    </div>`;
+  el.addEventListener("click", (e) => {
+    if (e.target === el || e.target.closest(".popup-close") || e.target.closest("a")) closeArtistPopup();
+  });
+  document.body.appendChild(el);
+  document.body.classList.add("no-scroll");
+}
+function closeArtistPopup() {
+  document.querySelector(".popup-backdrop")?.remove();
+  document.body.classList.remove("no-scroll");
+}
+document.addEventListener("click", (e) => {
+  const tile = e.target.closest("[data-artist]");
+  if (tile) openArtistPopup(tile.dataset.artist);
+});
+document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeArtistPopup(); });
 
 /* ---------- 아티스트 페이지 ---------- */
 function renderArtist(id) {
@@ -259,6 +341,8 @@ function renderArtist(id) {
   app.innerHTML = `
     <div class="crumbs">${crumbs}</div>
     <section class="artist-head">
+      ${avatar(a, "avatar head")}
+      <div>
       <h1>${esc(a.name)}</h1>
       <dl class="facts">
         <div><dt>나라</dt><dd>${a.country ? `${flag(a.country)} ${esc(countryName(a.country))}` : "-"}</dd></div>
@@ -267,6 +351,7 @@ function renderArtist(id) {
           `<a class="chip" href="#/genre/${g}">${esc(state.genres.get(g)?.name || g)}</a>`).join("")}</dd></div>
       </dl>
       ${a.summary ? `<p class="summary">${esc(a.summary)}</p>` : ""}
+      </div>
     </section>
 
     <h2>더 알아보기</h2>
@@ -274,7 +359,7 @@ function renderArtist(id) {
 
     ${related.length ? `
       <h2>같은 장르의 아티스트</h2>
-      <div class="grid">${related.map(artistCard).join("")}</div>` : ""}`;
+      <div class="artist-grid">${related.map(artistCard).join("")}</div>` : ""}`;
 }
 
 /* ---------- 세계지도 (다음 단계) ---------- */
