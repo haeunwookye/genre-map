@@ -18,7 +18,7 @@ const esc = (s) =>
 function flag(code) {
   code = normCountry(code);
   if (!/^[A-Z]{2}$/.test(code)) return "";
-  return `<span class="fi fi-${code.toLowerCase()} flag-img" title="${esc(countryName(code))}"></span>`;
+  return `<img class="flag-img" src="https://cdn.jsdelivr.net/npm/flag-icons@7/flags/4x3/${code.toLowerCase()}.svg" alt="" title="${esc(countryName(code))}" onerror="this.remove()">`;
 }
 function countryName(code) {
   if (!code) return "";
