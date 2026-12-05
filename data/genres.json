@@ -78,6 +78,11 @@
           "id": "progressive-metal",
           "name": "Progressive Metal",
           "desc": ""
+        },
+        {
+          "id": "alternative-metal",
+          "name": "Alternative Metal",
+          "desc": ""
         }
       ]
     }
