@@ -73,6 +73,11 @@
               "desc": ""
             }
           ]
+        },
+        {
+          "id": "progressive-metal",
+          "name": "Progressive Metal",
+          "desc": ""
         }
       ]
     }
