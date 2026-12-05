@@ -184,7 +184,14 @@
     {
       "id": "electronic-rock",
       "name": "Electronic Rock",
-      "desc": ""
+      "desc": "",
+      "children": [
+        {
+          "id": "synth-pop",
+          "name": "Synth Pop",
+          "desc": ""
+        }
+      ]
     }
   ]
 }
