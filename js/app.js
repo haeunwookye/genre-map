@@ -46,10 +46,10 @@ function artistsIn(id, includeSub = true) {
 
 /* 링크가 비어 있으면 각 사이트 검색 결과로 연결 */
 const LINK_SITES = [
-  { key: "spotify", label: "Spotify", search: (n) => `https://open.spotify.com/search/${encodeURIComponent(n)}` },
-  { key: "rym", label: "Rate Your Music", search: (n) => `https://rateyourmusic.com/search?searchterm=${encodeURIComponent(n)}&searchtype=a` },
-  { key: "wikipedia", label: "Wikipedia", search: (n) => `https://en.wikipedia.org/w/index.php?search=${encodeURIComponent(n)}` },
-  { key: "youtube", label: "YouTube", search: (n) => `https://www.youtube.com/results?search_query=${encodeURIComponent(n)}` },
+  { key: "spotify", domain: "open.spotify.com", label: "Spotify", search: (n) => `https://open.spotify.com/search/${encodeURIComponent(n)}` },
+  { key: "rym", domain: "rateyourmusic.com", label: "Rate Your Music", search: (n) => `https://rateyourmusic.com/search?searchterm=${encodeURIComponent(n)}&searchtype=a` },
+  { key: "wikipedia", domain: "wikipedia.org", label: "Wikipedia", search: (n) => `https://en.wikipedia.org/w/index.php?search=${encodeURIComponent(n)}` },
+  { key: "youtube", domain: "youtube.com", label: "YouTube", search: (n) => `https://www.youtube.com/results?search_query=${encodeURIComponent(n)}` },
 ];
 
 /* ---------- 데이터 로드 ---------- */
@@ -369,6 +369,7 @@ function renderArtist(id) {
   const links = LINK_SITES.map((s) => {
     const url = a.links?.[s.key];
     return `<a class="btn" href="${esc(url || s.search(a.name))}" target="_blank" rel="noopener">
+      <img class="site-ico" src="https://www.google.com/s2/favicons?domain=${s.domain}&sz=64" alt="" onerror="this.remove()">
       ${s.label}${url ? "" : ` <span class="sub">검색</span>`} ↗</a>`;
   }).join("");
 

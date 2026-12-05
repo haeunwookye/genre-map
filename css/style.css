@@ -504,3 +504,7 @@ code { background: var(--panel-2); padding: 1px 6px; border-radius: 5px; font-si
   .albums { grid-template-columns: repeat(2, 1fr); }
 }
 img.avatar, .album img, .popup-photo img, .album-row img { font-size: 0; color: transparent; background: var(--panel-2); }
+
+/* 링크 버튼 로고 (각 사이트의 공식 아이콘을 불러와 표시) */
+.links .btn { padding: 8px 16px 8px 10px; font-size: 14px; }
+.site-ico { width: 20px; height: 20px; border-radius: 4px; flex-shrink: 0; }
