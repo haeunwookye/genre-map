@@ -88,6 +88,11 @@
               "id": "rap-metal",
               "name": "Rap Metal",
               "desc": ""
+            },
+            {
+              "id": "nu-metal",
+              "name": "Nu Metal",
+              "desc": ""
             }
           ]
         }
