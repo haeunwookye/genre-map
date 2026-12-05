@@ -585,3 +585,15 @@ img.avatar, .album img, .popup-photo img, .album-row img { font-size: 0; color: 
   .map-side { max-height: none; }
   .map-legend { position: static; border-radius: 0; }
 }
+
+/* 국기 이미지 */
+.flag-img {
+  width: 1.33em;
+  height: 1em;
+  margin-right: 0.15em;
+  border-radius: 2px;
+  vertical-align: -0.12em;
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.12);
+  background-size: cover;
+}
+.side-title .flag-img { width: 1.2em; height: 0.9em; }

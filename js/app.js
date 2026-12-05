@@ -14,9 +14,11 @@ const regionNames = new Intl.DisplayNames(["ko"], { type: "region" });
 const esc = (s) =>
   String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
+/* 국기: 이모지는 Windows에서 안 보여서 이미지(flag-icons)로 표시 */
 function flag(code) {
-  if (!code || code.length !== 2) return "";
-  return String.fromCodePoint(...[...code.toUpperCase()].map((c) => 0x1f1e6 + c.charCodeAt(0) - 65));
+  code = normCountry(code);
+  if (!/^[A-Z]{2}$/.test(code)) return "";
+  return `<span class="fi fi-${code.toLowerCase()} flag-img" title="${esc(countryName(code))}"></span>`;
 }
 function countryName(code) {
   if (!code) return "";
@@ -250,7 +252,7 @@ function renderGenre(id) {
         <select id="f-decade"><option value="">전체</option>${decades.map((d) => `<option value="${d}">${d}년대</option>`).join("")}</select>
       </label>
       <label>나라
-        <select id="f-country"><option value="">전체</option>${countries.map((c) => `<option value="${c}">${flag(c)} ${esc(countryName(c))}</option>`).join("")}</select>
+        <select id="f-country"><option value="">전체</option>${countries.map((c) => `<option value="${c}">${esc(countryName(c))}</option>`).join("")}</select>
       </label>
       <label>정렬
         <select id="f-sort"><option value="debut">데뷔 연도순</option><option value="name">이름순</option></select>
