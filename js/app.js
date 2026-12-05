@@ -55,10 +55,17 @@ const LINK_SITES = [
 /* ---------- 데이터 로드 ---------- */
 async function load() {
   const [genres, artists] = await Promise.all([
-    fetch("data/genres.json").then((r) => r.json()),
-    fetch("data/artists.json").then((r) => r.json()),
+    fetch("data/genres.json", { cache: "no-cache" }).then((r) => r.json()),
+    fetch("data/artists.json", { cache: "no-cache" }).then((r) => r.json()),
   ]);
+  setData(genres, artists);
+}
+
+/* 데이터를 state 에 넣고 색인 (편집 화면에서 저장한 뒤에도 호출) */
+function setData(genres, artists) {
   state.root = genres;
+  state.genres = new Map();
+  state.artistById = new Map();
   (function index(g, parent) {
     const node = { ...g, parent };
     state.genres.set(g.id, node);
@@ -87,6 +94,7 @@ function route() {
   if (parts[0] === "genre" && state.genres.has(parts[1])) return renderGenre(parts[1]);
   if (parts[0] === "artist" && state.artistById.has(parts[1])) return renderArtist(parts[1]);
   if (parts[0] === "map") return renderMap();
+  if (parts[0] === "edit") return renderEditor(parts[1], parts[2]);
   return renderHome();
 }
 const setNav = (k) => document.querySelector(`[data-nav="${k}"]`)?.classList.add("active");
