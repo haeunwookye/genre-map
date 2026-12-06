@@ -166,6 +166,11 @@
               "id": "dream-pop",
               "name": "Dream Pop",
               "desc": ""
+            },
+            {
+              "id": "shoegaze",
+              "name": "Shoegaze",
+              "desc": ""
             }
           ]
         }
