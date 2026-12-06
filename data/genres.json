@@ -40,7 +40,14 @@
     {
       "id": "experimental-rock",
       "name": "Experimental Rock",
-      "desc": ""
+      "desc": "",
+      "children": [
+        {
+          "id": "krautrock",
+          "name": "KrautRock",
+          "desc": ""
+        }
+      ]
     },
     {
       "id": "psychedelic-rock",
