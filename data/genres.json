@@ -122,6 +122,11 @@
               "id": "pop-punk",
               "name": "Pop Punk",
               "desc": ""
+            },
+            {
+              "id": "emo-core",
+              "name": "Emo Core",
+              "desc": ""
             }
           ]
         }
