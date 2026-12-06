@@ -46,6 +46,11 @@
       "desc": ""
     },
     {
+      "id": "electronic-rock",
+      "name": "Electronic Rock",
+      "desc": ""
+    },
+    {
       "id": "art-rock",
       "name": "Art Rock",
       "desc": "",
@@ -65,14 +70,12 @@
         {
           "id": "heavy-metal",
           "name": "Heavy Metal",
-          "desc": "",
-          "children": [
-            {
-              "id": "extreme-metal",
-              "name": "Extreme Metal",
-              "desc": ""
-            }
-          ]
+          "desc": ""
+        },
+        {
+          "id": "extreme-metal",
+          "name": "Extreme Metal",
+          "desc": ""
         },
         {
           "id": "progressive-metal",
@@ -167,6 +170,33 @@
       "desc": "",
       "children": [
         {
+          "id": "alternative-rock",
+          "name": "Alternative Rock",
+          "desc": "",
+          "children": [
+            {
+              "id": "jangle-pop",
+              "name": "Jangle Pop",
+              "desc": ""
+            },
+            {
+              "id": "noise-pop",
+              "name": "Noise Pop",
+              "desc": ""
+            },
+            {
+              "id": "dream-pop",
+              "name": "Dream Pop",
+              "desc": ""
+            },
+            {
+              "id": "shoegaze",
+              "name": "Shoegaze",
+              "desc": ""
+            }
+          ]
+        },
+        {
           "id": "grunge",
           "name": "Grunge",
           "desc": "",
@@ -199,33 +229,6 @@
           "id": "post-rock",
           "name": "Post Rock",
           "desc": ""
-        },
-        {
-          "id": "alternative-rock",
-          "name": "Alternative Rock",
-          "desc": "",
-          "children": [
-            {
-              "id": "jangle-pop",
-              "name": "Jangle Pop",
-              "desc": ""
-            },
-            {
-              "id": "noise-pop",
-              "name": "Noise Pop",
-              "desc": ""
-            },
-            {
-              "id": "dream-pop",
-              "name": "Dream Pop",
-              "desc": ""
-            },
-            {
-              "id": "shoegaze",
-              "name": "Shoegaze",
-              "desc": ""
-            }
-          ]
         }
       ]
     }
