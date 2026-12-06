@@ -112,6 +112,11 @@
           "id": "post-punk",
           "name": "Post Punk",
           "desc": ""
+        },
+        {
+          "id": "punk-rock",
+          "name": "Punk Rock",
+          "desc": ""
         }
       ]
     },
