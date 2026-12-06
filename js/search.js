@@ -7,13 +7,12 @@ const normQ = (s) =>
   String(s ?? "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").normalize("NFC")
     .replace(/&/g, "and").replace(/[^a-z0-9\u3131-\u318e\uac00-\ud7a3]/g, "");
 
-/* 점수: 정확히 같음 3, 앞부분 일치 2, 포함 1, 없음 0 */
+/* 점수: 정확히 같음 3, 앞부분부터 일치 2, 그 외 0 */
 function matchScore(text, q) {
   const t = normQ(text);
   if (!t || !q) return 0;
   if (t === q) return 3;
-  if (t.startsWith(q)) return 2;
-  return t.includes(q) ? 1 : 0;
+  return t.startsWith(q) ? 2 : 0; // 이름 앞에서부터 순서대로 맞아야 함 (중간 글자 포함은 제외)
 }
 
 function searchAll(raw) {
