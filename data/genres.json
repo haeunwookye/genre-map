@@ -117,6 +117,11 @@
               "id": "gothic-rock",
               "name": "Gothic Rock",
               "desc": ""
+            },
+            {
+              "id": "post-punk-revival",
+              "name": "Post Punk Revival",
+              "desc": ""
             }
           ]
         },
