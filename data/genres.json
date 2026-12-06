@@ -46,6 +46,11 @@
           "id": "piano-rock",
           "name": "Piano Rock",
           "desc": ""
+        },
+        {
+          "id": "baroque-pop",
+          "name": "Baroque Pop",
+          "desc": ""
         }
       ]
     },
