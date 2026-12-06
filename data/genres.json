@@ -46,6 +46,11 @@
           "id": "krautrock",
           "name": "KrautRock",
           "desc": ""
+        },
+        {
+          "id": "noise-rock",
+          "name": "Noise Rock",
+          "desc": ""
         }
       ]
     },
