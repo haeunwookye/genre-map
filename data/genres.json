@@ -30,6 +30,11 @@
               "id": "blues-rock",
               "name": "Blues Rock",
               "desc": ""
+            },
+            {
+              "id": "country-rock",
+              "name": "Country Rock",
+              "desc": ""
             }
           ]
         }
