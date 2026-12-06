@@ -122,6 +122,11 @@
               "id": "post-punk-revival",
               "name": "Post Punk Revival",
               "desc": ""
+            },
+            {
+              "id": "modern-post-punk",
+              "name": "Modern Post Punk",
+              "desc": ""
             }
           ]
         },
