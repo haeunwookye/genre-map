@@ -128,7 +128,14 @@
         {
           "id": "britpop",
           "name": "Britpop",
-          "desc": ""
+          "desc": "",
+          "children": [
+            {
+              "id": "post-britpop",
+              "name": "Post Britpop",
+              "desc": ""
+            }
+          ]
         },
         {
           "id": "indie-rock",
