@@ -116,7 +116,14 @@
         {
           "id": "punk-rock",
           "name": "Punk Rock",
-          "desc": ""
+          "desc": "",
+          "children": [
+            {
+              "id": "pop-punk",
+              "name": "Pop Punk",
+              "desc": ""
+            }
+          ]
         }
       ]
     },
