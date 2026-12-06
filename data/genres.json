@@ -111,7 +111,14 @@
         {
           "id": "post-punk",
           "name": "Post Punk",
-          "desc": ""
+          "desc": "",
+          "children": [
+            {
+              "id": "gothic-rock",
+              "name": "Gothic Rock",
+              "desc": ""
+            }
+          ]
         },
         {
           "id": "punk-rock",
