@@ -35,6 +35,11 @@
               "id": "country-rock",
               "name": "Country Rock",
               "desc": ""
+            },
+            {
+              "id": "southern-rock",
+              "name": "Southern Rock",
+              "desc": ""
             }
           ]
         }
