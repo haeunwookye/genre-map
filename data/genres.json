@@ -161,6 +161,11 @@
               "id": "noise-pop",
               "name": "Noise Pop",
               "desc": ""
+            },
+            {
+              "id": "dream-pop",
+              "name": "Dream Pop",
+              "desc": ""
             }
           ]
         }
