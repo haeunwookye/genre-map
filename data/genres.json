@@ -192,6 +192,14 @@
               "id": "modern-post-punk",
               "name": "Modern Post Punk",
               "desc": ""
+            },
+            {
+              "id": "new-wave",
+              "name": "New Wave",
+              "desc": "",
+              "alsoUnder": [
+                "electronic-rock"
+              ]
             }
           ]
         },

@@ -466,6 +466,11 @@ function renderGenreEditor(id) {
           <label><input type="radio" name="g-side" value="right" ${g.side === "left" ? "" : "checked"}> 오른쪽 →</label>
         </div>
       </div>` : ""}
+    ${parent ? `
+      <div class="f">바로가기로도 보여 줄 장르 <small>— 원래 자리는 그대로 두고, 고른 장르 아래에 점선 바로가기(↗)가 생겨요. 그 장르 페이지에 이 장르의 아티스트도 함께 나와요</small>
+        <div class="chips" id="g-also" style="margin:6px 0"></div>
+        <div class="field-row"><select id="g-also-add"></select></div>
+      </div>` : ""}
     <div class="ed-actions">
       <button class="btn primary" id="g-save">저장</button>
       ${parent ? `<button class="btn danger" id="g-del" ${canDelete ? "" : "disabled title='하위 장르나 아티스트가 있으면 지울 수 없어요'"}>삭제</button>` : ""}
@@ -479,6 +484,26 @@ function renderGenreEditor(id) {
     </div>`;
 
   const $ = (s) => document.getElementById(s);
+
+  /* 바로가기 부모 고르기: 자기 자신, 자기 하위 장르, 원래 부모, 최상위는 제외 */
+  let also = [...(g.alsoUnder || [])];
+  const own = new Set();
+  (function walk(n) { own.add(n.id); (n.children || []).forEach(walk); })(g);
+  const drawAlso = () => {
+    if (!$("g-also")) return;
+    $("g-also").innerHTML = also.map((pid, i) => `
+      <span class="chip ed-chip chip-alias">${esc(findGenre(pid)?.g.name || pid)} ↗<button data-also-rm="${i}" title="빼기">×</button></span>`).join("")
+      || `<span class="hint">없음</span>`;
+    $("g-also-add").innerHTML = `<option value="">장르 선택…</option>` + flatGenres()
+      .filter(({ g: x, depth }) => depth > 0 && !own.has(x.id) && x.id !== parent?.id && !also.includes(x.id))
+      .map(({ g: x, depth }) => `<option value="${esc(x.id)}">${"　".repeat(depth - 1)}${esc(x.name)}</option>`).join("");
+  };
+  if ($("g-also")) {
+    $("g-also").onclick = (e) => { const b = e.target.closest("[data-also-rm]"); if (b) { also.splice(+b.dataset.alsoRm, 1); drawAlso(); } };
+    $("g-also-add").onchange = (e) => { if (e.target.value) also.push(e.target.value); drawAlso(); };
+    drawAlso();
+  }
+
   $("c-name").oninput = () => { if (!$("c-id").dataset.touched) $("c-id").value = slugify($("c-name").value); };
   $("c-id").oninput = () => { $("c-id").dataset.touched = "1"; };
 
@@ -487,6 +512,7 @@ function renderGenreEditor(id) {
     if (!name) return toast("이름을 입력해 주세요.", "err");
     g.name = name;
     g.desc = $("g-desc").value.trim();
+    if (parent) { if (also.length) g.alsoUnder = also; else delete g.alsoUnder; }
     const side = document.querySelector('input[name="g-side"]:checked')?.value;
     if (side === "left") g.side = "left";
     else if (side === "right") delete g.side;
@@ -506,6 +532,10 @@ function renderGenreEditor(id) {
     if (!canDelete || !confirm(`"${g.name}" 장르를 삭제할까요?`)) return;
     parent.children = parent.children.filter((c) => c.id !== g.id);
     if (!parent.children.length) delete parent.children;
+    // 다른 장르의 바로가기 목록에서도 지우기
+    flatGenres().forEach(({ g: x }) => {
+      if (x.alsoUnder) { x.alsoUnder = x.alsoUnder.filter((pid) => pid !== g.id); if (!x.alsoUnder.length) delete x.alsoUnder; }
+    });
     if (!(await commitGenres(`장르 삭제: ${g.name}`, $("g-del")))) return;
     location.hash = `#/edit/genres/${encodeURIComponent(parent.id)}`;
   };

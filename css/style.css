@@ -664,3 +664,12 @@ img.avatar, .album img, .popup-photo img, .album-row img { font-size: 0; color: 
 .seg label + label { border-left: 1px solid var(--line); }
 .seg input { accent-color: var(--accent); }
 .seg label:has(input:checked) { background: var(--accent-soft); color: var(--accent); }
+
+/* 바로가기 장르 (다른 부모에도 속한 장르) */
+.node.alias circle { stroke: #8f8e96; stroke-dasharray: 2.5 2; fill: var(--panel); }
+.node.alias text { fill: var(--muted); font-style: italic; }
+.node.alias text:hover { fill: var(--accent); }
+.chip-alias { border-style: dashed; color: var(--muted); }
+.also-in { color: var(--muted); font-size: 14px; margin: -4px 0 14px; }
+.also-in a { color: var(--text); text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 3px; }
+.also-in a:hover { color: var(--accent); }

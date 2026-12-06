@@ -85,3 +85,13 @@ python3 -m http.server 8000
 ## 출처
 
 세계지도 경계 데이터: [Natural Earth](https://www.naturalearthdata.com/) (퍼블릭 도메인), [world-atlas](https://github.com/topojson/world-atlas) (ISC 라이선스)를 국가 코드 기준으로 변환해 `data/world-110m.json`에 넣었어요.
+
+### 여러 장르에 속하는 장르 (바로가기)
+
+장르는 진짜 자리를 한 곳에만 두고, 다른 부모 장르 아래에는 **바로가기**(트리에서 점선 `↗`)로 보여 줄 수 있어요. 편집 화면 → 장르 → "바로가기로도 보여 줄 장르"에서 고르거나, 파일에 직접 이렇게 써요.
+
+```json
+{ "id": "new-wave", "name": "New Wave", "alsoUnder": ["electronic-rock"] }
+```
+
+바로가기가 걸린 장르 페이지에는 그 장르의 아티스트도 함께 나오고, 아티스트 수는 두 번 세지 않아요.

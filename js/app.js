@@ -35,13 +35,16 @@ const normCountry = (c) => {
 const decadeOf = (y) => (y ? Math.floor(y / 10) * 10 : null);
 
 /* 장르 id와 그 하위 장르 id 전부 */
+/* 장르 id와 그 하위 장르 id 전부. 바로가기(다른 부모에도 속한 장르)와 그 하위 장르도 포함 */
 function descendantIds(id) {
-  const out = [];
+  const seen = new Set();
   (function walk(g) {
-    out.push(g.id);
+    if (!g || seen.has(g.id)) return;
+    seen.add(g.id);
     (g.children || []).forEach(walk);
+    (g.aliasChildren || []).forEach(walk);
   })(state.genres.get(id));
-  return out;
+  return [...seen];
 }
 function genrePath(id) {
   const path = [];
@@ -82,6 +85,15 @@ function setData(genres, artists) {
     node.children = (g.children || []).map((c) => index(c, node));
     return node;
   })(genres, null);
+
+  // 바로가기: "alsoUnder": ["부모 id", …] 가 있으면 그 부모 아래에도 표시
+  state.genres.forEach((g) => { g.aliasChildren = []; });
+  state.genres.forEach((g) => {
+    (g.alsoUnder || []).forEach((pid) => {
+      const p = state.genres.get(pid);
+      if (p && p !== g && p !== g.parent) p.aliasChildren.push(g);
+    });
+  });
 
   artists.forEach((a) => { a.country = normCountry(a.country); });
   state.artists = artists;
@@ -138,8 +150,15 @@ function renderHome() {
   const zoom = d3.zoom().scaleExtent([0.3, 2.5]).on("zoom", (e) => g.attr("transform", e.transform));
   svg.call(zoom).on("dblclick.zoom", null);
 
-  const root = d3.hierarchy(state.root);
-  root.each((d) => { d.count = artistsIn(d.data.id).length; });
+  // 트리: 진짜 하위 장르 + 바로가기 노드(점선, 누르면 진짜 장르로 이동)
+  const root = d3.hierarchy(state.root, (g) => {
+    if (g.aliasOf) return null;
+    const kids = [...(g.children || [])];
+    (state.genres.get(g.id)?.aliasChildren || []).forEach((t) =>
+      kids.push({ id: `alias:${g.id}:${t.id}`, name: t.name, aliasOf: t.id }));
+    return kids.length ? kids : null;
+  });
+  root.each((d) => { d.count = artistsIn(d.data.aliasOf || d.data.id).length; });
 
   const DX = 34, DY = 210;
   const layout = d3.tree().nodeSize([DX, DY]);
@@ -215,6 +234,7 @@ function renderHome() {
             .style("opacity", 0);
           n.append("circle").attr("r", 6).on("click", (e, d) => {
             e.stopPropagation();
+            if (d.data.aliasOf) { location.hash = `#/genre/${d.data.aliasOf}`; return; }
             toggle(d);
             update(d);
           });
@@ -223,7 +243,7 @@ function renderHome() {
             .attr("dy", (d) => (d.side ? "0.32em" : "-1.1em"))
             .attr("x", (d) => (d.side < 0 ? -12 : d.side > 0 ? 12 : 0))
             .attr("text-anchor", (d) => (d.side < 0 ? "end" : d.side > 0 ? "start" : "middle"))
-            .on("click", (e, d) => { location.hash = `#/genre/${d.data.id}`; });
+            .on("click", (e, d) => { location.hash = `#/genre/${d.data.aliasOf || d.data.id}`; });
           txt.append("tspan").attr("class", "label");
           txt.append("tspan").attr("class", "count").attr("dx", 6);
           return n;
@@ -235,8 +255,8 @@ function renderHome() {
           .remove()
       );
 
-    node.attr("class", (d) => `node${d._children ? " collapsed" : ""}${!d.children && !d._children ? " leaf" : ""}`);
-    node.select(".label").text((d) => d.data.name);
+    node.attr("class", (d) => `node${d._children ? " collapsed" : ""}${!d.children && !d._children ? " leaf" : ""}${d.data.aliasOf ? " alias" : ""}`);
+    node.select(".label").text((d) => (d.data.aliasOf ? `${d.data.name} ↗` : d.data.name));
     node.select(".count").text((d) => (d.count ? d.count : ""));
     node.each(function (d) {
       if (!labelW.has(d.data.id)) labelW.set(d.data.id, this.querySelector("text").getComputedTextLength());
@@ -310,6 +330,8 @@ function renderHome() {
 function renderGenre(id) {
   const genre = state.genres.get(id);
   const path = genrePath(id);
+  const subs = [...genre.children, ...(genre.aliasChildren || [])];
+  const alsoIn = (genre.alsoUnder || []).map((pid) => state.genres.get(pid)).filter(Boolean);
   const crumbs = [`<a href="#/">장르 트리</a>`]
     .concat(path.map((g) => `<a href="#/genre/${g.id}">${esc(g.name)}</a>`))
     .join(`<span class="sep">›</span>`);
@@ -323,9 +345,10 @@ function renderGenre(id) {
     <div class="crumbs">${crumbs}</div>
     <h1>${esc(genre.name)}</h1>
     ${genre.desc ? `<p class="lead">${esc(genre.desc)}</p>` : ""}
-    ${genre.children.length ? `
+    ${alsoIn.length ? `<p class="also-in">함께 속한 장르: ${alsoIn.map((p) => `<a href="#/genre/${p.id}">${esc(p.name)}</a>`).join(", ")}</p>` : ""}
+    ${subs.length ? `
       <div class="chips" style="margin-bottom:18px">
-        ${genre.children.map((c) => `<a class="chip" href="#/genre/${c.id}">${esc(c.name)} <span style="color:var(--muted)">${artistsIn(c.id).length || ""}</span></a>`).join("")}
+        ${subs.map((c) => `<a class="chip${c.parent !== genre ? " chip-alias" : ""}" href="#/genre/${c.id}" ${c.parent !== genre ? `title="${esc(c.name)}의 원래 자리: ${esc(c.parent?.name || "")}"` : ""}>${esc(c.name)}${c.parent !== genre ? " ↗" : ""} <span style="color:var(--muted)">${artistsIn(c.id).length || ""}</span></a>`).join("")}
       </div>` : ""}
     <div class="filters">
       <input type="search" id="f-q" class="filter-search" placeholder="이 장르에서 밴드 검색" autocomplete="off">
@@ -338,7 +361,7 @@ function renderGenre(id) {
       <label>정렬
         <select id="f-sort"><option value="debut">데뷔 연도순</option><option value="name">이름순</option></select>
       </label>
-      ${genre.children.length ? `<label><input type="checkbox" id="f-sub" checked> 하위 장르 포함</label>` : ""}
+      ${subs.length ? `<label><input type="checkbox" id="f-sub" checked> 하위 장르 포함</label>` : ""}
       <span class="result-count" id="count"></span>
     </div>
     <div class="artist-grid" id="list"></div>`;
