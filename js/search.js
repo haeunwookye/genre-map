@@ -1,5 +1,5 @@
 /* 검색: 상단 검색창 → #/search/<검색어>
- * 아티스트(이름, 멤버, 앨범, 나라)와 장르(이름, 설명)를 찾아 보여 줍니다.
+ * 장르 이름과 밴드 이름으로만 찾아 보여 줍니다.
  */
 
 /* 대소문자, 악센트, 띄어쓰기, 기호 무시 (예: "twentyone" → Twenty One Pilots, "motley" → Mötley Crüe) */
@@ -18,53 +18,33 @@ function matchScore(text, q) {
 
 function searchAll(raw) {
   const q = normQ(raw);
-  if (!q) return { artists: [], genres: [], countries: [] };
+  if (!q) return { artists: [], genres: [] };
 
-  const artists = [];
-  for (const a of state.artists) {
-    let score = matchScore(a.name, q) * 10;
-    let note = "";
-    if (!score) {
-      const m = (a.members || []).find((m) => matchScore(m.name, q));
-      if (m) { score = 5; note = `멤버: ${m.name}`; }
-    }
-    if (!score) {
-      const al = (a.albums || []).find((x) => matchScore(x.title, q));
-      if (al) { score = 4; note = `앨범: ${al.title}`; }
-    }
-    if (!score) {
-      const g = (a.genres || []).map((id) => state.genres.get(id)).find((g) => g && matchScore(g.name, q));
-      if (g) { score = 2; note = `장르: ${g.name}`; }
-    }
-    if (!score && a.country && matchScore(countryName(a.country), q)) {
-      score = 3; note = countryName(a.country);
-    }
-    if (score) artists.push({ a, score, note });
-  }
-  artists.sort((x, y) => y.score - x.score || x.a.name.localeCompare(y.a.name));
+  // 아티스트는 밴드 이름으로만 찾음
+  const artists = state.artists
+    .map((a) => ({ a, score: matchScore(a.name, q) }))
+    .filter((x) => x.score)
+    .sort((x, y) => y.score - x.score || x.a.name.localeCompare(y.a.name));
 
   const genres = [];
   for (const g of state.genres.values()) {
-    const score = matchScore(g.name, q) * 10 || matchScore(g.id, q) * 10 || (matchScore(g.desc, q) ? 1 : 0);
+    const score = matchScore(g.name, q);
     if (score) genres.push({ g, score });
   }
   genres.sort((x, y) => y.score - x.score || x.g.name.localeCompare(y.g.name));
 
-  const countries = [...new Set(state.artists.map((a) => a.country).filter(Boolean))]
-    .filter((c) => matchScore(countryName(c), q) || normQ(c) === q);
-
-  return { artists, genres, countries };
+  return { artists, genres };
 }
 
 function renderSearch(raw = "") {
   const input = document.getElementById("q");
   if (input && input.value !== raw && document.activeElement !== input) input.value = raw;
 
-  const { artists, genres, countries } = searchAll(raw);
+  const { artists, genres } = searchAll(raw);
   const total = artists.length + genres.length;
 
   if (!normQ(raw)) {
-    app.innerHTML = `<h1>검색</h1><p class="lead">위 검색창에 밴드 이름, 멤버, 앨범, 장르, 나라를 입력해 보세요.</p>`;
+    app.innerHTML = `<h1>검색</h1><p class="lead">위 검색창에 밴드 이름이나 장르를 입력해 보세요.</p>`;
     return;
   }
 
@@ -83,18 +63,13 @@ function renderSearch(raw = "") {
     <h1>“${esc(raw)}” 검색 결과</h1>
     <p class="lead">${total ? `아티스트 ${artists.length}팀 · 장르 ${genres.length}개` : "일치하는 결과가 없어요. 철자를 확인하거나 더 짧게 입력해 보세요."}</p>
 
-    ${countries.length ? `
-      <div class="chips" style="margin-bottom:8px">
-        ${countries.map((c) => `<a class="chip" href="#/map/${c}">${flag(c)} ${esc(countryName(c))} 지도에서 보기</a>`).join("")}
-      </div>` : ""}
-
     ${genres.length ? `
       <h2>장르 <small class="h-count">${genres.length}</small></h2>
       <div class="result-genres">${genreRows}</div>` : ""}
 
     ${artists.length ? `
       <h2>아티스트 <small class="h-count">${artists.length}</small></h2>
-      <div class="artist-grid">${artists.map(({ a, note }) => artistCard(a, note)).join("")}</div>` : ""}`;
+      <div class="artist-grid">${artists.map(({ a }) => artistCard(a)).join("")}</div>` : ""}`;
 }
 
 /* 상단 검색창 */

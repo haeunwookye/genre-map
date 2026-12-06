@@ -102,7 +102,7 @@ function route() {
   if (document.fullscreenElement) document.exitFullscreen();
   document.body.classList.remove("no-scroll");
 
-  if (parts[0] !== "search") { const q = document.getElementById("q"); if (q && document.activeElement !== q) q.value = ""; }
+  if (parts[0] !== "search") { const q = document.getElementById("q"); if (q) q.value = ""; }
 
   if (parts[0] === "genre" && state.genres.has(parts[1])) return renderGenre(parts[1]);
   if (parts[0] === "artist" && state.artistById.has(parts[1])) return renderArtist(parts[1]);
@@ -297,6 +297,7 @@ function renderGenre(id) {
         ${genre.children.map((c) => `<a class="chip" href="#/genre/${c.id}">${esc(c.name)} <span style="color:var(--muted)">${artistsIn(c.id).length || ""}</span></a>`).join("")}
       </div>` : ""}
     <div class="filters">
+      <input type="search" id="f-q" class="filter-search" placeholder="이 장르에서 밴드 검색" autocomplete="off">
       <label>데뷔 연대
         <select id="f-decade"><option value="">전체</option>${decades.map((d) => `<option value="${d}">${d}년대</option>`).join("")}</select>
       </label>
@@ -316,7 +317,9 @@ function renderGenre(id) {
     const includeSub = $("f-sub") ? $("f-sub").checked : true;
     const dec = $("f-decade").value;
     const cty = $("f-country").value;
+    const q = normQ($("f-q").value);
     let list = artistsIn(id, includeSub)
+      .filter((a) => !q || normQ(a.name).includes(q))
       .filter((a) => !dec || decadeOf(a.debut) === +dec)
       .filter((a) => !cty || a.country === cty);
     list.sort($("f-sort").value === "name"
@@ -326,9 +329,10 @@ function renderGenre(id) {
     $("count").textContent = `${list.length}팀`;
     $("list").innerHTML = list.length
       ? list.map(artistCard).join("")
-      : `<p class="empty">아직 등록된 아티스트가 없어요. data/artists.json 에 추가해 주세요.</p>`;
+      : `<p class="empty">${q || dec || cty ? "조건에 맞는 아티스트가 없어요." : "아직 등록된 아티스트가 없어요. 편집 화면에서 추가해 주세요."}</p>`;
   }
   ["f-decade", "f-country", "f-sort", "f-sub"].forEach((s) => $(s)?.addEventListener("change", draw));
+  $("f-q").addEventListener("input", draw);
   draw();
 }
 
