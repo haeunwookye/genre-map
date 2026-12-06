@@ -39,7 +39,8 @@
             {
               "id": "southern-rock",
               "name": "Southern Rock",
-              "desc": ""
+              "desc": "",
+              "side": "left"
             }
           ]
         }
