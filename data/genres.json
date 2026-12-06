@@ -51,6 +51,11 @@
           "id": "noise-rock",
           "name": "Noise Rock",
           "desc": ""
+        },
+        {
+          "id": "no-wave",
+          "name": "No Wave",
+          "desc": ""
         }
       ]
     },
