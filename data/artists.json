@@ -9,7 +9,59 @@
     "country": "US",
     "debut": 2009,
     "image": "https://dynamicmedia.livenationinternational.com/n/j/r/28ad095b-c0ec-4ef9-a96f-f0a9146c1b35.jpg?format=webp&width=3840&quality=75",
-    "summary": "멤버\n- Tyler Joseph (보컬, 피아노, 베이스)\n- Josh Dun (드럼, 퍼커션)",
+    "summary": "락, 랩, 포크, 일렉트로닉 등의 여러 장르를 본인들만의 색깔로 소화하여 하나로 규정할 수 없는 음악을 보여주고 있다. 멤버는 타일러, 조쉬 두 명이지만 그들이 무대에서 보여주는 에너지는 상상 그 이상으로, 현재까지도 활발히 활동하며 수많은 팬층을 보유하고 있다.\n\n현재는 2025년 Blurryface 앨범부터 시작된 Dema 세계관을 6집 Breach로 마무리지었으며 2집부터 6집까지의 장대한 세계관 스토리를 마무리하는 투어를 진행 중이다.\n\n이 밴드는 Fueled by Ramen 소속사를 만나기 전까지 낸 앨범 2장이 있는데, 팬들은 이것들까지 정규앨범으로 보느냐 보지 않느냐가 큰 논쟁이다. 타일러와 조쉬는 공식적으로는 Vessel을 1집으로 생각한다고 밝힘과 동시에, 앞에 두 앨범이 없었다면 그 이후 앨범들 또한 탄생하지 못하였을 거라며 깊은 애정을 드러낸 바 있다.",
+    "members": [
+      {
+        "name": "Tyler Joseph",
+        "role": "보컬, 피아노, 베이스"
+      },
+      {
+        "name": "Josh Dun",
+        "role": "드럼, 퍼커션"
+      }
+    ],
+    "albums": [
+      {
+        "title": "Twenty One Pilots (비정규)",
+        "year": 2009,
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4pvh5baHSnVhUa0kTvOg-2sIMNiF0RtQpAqQWUO0IGQ&s=10"
+      },
+      {
+        "title": "Regional At Best (비정규)",
+        "year": 2011,
+        "image": "https://cdn-images.dzcdn.net/images/cover/e276d1f527dc726a47cb10a87cf90742/0x1900-000000-80-0-0.jpg"
+      },
+      {
+        "title": "Vessel",
+        "year": 2013,
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFz5vcaya2ptTMjcXNkqOjnXuYTFKDdDg0OUH3lDN-1MceGYSHklVF8tYA&s=10"
+      },
+      {
+        "title": "Blurryface",
+        "year": 2015,
+        "image": "https://upload.wikimedia.org/wikipedia/en/7/7d/Blurryface_by_Twenty_One_Pilots.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original"
+      },
+      {
+        "title": "Trench",
+        "year": 2018,
+        "image": "https://i.scdn.co/image/ab67616d0000b273d1d301e737da4324479c6660"
+      },
+      {
+        "title": "Scaled and Icy",
+        "year": 2021,
+        "image": "https://i.scdn.co/image/ab67616d00001e027c693d6ed6dff0d48cf15c23"
+      },
+      {
+        "title": "Clancy",
+        "year": 2024,
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzjYsUm-9fEZUKOY3KeSrd_LhW18HQ3uKU9puy4gmkxeM5dlYbrQ9Zbr-5&s=10"
+      },
+      {
+        "title": "Breach",
+        "year": 2025,
+        "image": "https://i.scdn.co/image/ab67616d0000b2739c5a3160cc1a6ef5efdaf80a"
+      }
+    ],
     "links": {
       "spotify": "https://open.spotify.com/intl-ko/artist/3YQKmKGau1PzlVlkL1iodx",
       "rym": "https://rateyourmusic.com/artist/twenty-one-pilots",
