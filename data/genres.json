@@ -123,7 +123,14 @@
         {
           "id": "grunge",
           "name": "Grunge",
-          "desc": ""
+          "desc": "",
+          "children": [
+            {
+              "id": "post-grunge",
+              "name": "Post Grunge",
+              "desc": ""
+            }
+          ]
         },
         {
           "id": "britpop",
