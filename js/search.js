@@ -15,13 +15,20 @@ function matchScore(text, q) {
   return t.startsWith(q) ? 2 : 0; // 이름 앞에서부터 순서대로 맞아야 함 (중간 글자 포함은 제외)
 }
 
+/* 밴드 이름 검색: 앞부분부터 일치. "The"로 시작하면 The를 빼고도 찾을 수 있음 (beatles → The Beatles) */
+function nameScore(name, q) {
+  const s1 = matchScore(name, q);
+  const bare = String(name ?? "").replace(/^\s*the\s+/i, "");
+  return bare === name ? s1 : Math.max(s1, matchScore(bare, q));
+}
+
 function searchAll(raw) {
   const q = normQ(raw);
   if (!q) return { artists: [], genres: [] };
 
   // 아티스트는 밴드 이름으로만 찾음
   const artists = state.artists
-    .map((a) => ({ a, score: matchScore(a.name, q) }))
+    .map((a) => ({ a, score: nameScore(a.name, q) }))
     .filter((x) => x.score)
     .sort((x, y) => y.score - x.score || x.a.name.localeCompare(y.a.name));
 

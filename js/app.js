@@ -319,7 +319,7 @@ function renderGenre(id) {
     const cty = $("f-country").value;
     const q = normQ($("f-q").value);
     let list = artistsIn(id, includeSub)
-      .filter((a) => !q || normQ(a.name).startsWith(q))
+      .filter((a) => !q || nameScore(a.name, q) > 0)
       .filter((a) => !dec || decadeOf(a.debut) === +dec)
       .filter((a) => !cty || a.country === cty);
     list.sort($("f-sort").value === "name"
