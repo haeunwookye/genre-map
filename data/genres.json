@@ -45,7 +45,14 @@
     {
       "id": "psychedelic-rock",
       "name": "Psychedelic Rock",
-      "desc": ""
+      "desc": "",
+      "children": [
+        {
+          "id": "psychedelic-pop",
+          "name": "Psychedelic Pop",
+          "desc": ""
+        }
+      ]
     },
     {
       "id": "progressive-rock",
