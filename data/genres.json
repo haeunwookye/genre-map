@@ -51,6 +51,11 @@
           "id": "baroque-pop",
           "name": "Baroque Pop",
           "desc": ""
+        },
+        {
+          "id": "arena-rock",
+          "name": "Arena Rock",
+          "desc": ""
         }
       ]
     },
