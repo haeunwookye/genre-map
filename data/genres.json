@@ -112,6 +112,11 @@
               "id": "post-hardcore",
               "name": "Post Hardcore",
               "desc": ""
+            },
+            {
+              "id": "metalcore",
+              "name": "Metalcore",
+              "desc": ""
             }
           ]
         },
