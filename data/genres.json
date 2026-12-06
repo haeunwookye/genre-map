@@ -150,7 +150,14 @@
         {
           "id": "alternative-rock",
           "name": "Alternative Rock",
-          "desc": ""
+          "desc": "",
+          "children": [
+            {
+              "id": "jangle-pop",
+              "name": "Jangle Pop",
+              "desc": ""
+            }
+          ]
         }
       ]
     }
