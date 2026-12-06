@@ -7,7 +7,14 @@
       "id": "rock-n-roll",
       "name": "Rock'n Roll",
       "side": "left",
-      "desc": ""
+      "desc": "",
+      "children": [
+        {
+          "id": "surf-rock",
+          "name": "Surf Rock",
+          "desc": ""
+        }
+      ]
     },
     {
       "id": "pop-rock",
