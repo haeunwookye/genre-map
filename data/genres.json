@@ -56,6 +56,11 @@
           "id": "psychedelic-folk",
           "name": "Psychedelic Folk",
           "desc": ""
+        },
+        {
+          "id": "neo-psychedelia",
+          "name": "Neo Psychedelia",
+          "desc": ""
         }
       ]
     },
