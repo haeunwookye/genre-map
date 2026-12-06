@@ -6,16 +6,19 @@
     {
       "id": "rock-n-roll",
       "name": "Rock'n Roll",
+      "side": "left",
       "desc": ""
     },
     {
       "id": "pop-rock",
       "name": "Pop Rock",
+      "side": "left",
       "desc": ""
     },
     {
       "id": "folk-rock",
       "name": "Folk Rock",
+      "side": "left",
       "desc": "",
       "children": [
         {
@@ -28,6 +31,7 @@
     {
       "id": "hard-rock",
       "name": "Hard Rock",
+      "side": "left",
       "desc": "",
       "children": [
         {
@@ -40,6 +44,7 @@
     {
       "id": "experimental-rock",
       "name": "Experimental Rock",
+      "side": "left",
       "desc": "",
       "children": [
         {
@@ -62,6 +67,7 @@
     {
       "id": "psychedelic-rock",
       "name": "Psychedelic Rock",
+      "side": "left",
       "desc": "",
       "children": [
         {
@@ -84,16 +90,19 @@
     {
       "id": "progressive-rock",
       "name": "Progressive Rock",
+      "side": "left",
       "desc": ""
     },
     {
       "id": "electronic-rock",
       "name": "Electronic Rock",
+      "side": "left",
       "desc": ""
     },
     {
       "id": "art-rock",
       "name": "Art Rock",
+      "side": "left",
       "desc": "",
       "children": [
         {

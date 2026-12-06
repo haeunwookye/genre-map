@@ -144,6 +144,30 @@ function renderHome() {
   const DX = 34, DY = 210;
   const layout = d3.tree().nodeSize([DX, DY]);
 
+  /* 양쪽 가지: 최상위 장르에 "side": "left" 가 있으면 왼쪽, 없으면 오른쪽으로 뻗음 */
+  root.each((d) => {
+    if (!d.parent) { d.side = 0; return; }
+    let a = d;
+    while (a.depth > 1) a = a.parent;
+    d.side = a.data.side === "left" ? -1 : 1;
+  });
+  function layoutBoth() {
+    const kids = root.children;
+    if (kids) {
+      for (const side of [-1, 1]) {
+        const part = kids.filter((c) => c.side === side);
+        if (!part.length) continue;
+        root.children = part;
+        layout(root);
+        const rx = root.x;
+        root.descendants().forEach((d) => { if (d !== root) { d.x -= rx; d.y *= side; } });
+      }
+      root.children = kids;
+    }
+    root.x = 0;
+    root.y = 0;
+  }
+
   const DUR = 550;
   const EASE = d3.easeCubicInOut;
   const diagonal = d3.linkHorizontal().x((p) => p.y).y((p) => p.x);
@@ -156,7 +180,7 @@ function renderHome() {
 
   /* source: 펼치거나 접은 기준 노드 — 새 가지는 여기서 자라나고, 접힌 가지는 여기로 들어감 */
   function update(source = root) {
-    layout(root);
+    layoutBoth();
     const nodes = root.descendants();
     const links = root.links();
     const t = d3.transition().duration(DUR).ease(EASE);
@@ -194,7 +218,11 @@ function renderHome() {
             toggle(d);
             update(d);
           });
-          const txt = n.append("text").attr("dy", "0.32em").attr("x", 12)
+          // 글자 위치: 오른쪽 가지는 점 오른쪽, 왼쪽 가지는 점 왼쪽, 가운데(Rock)는 점 위
+          const txt = n.append("text")
+            .attr("dy", (d) => (d.side ? "0.32em" : "-1.1em"))
+            .attr("x", (d) => (d.side < 0 ? -12 : d.side > 0 ? 12 : 0))
+            .attr("text-anchor", (d) => (d.side < 0 ? "end" : d.side > 0 ? "start" : "middle"))
             .on("click", (e, d) => { location.hash = `#/genre/${d.data.id}`; });
           txt.append("tspan").attr("class", "label");
           txt.append("tspan").attr("class", "count").attr("dx", 6);
@@ -224,15 +252,18 @@ function renderHome() {
   function fit() {
     if (!svg.node().isConnected) return; // 다른 화면으로 이동한 뒤에는 무시
     const nodes = root.descendants();
-    const x0 = d3.min(nodes, (d) => d.x) - DX / 2;
+    const w = (d) => labelW.get(d.data.id) || 80;
+    const x0 = d3.min(nodes, (d) => d.x - (d.side ? 0 : 24)) - DX / 2;
     const x1 = d3.max(nodes, (d) => d.x) + DX / 2;
-    const y0 = d3.min(nodes, (d) => d.y) - 12;
-    const y1 = d3.max(nodes, (d) => d.y + 20 + (labelW.get(d.data.id) || 80));
-    const { width, height } = svg.node().getBoundingClientRect();
-    if (!width || !height) return;
-    const k = Math.min(1.4, 0.9 * Math.min(width / (y1 - y0), height / (x1 - x0)));
+    const y0 = d3.min(nodes, (d) => (d.side < 0 ? d.y - 20 - w(d) : d.side ? d.y - 12 : d.y - w(d) / 2));
+    const y1 = d3.max(nodes, (d) => (d.side > 0 ? d.y + 20 + w(d) : d.side ? d.y + 12 : d.y + w(d) / 2));
+    const { width, height: fullH } = svg.node().getBoundingClientRect();
+    if (!width || !fullH) return;
+    const TOP = 56, BOTTOM = 28; // 위쪽 버튼, 아래쪽 안내 문구 자리 비우기
+    const height = fullH - TOP - BOTTOM;
+    const k = Math.min(1.4, 0.94 * Math.min(width / (y1 - y0), height / (x1 - x0)));
     const tx = width / 2 - k * ((y0 + y1) / 2);
-    const ty = height / 2 - k * ((x0 + x1) / 2);
+    const ty = TOP + height / 2 - k * ((x0 + x1) / 2);
     svg.transition().duration(DUR).ease(EASE).call(zoom.transform, d3.zoomIdentity.translate(tx, ty).scale(k));
   }
 

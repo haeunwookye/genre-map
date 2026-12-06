@@ -459,6 +459,13 @@ function renderGenreEditor(id) {
     <p class="hint">ID: <code>${esc(g.id)}</code>${parent ? ` · 상위 장르: ${esc(parent.name)}` : " · 최상위 장르"}</p>
     <label class="f">이름<input id="g-name" value="${esc(g.name)}"></label>
     <label class="f">설명<textarea id="g-desc" rows="3">${esc(g.desc || "")}</textarea></label>
+    ${parent && !parent.parent ? `
+      <div class="f">트리에서 뻗는 방향
+        <div class="seg" id="g-side">
+          <label><input type="radio" name="g-side" value="left" ${g.side === "left" ? "checked" : ""}> ← 왼쪽</label>
+          <label><input type="radio" name="g-side" value="right" ${g.side === "left" ? "" : "checked"}> 오른쪽 →</label>
+        </div>
+      </div>` : ""}
     <div class="ed-actions">
       <button class="btn primary" id="g-save">저장</button>
       ${parent ? `<button class="btn danger" id="g-del" ${canDelete ? "" : "disabled title='하위 장르나 아티스트가 있으면 지울 수 없어요'"}>삭제</button>` : ""}
@@ -480,6 +487,9 @@ function renderGenreEditor(id) {
     if (!name) return toast("이름을 입력해 주세요.", "err");
     g.name = name;
     g.desc = $("g-desc").value.trim();
+    const side = document.querySelector('input[name="g-side"]:checked')?.value;
+    if (side === "left") g.side = "left";
+    else if (side === "right") delete g.side;
     if (!(await commitGenres(`장르 수정: ${name}`, $("g-save")))) return;
     renderEditor("genres", g.id);
   };

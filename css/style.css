@@ -657,3 +657,10 @@ img.avatar, .album img, .popup-photo img, .album-row img { font-size: 0; color: 
 }
 .filter-search:focus { outline: none; border-color: var(--accent); }
 .filter-search::-webkit-search-cancel-button { filter: grayscale(1) invert(0.6); }
+
+/* 편집: 좌우 선택 */
+.seg { display: inline-flex; margin-top: 6px; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+.seg label { display: flex; align-items: center; gap: 6px; padding: 7px 14px; cursor: pointer; color: var(--text); font-size: 14px; }
+.seg label + label { border-left: 1px solid var(--line); }
+.seg input { accent-color: var(--accent); }
+.seg label:has(input:checked) { background: var(--accent-soft); color: var(--accent); }
