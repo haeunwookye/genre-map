@@ -102,10 +102,13 @@ function route() {
   if (document.fullscreenElement) document.exitFullscreen();
   document.body.classList.remove("no-scroll");
 
+  if (parts[0] !== "search") { const q = document.getElementById("q"); if (q && document.activeElement !== q) q.value = ""; }
+
   if (parts[0] === "genre" && state.genres.has(parts[1])) return renderGenre(parts[1]);
   if (parts[0] === "artist" && state.artistById.has(parts[1])) return renderArtist(parts[1]);
   if (parts[0] === "map") return renderMap(parts[1]);
   if (parts[0] === "edit") return renderEditor(parts[1], parts[2]);
+  if (parts[0] === "search") return renderSearch(parts.slice(1).join("/"));
   return renderHome();
 }
 const setNav = (k) => document.querySelector(`[data-nav="${k}"]`)?.classList.add("active");
@@ -338,12 +341,13 @@ function avatar(a, cls = "avatar") {
   return `<div class="${cls} initials" style="background:hsl(${h} 45% 32%)">${esc(initials)}</div>`;
 }
 
-function artistCard(a) {
+function artistCard(a, note = "") {
   return `
     <button class="artist-tile" data-artist="${esc(a.id)}">
       ${avatar(a)}
       <div class="name">${esc(a.name)}</div>
       <div class="meta">${flag(a.country)} ${esc(countryName(a.country))}${a.debut ? ` · ${a.debut}` : ""}</div>
+      ${note ? `<div class="match-note">${esc(note)}</div>` : ""}
     </button>`;
 }
 
