@@ -13,6 +13,11 @@
           "id": "surf-rock",
           "name": "Surf Rock",
           "desc": ""
+        },
+        {
+          "id": "garage-rock",
+          "name": "Garage Rock",
+          "desc": ""
         }
       ]
     },
