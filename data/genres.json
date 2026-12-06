@@ -36,6 +36,11 @@
           "id": "soft-rock",
           "name": "Soft Rock",
           "desc": ""
+        },
+        {
+          "id": "power-pop",
+          "name": "Power Pop",
+          "desc": ""
         }
       ]
     },
