@@ -30,7 +30,14 @@
       "id": "pop-rock",
       "name": "Pop Rock",
       "side": "left",
-      "desc": ""
+      "desc": "",
+      "children": [
+        {
+          "id": "soft-rock",
+          "name": "Soft Rock",
+          "desc": ""
+        }
+      ]
     },
     {
       "id": "folk-rock",
