@@ -41,6 +41,11 @@
           "id": "power-pop",
           "name": "Power Pop",
           "desc": ""
+        },
+        {
+          "id": "piano-rock",
+          "name": "Piano Rock",
+          "desc": ""
         }
       ]
     },
