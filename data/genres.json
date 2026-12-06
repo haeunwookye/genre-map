@@ -277,7 +277,10 @@
             {
               "id": "jangle-pop",
               "name": "Jangle Pop",
-              "desc": ""
+              "desc": "",
+              "alsoUnder": [
+                "pop-rock"
+              ]
             },
             {
               "id": "noise-pop",
