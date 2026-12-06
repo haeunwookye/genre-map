@@ -18,6 +18,11 @@
           "id": "garage-rock",
           "name": "Garage Rock",
           "desc": ""
+        },
+        {
+          "id": "british-invasion",
+          "name": "British Invasion",
+          "desc": ""
         }
       ]
     },
