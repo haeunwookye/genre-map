@@ -157,7 +157,47 @@
     "country": "US",
     "debut": 1991,
     "image": "https://cdn.hmmagazine.com/wp-content/uploads/2015/11/17142133/ratm-live-at-finsbury-park.jpg",
-    "summary": "멤버\n- Zack de la Rocha (보컬, 랩)\n- Tom Morello (기타)\n- Tim Commerford (베이스)\n- Brad Wilk (드럼)",
+    "summary": "90년대 새로운 랩 메탈의 시작을 알린 극좌밴드이다. 이들의 정치 성향은 거의 모든 노래에서 들어나며 실제 사회운동으로 실천하는 밴드로도 유명하다.\n\n하지만 정치적 성향을 제외하고 봐도 이들의 노래들은 한 장르를 창조했다할 정도로 독보적이며 강력한 사운드와 중독적인 리프를 보여준다. 톰 모렐로는 현대판 지미 헨드릭스라 불릴 정도의 독창적인 기타 사운드를 선보이며 나머지 멤버들의 기량 또한 훌륭하여 매 공연 폭발적인 에너지를 보여준다.",
+    "members": [
+      {
+        "name": "Zack de la Rocha",
+        "role": "보컬, 랩"
+      },
+      {
+        "name": "Tom Morello",
+        "role": "기타"
+      },
+      {
+        "name": "Tim Commerford",
+        "role": "베이스"
+      },
+      {
+        "name": "Brad Wilk",
+        "role": "드럼"
+      }
+    ],
+    "albums": [
+      {
+        "title": "Rage Against the Machine",
+        "year": 1992,
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVKrJtAasS5EnV4wI5Z6cPLu16_XDMckx55VA8lGZ6gsY0t9VktBQNng6O&s=10"
+      },
+      {
+        "title": "Evil Empire",
+        "year": 1996,
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlaMbVm_DFEqZLsyxG7BVzvME6sP8UmxDOy5foQ9db5Q&s=10"
+      },
+      {
+        "title": "The Battle of Los Angeles",
+        "year": 1999,
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCRPaRO9lzPTczzJL9WpUB3rZISlu0Kh4E2dqWVk3uCw&s=10"
+      },
+      {
+        "title": "Renegades (커버 앨범)",
+        "year": 2000,
+        "image": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Rage_Against_the_Machine_-_Renegades_cover.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original"
+      }
+    ],
     "links": {
       "spotify": "https://open.spotify.com/intl-ko/artist/2d0hyoQ5ynDBnkvAbJKORj",
       "rym": "https://rateyourmusic.com/artist/rage-against-the-machine",
