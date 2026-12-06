@@ -51,6 +51,11 @@
           "id": "psychedelic-pop",
           "name": "Psychedelic Pop",
           "desc": ""
+        },
+        {
+          "id": "psychedelic-folk",
+          "name": "Psychedelic Folk",
+          "desc": ""
         }
       ]
     },
