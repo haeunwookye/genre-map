@@ -106,7 +106,14 @@
         {
           "id": "hardcore-punk",
           "name": "Hardcore Punk",
-          "desc": ""
+          "desc": "",
+          "children": [
+            {
+              "id": "post-hardcore",
+              "name": "Post Hardcore",
+              "desc": ""
+            }
+          ]
         },
         {
           "id": "post-punk",
