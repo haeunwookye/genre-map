@@ -24,7 +24,14 @@
         {
           "id": "roots-rock",
           "name": "Roots Rock",
-          "desc": ""
+          "desc": "",
+          "children": [
+            {
+              "id": "blues-rock",
+              "name": "Blues Rock",
+              "desc": ""
+            }
+          ]
         }
       ]
     },
