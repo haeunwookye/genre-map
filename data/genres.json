@@ -28,7 +28,14 @@
     {
       "id": "hard-rock",
       "name": "Hard Rock",
-      "desc": ""
+      "desc": "",
+      "children": [
+        {
+          "id": "aor",
+          "name": "AOR",
+          "desc": ""
+        }
+      ]
     },
     {
       "id": "experimental-rock",
