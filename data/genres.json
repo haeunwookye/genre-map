@@ -156,6 +156,11 @@
               "id": "jangle-pop",
               "name": "Jangle Pop",
               "desc": ""
+            },
+            {
+              "id": "noise-pop",
+              "name": "Noise Pop",
+              "desc": ""
             }
           ]
         }
