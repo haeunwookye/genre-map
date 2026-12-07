@@ -382,7 +382,7 @@ function renderGenre(id) {
 
     $("count").textContent = `${list.length}팀`;
     $("list").innerHTML = list.length
-      ? list.map(artistCard).join("")
+      ? list.map((a) => artistCard(a)).join("")
       : `<p class="empty">${q || dec || cty ? "조건에 맞는 아티스트가 없어요." : "아직 등록된 아티스트가 없어요. 편집 화면에서 추가해 주세요."}</p>`;
   }
   ["f-decade", "f-country", "f-sort", "f-sub"].forEach((s) => $(s)?.addEventListener("change", draw));
@@ -400,6 +400,7 @@ function avatar(a, cls = "avatar") {
 }
 
 function artistCard(a, note = "") {
+  if (typeof note !== "string") note = ""; // 숫자 등 엉뚱한 값이 들어와도 표시하지 않음
   return `
     <button class="artist-tile" data-artist="${esc(a.id)}">
       ${avatar(a)}
@@ -516,7 +517,7 @@ function renderArtist(id) {
 
     ${related.length ? `
       <h2>같은 장르의 아티스트</h2>
-      <div class="artist-grid">${related.map(artistCard).join("")}</div>` : ""}`;
+      <div class="artist-grid">${related.map((a) => artistCard(a)).join("")}</div>` : ""}`;
 }
 
 /* ---------- 시작 ---------- */
