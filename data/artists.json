@@ -281,5 +281,157 @@
       "wikipedia": "https://en.wikipedia.org/wiki/The_Smiths",
       "youtube": "https://www.youtube.com/@thesmithsofficial/videos"
     }
+  },
+  {
+    "id": "david-bowie",
+    "name": "David Bowie",
+    "genres": [
+      "glam-rock",
+      "art-rock",
+      "pop-rock"
+    ],
+    "country": "GB",
+    "debut": 1964,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1IeEStUrhr8oaI662hgSeS_E6TpWJx3rKUHJ5gC8Fbw&s=10",
+    "summary": "대중음악 역사상 가장 위대하고 영향력 있는 뮤지션 중 한 명이다. 수려한 외모와 함께 여러 장르의 음악을 선보이며 생전 26집의 앨범을 만들었다. 이들 중 4집, 5집, 베를린 3부작(11~13집), 26집을 가장 추천한다.",
+    "members": [],
+    "albums": [
+      {
+        "title": "David Bowie",
+        "year": 1967,
+        "image": "https://i.namu.wiki/i/NM83-uCTQvuNYLORrxfnurJrZbT6qWthvnbAiAwrzcLLRXSsIFTfzPpUFcXLL0nWOBy7aB3ig56nyQofik90HP0xVPUNvesqeIt3Iwr8z3QgAl--FCyUn-XBSEHB4KBmGg9cG7QXysavYxN2zSQxcQ.webp"
+      },
+      {
+        "title": "David Bowie",
+        "year": 1969,
+        "image": "https://i.namu.wiki/i/Ad3Cbo4qJ1eHAUf-UgpYIfzkejf3EZVc5jfMgQ4LCbUSOSb1BAoS_6gEIYGcivwflUl63nXxAGi2oeDBc1I-AQM6a1ipvFvN8y4xj9EOlWUJAzU3W_9eSpmyX6Km5N_A2IQvDhQpfdqjL4e9ha4Wvg.webp"
+      },
+      {
+        "title": "The Man Who Sold the World",
+        "year": 1970,
+        "image": "https://i.namu.wiki/i/zk7okFSJnk_r13s3_-aQNlr0pHT7rbF0cnOIdQQjWy5FrIUgE2UBthSqKxIqaTXjyfC1jupzmuwGwT-pTFoazI0hXI_LRhFNgldoSocQEOIvYvcBU9s-SyCSvP7KUU4w4YiGRAHdh2yi0FqXvzuuRw.webp"
+      },
+      {
+        "title": "Hunky Dory",
+        "year": 1971,
+        "image": "https://i.namu.wiki/i/3du3Nb_nj5h5diO6bpyPRP5MO-2WYRIdyTx5qZptxz9Lf28-L7YcNh2LLVpogz44u263A8TdHMgPcJHpHPLQTCaHO2QDOfYLlcMbGgvI9vWwzfq34xCc454Gj_Ifwc1caQ8v77faDCl-sEivMrqLvw.webp"
+      },
+      {
+        "title": "The Rise and Fall of Ziggy Stardust and the Spiders from Mars",
+        "year": 1972,
+        "image": "https://i.namu.wiki/i/k_69oWua-SElFbQynxCc3wkLPf2ktJSlwxPbD8im8X1lzGu-B5q4-Y9-a93WNcdNyCRj_qA6ffCnoEJkoBGqF_qhexjztmno0s7K65SJMsJzvL9r436kEH_ChNDdIZTiX_MWsRSQKUVreg4-N6IaHg.webp"
+      },
+      {
+        "title": "Aladdin Sane",
+        "year": 1973,
+        "image": "https://i.namu.wiki/i/UvFhZcsZaUKMQtYyGX84nN6E4-KZ7_Avfm9d-_zOWK3oEh04RZR3tRSdxCFuWVokInHo89rD25KwUJ3tMzLWo5umfMBazsfXFdG0TCtx67Z-ZgmTTkCMqNwyVu2nIPIEZF2vwbLNVSo_OLFLu5DhvA.webp"
+      },
+      {
+        "title": "Pin ups",
+        "year": 1973,
+        "image": "https://i.namu.wiki/i/JbjejPchlVFJ8Xrk4bImcFcLGBdt3YYGvADOrIRtsxxfOt9c_SVUUGgVYQhImKCabdkpuB_-0JqgTRWL8CCH-oWNI2pYfuOebU29v-bjr0lWBN5Xvo0YJ5iUJMYR8Tw2WY890a9O7y32SMQA5c_m1w.webp"
+      },
+      {
+        "title": "Diamond Dogs",
+        "year": 1974,
+        "image": "https://i.namu.wiki/i/7O3eApfSIsGqny3LGJyga778Hho8JPilvmWoJv-Dwu-5GA_faogVBjcwpy28kef0tlmBXVQyc157LXqQO394Qk5kfDgObf2t8mTSEaaK-7T83GffWQneDzAlu2s6wKMNOLOKZrEJ3X876v2oE5hEMw.webp"
+      },
+      {
+        "title": "Young Americans",
+        "year": 1975,
+        "image": "https://i.namu.wiki/i/Dj4HJJnVA3lSrV3-TbeGVKiqDvJJWTWKbUrKia1TSsfJDxOI3GjxHUfcw3xyVJFhtaFI3gFXtVBO1A1-H0FeSusnZ2iMtOrDOYtvG0m4bC6jQGIpe6X1fkaSyiXWQ6frVIi1BWRCeiqmPUrZDXOipw.webp"
+      },
+      {
+        "title": "Staion to Staion",
+        "year": 1976,
+        "image": "https://i.namu.wiki/i/AJLtxpcOVEHB_m72Ib5FLikRyuaSrHQKgAuFK54h9lPCAYxrfIFVV1JZbpdPeXGdst9JG7BMH3C4t6jJjKiyQD3GJMPIAImFwUcYgH_5EBxUXxB9hfbIfnJv0jErqaM5M2s9ikwKyZiLuJ5ClBx7zw.webp"
+      },
+      {
+        "title": "Low",
+        "year": 1977,
+        "image": "https://i.namu.wiki/i/02cLP4p6aUm7zoEa1mMlaGBgm0dH0tMMRHPmDkTGvfiGNSw6Ugdjbl0BUVJ61_ehwQuw5oR8XQifeioY4JDpi5TE5PLiXjt6Bbrj3rZc9Wo-bzLKjmTWJSmCc9GZdyWvs5jNzplfMCv6nWnsCx9nlw.webp"
+      },
+      {
+        "title": "\"Heros\"",
+        "year": 1977,
+        "image": "https://i.namu.wiki/i/j1Oo8z9HuZYZE_ZXWiWaylWlXAXSORLpoycqZ9AinWMqzmH8_sOArqCCe2SwKaWfWc-m_JnLKUO8jTlIK_6GrSfkcV1LyS7LLYlm1rxn7WTQybV-0ooEdO1y-xViVXV79Zt7MEbxax3vdPLhU-S66g.webp"
+      },
+      {
+        "title": "Lodger",
+        "year": 1979,
+        "image": "https://i.namu.wiki/i/LYY17hgFYzY7GXi_yKDNfHwTwUqw96Xlf260mOlDhaHpMXCBJJ-eWGkDKl3DcwjkHvR6qJCyrJhePrhI7Ywl537n2AxE8elm2BoGop2gv4Y7L2VSQO9GuGFBqQRf4lCu8fquZdf6VHKcOtoGUpo2YA.webp"
+      },
+      {
+        "title": "Scary Monsters (and Super Creeps)",
+        "year": 1980,
+        "image": "https://i.namu.wiki/i/oFzklAnNlj0x-uT-iSQlcVNkbM0iuBh6HjVIVBwwmGidb_lSBahFnXjdvQOJAusQtnunluflBA_eJXF00BdlkxdfJUYlshPCQlN90SY2oauJ1EY3wr9gDcV-JXXmcG3HzhYqruHf_2ZySI5PRbTF6Q.webp"
+      },
+      {
+        "title": "Let's Dance",
+        "year": 1983,
+        "image": "https://i.namu.wiki/i/UvBDa50fGZoiJpWXXrfBEZizoKsbn6M8rDdCYK5WPNogcWm8djpxpgSllc7TA-Kb1v8v7H2IJof7Pqz-1nlYgQYupudCWpDIzrDuZ463KYNjtw2SP9rzoAE4BHPQDZ0QAEXV1HNtpdEu9gUez9Apfw.webp"
+      },
+      {
+        "title": "Tonight",
+        "year": 1984,
+        "image": "https://i.namu.wiki/i/bKPY-QZYUYMv1YzCPSF1PdfjuLVQihe6pFg-AFFG-oYqNjn_mgeLNmIXoxZ2xlPSu3SmMTC5qd6HCjienJpEAvhcEhqSD6j_u3X4uQn06bLYLCzzSjrnovrNXaUkHSoATSduZxPGUWGZOift5ZNRXw.webp"
+      },
+      {
+        "title": "Never Let Me Down",
+        "year": 1987,
+        "image": "https://i.namu.wiki/i/fPJLGFjORkFwl9u0hchhYs3fd74q7T7xeskGAlKAO1u6PTgM6XSIftEuiYDjmXtzhrscWXh0s7vDvX2USuQLz6EhlEnyk1Z_8K2DJnxZxoQy6bibdAslnf5rwnlefjD7h-aynSy6dEwpwDhWjsnhrQ.webp"
+      },
+      {
+        "title": "Black Tie White Noise",
+        "year": 1993,
+        "image": "https://i.namu.wiki/i/8Y-I73hNzJx4_YTK8z2fPI4lBCs5Ie40vjwVD5Ttwfmx2-0t2GVrA5goDWzpZNQNjGoWHmPn4YW5uOobCmG1M79cmGEUYr0rFjJea3fnCMiC_Z_MdN_qjYwdG4R__qjNvMNla7k1OPpQnn1wGJy9kA.webp"
+      },
+      {
+        "title": "The Buddha of Suburbia",
+        "year": 1993,
+        "image": "https://i.namu.wiki/i/shnBKUK7P-CZazV9fvXydkV8m05KSxf9lnQc2SN68LQyalZmy_2GmJfPd9DF4BD8W-A2T2qwhkkbJgK7RZPlu8sbJizls_lfykI_3vbsgK1D-uXv9473eLEL5Ilosqy1wbnMflzRnR_bUAlJZ3vEWw.webp"
+      },
+      {
+        "title": "Outside",
+        "year": 1995,
+        "image": "https://i.namu.wiki/i/qP3WZwOHT-SVf721KChJLHbCH-NLSOpe3VDIvqpfQDcUL-VdBQvYChUhFjrhExRvvbGxXo0_YB-rIA_IlZl31iSTlaOjk-Utw0M_da1ILmQLXASFRKbpjv91grGupn8REMJbecUMrHMFNLU7WJP1TA.webp"
+      },
+      {
+        "title": "EART HL I NG",
+        "year": 1997,
+        "image": "https://i.namu.wiki/i/JHY8v2Gs90oII3lC5nJuGpiCLbCgJO301qj18CcbCBRuyFfw52js3xxpshLqtZNWww4CKi5kh9jCxqKlXZVtTrJUZuO_bZrd6qM8JS3g6C8pErjaqnvyNNj4hFAXHVRJLY6YjIimhNUgS8XRncxczg.webp"
+      },
+      {
+        "title": "'hours...'",
+        "year": 1999,
+        "image": "https://i.namu.wiki/i/ZJNj3XV1VsaYsk2_IewXnKraeF6I5pru1gxVjGFSwzzvHypDFKyO0ybDuRPeEmKRWF8BQk7fk6BdDr1XwuPaCZhMYynIuGBdtCZ0LNsYaywOugw3_y7wT5WYp_tim7oWiTw-cFCcT0nvAb2-CkH8vg.webp"
+      },
+      {
+        "title": "uǝɥʇɐǝɥ",
+        "year": 2002,
+        "image": "https://i.namu.wiki/i/1FsDLbbCRehupRQUv0Arlgi_YkyrkpJqA3AUmrPmuqxsqVpJl3NY1SxLtTEdmCbe4yQjOmMpleXqjr84n3YjGjo2MP1ypS5fT42fO-b2IeBQTCra2D1hqJQLtETLVg5IhePYhmCuU-l8N-J7rfJr1Q.webp"
+      },
+      {
+        "title": "Reality",
+        "year": 2003,
+        "image": "https://i.namu.wiki/i/xQ521C94ph7UgWdTmM4zqgFOz6dNmbirgf-c1OkHJ279zWABtYDsqUMF9yqInrgRphOqk9Od1rzL1B2qSTsENQ0GM982XjZHtJo0_0Ba5-8DlWz0NGvWurk-86Yb9vcM685H2uccRW7Sf9PCso4URg.webp"
+      },
+      {
+        "title": "The Next Day",
+        "year": 2013,
+        "image": "https://i.namu.wiki/i/0eZyy2-ddQO7Y5tG3vvNMEYX802rJVKvllxCLETYwd0opSF4TsS3IkRp8-1spBeq2JE5AKaOtuA1FQ2toTOqP0DEZ4eO6NR_wdl3TC-h6JLp6CHB0vkys5HLWAlryuTRRXRG5UyGdIuwHte4JIWE7w.webp"
+      },
+      {
+        "title": "★",
+        "year": 2016,
+        "image": "https://i.namu.wiki/i/9F7i0_voLeboGhEBU12cJ7YZSuVfk4M7oV6k0ySYRrCqMANc4yISWKXc7nILPCYQVb4-70HMgqBg1FpSlZiJ1BB46e2jPxpK3be7nt0yyQeh6Bk7_rClDwDPLb9GS7AAlluOPVZ6tw-3QH3lh5eqeQ.webp"
+      }
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/intl-ko/artist/0oSGxfWSnnOXhD2fKuz2Gy",
+      "rym": "https://rateyourmusic.com/artist/david-bowie",
+      "wikipedia": "https://en.wikipedia.org/wiki/David_Bowie",
+      "youtube": "https://www.youtube.com/@davidbowie/videos"
+    }
   }
 ]
