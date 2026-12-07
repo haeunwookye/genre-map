@@ -222,5 +222,64 @@
       "wikipedia": "https://en.wikipedia.org/wiki/Van_Halen",
       "youtube": "https://www.youtube.com/@VanHalen/videos"
     }
+  },
+  {
+    "id": "the-smiths",
+    "name": "The Smiths",
+    "genres": [
+      "jangle-pop",
+      "indie-rock",
+      "post-punk"
+    ],
+    "country": "GB",
+    "debut": 1982,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpY5kKt3HYcookKc0XxH_aV08s2TKBcZ49l0lMg7t4Pg&s=10",
+    "summary": "1980년대를 주름잡은 영국 인디 록의 시초인 밴드이다. 모리세이와 조니 마의 갈등으로 1982년부터 1987년까지 활동하고 밴드는 해체하였지만 이들이 남긴 음악과 영향력은 현재까지도 록 신 곳곳에서 보인다. \n\n쟁글팝 그 자체로 불리는 조니 마의 찰랑거리는 기타, 모리세이의 사춘기 정서 넘치는 가사와 매력적인 중저음이 더 스미스의 특징이라 할 수 있다.",
+    "members": [
+      {
+        "name": "Morrissey",
+        "role": "보컬"
+      },
+      {
+        "name": "Johnny Marr",
+        "role": "기타"
+      },
+      {
+        "name": "Andy Rourke",
+        "role": "베이스"
+      },
+      {
+        "name": "Michael Joyce",
+        "role": "드러머"
+      }
+    ],
+    "albums": [
+      {
+        "title": "The Smiths",
+        "year": 1984,
+        "image": "https://i.namu.wiki/i/LIUGN4_Lka_qJa1BKyMNvsAR0vSlndsB0km2KZgMKNem7VKaeKJuTaZGUd3200-xaPN44a6XT1PUOFetUOwR_-vXv7sa0UdH9QdQi-vje8Oj6pl7E-1H-WjcKzayuWkrt3NbBViiDgFUm6Ti_ZdFwQ.webp"
+      },
+      {
+        "title": "Meat Is Murder",
+        "year": 1985,
+        "image": "https://i.namu.wiki/i/SpzPMtopY4NnDDRFgBx7kmGDI9l_XhUEsY9-i06oeu6PpaKzH7Uo7RwpItMgclwrv6bGnbwFjcdMSwPZBBXGLY1qIkHc245Ne2iUpcZFIwAKVrn7ca8fH8_aagNnVAd9z_94pTM_Gp9FklHWfDtuwQ.webp"
+      },
+      {
+        "title": "The Queen Is Dead",
+        "year": 1986,
+        "image": "https://i.namu.wiki/i/IlaMnUvUTr1WcNixxsOPbgIewD5QMwXjByUAFX6RIonh-IvL_Ta28GD2qYf-1_QqaFoyvar9oyPe38VtWX6Ca2X32T52kneryUbkdK7H1FFYcYUE5EfvZUpnPh86xpNGdG6F2HYOgEEU6BxwrKKolg.webp"
+      },
+      {
+        "title": "Strangeways, Here We Come",
+        "year": 1987,
+        "image": "https://i.namu.wiki/i/USJYYIHohAJMs9URI27v_OvtqDNgSCThsf6Qo7YHNuoe4MFzF7cetFp7dxOUgY3-xpjPcEQu-QYEfAXZDYkEW_Ca0NrB0xDsWwd9pagixFtP_GX6lftfI2JvVgBFYcWZeya14qLzsHKO60MgbwKVMA.webp"
+      }
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/intl-ko/artist/3yY2gUcIsjMr8hjo51PoJ8",
+      "rym": "https://rateyourmusic.com/artist/the-smiths",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Smiths",
+      "youtube": "https://www.youtube.com/@thesmithsofficial/videos"
+    }
   }
 ]
