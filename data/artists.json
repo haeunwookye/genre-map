@@ -818,5 +818,89 @@
       "wikipedia": "https://en.wikipedia.org/wiki/AC/DC",
       "youtube": "https://www.youtube.com/@acdc/videos"
     }
+  },
+  {
+    "id": "led-zeppelin",
+    "name": "Led Zeppelin",
+    "genres": [
+      "hard-rock",
+      "blues-rock",
+      "heavy-metal"
+    ],
+    "country": "GB",
+    "debut": 1968,
+    "image": "",
+    "summary": "하드록과 헤비메탈, 사실 록 그 자체의 전설과도 같다. 하드록을 기반으로 수많은 장르를 시도하였으며, 4명의 멤버의 연주 실력은 신계로 취급받을 정도로 어마어마했다. 상업적으로 봐도 비틀즈에 이은 2위 판매량을 기록하고 있으며, 가장 유명한 기타 솔로의 stairway to heaven, immigrant song은 현대 사람들에게도 친숙한 노래이다.\n\n특히 존 본햄은 역사상 최고 드러머이다. 그냥 미친 놈이다. (레드 제플린의 노래 중 Moby Dick을 들어보면 그 이유를 알 수 있다.)",
+    "members": [
+      {
+        "name": "Jimmy Page",
+        "role": "기타"
+      },
+      {
+        "name": "Robert Plant",
+        "role": "보컬"
+      },
+      {
+        "name": "John Bonham",
+        "role": "드럼"
+      },
+      {
+        "name": "John Paul Jones",
+        "role": "베이스, 키보드"
+      }
+    ],
+    "albums": [
+      {
+        "title": "Led Zeppelin",
+        "year": 1969,
+        "image": "https://cdn.sonemic.net/i/150/w/884c0156b4b72ab2e138c906ff43f69c/12175741"
+      },
+      {
+        "title": "Led Zeppelin II",
+        "year": 1969,
+        "image": "https://cdn.sonemic.net/i/150/w/a6fc219315ba47c38366bd0b08fe3a86/10431623"
+      },
+      {
+        "title": "Led Zeppelin III",
+        "year": 1970,
+        "image": "https://cdn.sonemic.net/i/150/w/1c329c65667a4f6c4d9bf5254925cf16/2908667"
+      },
+      {
+        "title": "Led Zeppelin IV",
+        "year": 1971,
+        "image": "https://cdn.sonemic.net/i/150/w/160482021dc906d7a859a5f6415ec5e7/5707164"
+      },
+      {
+        "title": "Houses of the Holy",
+        "year": 1973,
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8ghGK2CvZE2VReIYe-2_6H9XVF2HE4Q5cEYDbvLoTXA&s"
+      },
+      {
+        "title": "Physical Graffiti",
+        "year": 1975,
+        "image": "https://cdn.sonemic.net/i/150/w/28f8e36fe10bfcfb8b94b817e1482b01/4815873"
+      },
+      {
+        "title": "Presence",
+        "year": 1976,
+        "image": "https://cdn.sonemic.net/i/150/w/8b3fdf35503f6d85c6b51ad310df458a/14835979"
+      },
+      {
+        "title": "In Through th Out Door",
+        "year": 1979,
+        "image": "https://cdn.sonemic.net/i/150/w/cc5626b4f9e0f86ba7d0b288f882f052/7426821"
+      },
+      {
+        "title": "Coda",
+        "year": 1982,
+        "image": "https://cdn.sonemic.net/i/150/w/5ef221a0c8ef086c0a3a6bec675770f0/1887958"
+      }
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/intl-ko/artist/36QJpDe2go2KgaRleHCDTp",
+      "rym": "https://rateyourmusic.com/artist/led-zeppelin",
+      "wikipedia": "https://en.wikipedia.org/wiki/Led_Zeppelin",
+      "youtube": "https://www.youtube.com/@ledzeppelin/videos"
+    }
   }
 ]
