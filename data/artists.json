@@ -433,5 +433,69 @@
       "wikipedia": "https://en.wikipedia.org/wiki/David_Bowie",
       "youtube": "https://www.youtube.com/@davidbowie/videos"
     }
+  },
+  {
+    "id": "the-1975",
+    "name": "The 1975",
+    "genres": [
+      "alternative-rock",
+      "synth-pop",
+      "indie-rock"
+    ],
+    "country": "GB",
+    "debut": 2002,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUZoVqc1_YRilQOIXIO5UVypSfhVgaBZHUODI18FN6atyI2UQsgqOhYYgv&s=10",
+    "summary": "현대 록 신에서 많은 인기를 누리고 있는 밴드 중 하나로 글래스톤베리 등 주요 페스티벌에서 헤드라이너를 맡기도 한다. 신디사이저를 적극 활용하여 몽환적인 사운드를 연출하기도 하며 5집부터는 Funk 요소를 접목하기도 하였다. 정통 락과는 거리가 멀다고 할 수 있지만 여러 시도들을 통해 좋은 사운드를 보여주는 현재 인디 밴드 중 하나로 평가받는다.\n\n우리나라에서 두 차례 내한은 있었지만 보컬 매튜 힐리가 태극기를 밟으며 인스타에 올리는 (우리나라 입장에서는) 무례한 행동을 범하여 관계가 틀어졌다. 아마 다시는 한국에서 볼 일이 없을 듯 하다..;;",
+    "members": [
+      {
+        "name": "Matty Healy",
+        "role": "보컬, 리듬기타"
+      },
+      {
+        "name": "Adam Hann",
+        "role": "기타"
+      },
+      {
+        "name": "Ross MacDonald",
+        "role": "베이스"
+      },
+      {
+        "name": "George Daniel",
+        "role": "드럼, 프로듀싱"
+      }
+    ],
+    "albums": [
+      {
+        "title": "The 1975",
+        "year": 2013,
+        "image": "https://cdn.sonemic.net/i/150/w/cf6a791709ce3ab64043282d0c7f58d7/4829689"
+      },
+      {
+        "title": "I Like It When You Sleep for You Are So Beautiful Yet So Unware of It2016",
+        "year": 2016,
+        "image": "https://cdn.sonemic.net/i/150/w/9748a9916415156ca889c5978ff1b749/5891451"
+      },
+      {
+        "title": "A Brief Inquiry Into Online Relationships",
+        "year": 2018,
+        "image": "https://cdn.sonemic.net/i/150/w/eebb8852faf0d3d7336d5fc5c6a0a71f/7147236"
+      },
+      {
+        "title": "Notes on a Conditional Form",
+        "year": 2020,
+        "image": "https://cdn.sonemic.net/i/150/w/b4eabfe29d0b84ff60f30c71689fbf3b/8185848"
+      },
+      {
+        "title": "Being Funny in a Foreign Language",
+        "year": 2022,
+        "image": "https://cdn.sonemic.net/i/150/w/e4b0e2b9f7436cfa65295890e0b0d2aa/10309459"
+      }
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/intl-ko/artist/3mIj9lX2MWuHmhNCA7LSCW",
+      "rym": "https://rateyourmusic.com/artist/the-1975",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_1975",
+      "youtube": "https://www.youtube.com/@the1975/videos"
+    }
   }
 ]
