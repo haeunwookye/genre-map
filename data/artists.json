@@ -571,5 +571,124 @@
       "wikipedia": "https://en.wikipedia.org/wiki/Arctic_Monkeys",
       "youtube": "https://www.youtube.com/@arcticmonkeys/videos"
     }
+  },
+  {
+    "id": "pink-floyd",
+    "name": "Pink Floyd",
+    "genres": [
+      "progressive-rock",
+      "psychedelic-rock",
+      "experimental-rock",
+      "art-rock"
+    ],
+    "country": "GB",
+    "debut": 1967,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXneFRVBEoBvEGLoyW8a0LO9m3A9iWOiOBO_ULhfcuuw&s=10",
+    "summary": "비틀즈, 레드 제플린에 이은 록밴드 누적 음반 판매량 3위를 기록하고 있는 역사상 최고 인기 밴드 중 하나이다. The dark side of the moon, The wall 앨범 등은 락을 잘 모르는 사람들도 알 정도이다. \n\n개인적으로 가장 좋아하는 밴드 중 하나이다. 사이키델릭 록과 프로그레시브 록을 넘나드는 이 밴드의 음악을 들으면 우주를 넘나드는 황홀함을 느낄 수 있다.",
+    "members": [
+      {
+        "name": "Syd Barrett",
+        "role": "기타 (1965~1968)"
+      },
+      {
+        "name": "Roger Waters",
+        "role": "베이스"
+      },
+      {
+        "name": "David Gilmour",
+        "role": "기타"
+      },
+      {
+        "name": "Nick Mason",
+        "role": "드럼"
+      },
+      {
+        "name": "Richard Wright",
+        "role": "키보드"
+      }
+    ],
+    "albums": [
+      {
+        "title": "The piper at the Gates of Dawn",
+        "year": 1967,
+        "image": "https://cdn.sonemic.net/i/150/w/793c113988d3d53894f68cefc81da746/10430743"
+      },
+      {
+        "title": "A Sauceful of Secrets",
+        "year": 1968,
+        "image": "https://cdn.sonemic.net/i/150/w/647becac48050f532f0a3f7195d1b0b8/10431605"
+      },
+      {
+        "title": "More",
+        "year": 1969,
+        "image": "https://cdn.sonemic.net/i/150/w/3d1e58b4d6bd3785650c556234281a4f/2209038"
+      },
+      {
+        "title": "Ummagumma",
+        "year": 1969,
+        "image": "https://cdn.sonemic.net/i/150/w/75150c77945dde9810e24399f474b1aa/11733457"
+      },
+      {
+        "title": "Atom Heart Mother",
+        "year": 1970,
+        "image": "https://cdn.sonemic.net/i/150/w/a38ac96f2563a6598b032644db4d3e4a/10434965"
+      },
+      {
+        "title": "Meddle",
+        "year": 1971,
+        "image": "https://cdn.sonemic.net/i/150/w/74ba4be0538e9ee39d8f73efbeedec08/12949090"
+      },
+      {
+        "title": "Obscured by Clouds",
+        "year": 1972,
+        "image": "https://cdn.sonemic.net/i/150/w/a9ce31febacdef06b9589e6d45b2baf3/3777047"
+      },
+      {
+        "title": "The Dark Side of the Moon",
+        "year": 1975,
+        "image": "https://cdn.sonemic.net/i/150/w/1ea4a2d81061e6ee77091c7d9f074cda/12206378"
+      },
+      {
+        "title": "Wish You Were Here",
+        "year": 1975,
+        "image": "https://cdn.sonemic.net/i/150/w/635c92314199f0f4cc23b0d7db2cced8/14836765"
+      },
+      {
+        "title": "Animals",
+        "year": 1977,
+        "image": "https://cdn.sonemic.net/i/150/w/550b6ea96f2d4991a2c53f8376ef7a4b/4175208"
+      },
+      {
+        "title": "The Wall",
+        "year": 1979,
+        "image": "https://cdn.sonemic.net/i/150/w/1efcee47250878707268757d126b1f41/11169029"
+      },
+      {
+        "title": "The Final Cut",
+        "year": 1983,
+        "image": "https://cdn.sonemic.net/i/150/w/95fde023eaee29dc2f8bbcc081479635/5933147"
+      },
+      {
+        "title": "A Momentary Lapse of Reason",
+        "year": 1987,
+        "image": "https://cdn.sonemic.net/i/150/w/f63c85108365db654881af2a85b3b2b1/11641080"
+      },
+      {
+        "title": "The Division Bell",
+        "year": 1994,
+        "image": "https://cdn.sonemic.net/i/150/w/bd773ae328fd127071698568cd81a7c2/6267549"
+      },
+      {
+        "title": "The Endless River",
+        "year": 2014,
+        "image": "https://cdn.sonemic.net/i/150/w/5e4641c23ebf6cfb686b7e2fa2b1f917/5417553"
+      }
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/intl-ko/artist/0k17h0D3J5VfsdmQ1iZtE9",
+      "rym": "https://rateyourmusic.com/artist/pink-floyd",
+      "wikipedia": "https://en.wikipedia.org/wiki/Pink_Floyd",
+      "youtube": "https://www.youtube.com/@pinkfloyd/videos"
+    }
   }
 ]
