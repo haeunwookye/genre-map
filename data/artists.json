@@ -497,5 +497,79 @@
       "wikipedia": "https://en.wikipedia.org/wiki/The_1975",
       "youtube": "https://www.youtube.com/@the1975/videos"
     }
+  },
+  {
+    "id": "arctic-monkeys",
+    "name": "Arctic Monkeys",
+    "genres": [
+      "post-punk-revival",
+      "indie-rock",
+      "baroque-pop"
+    ],
+    "country": "GB",
+    "debut": 2002,
+    "image": "https://yt3.googleusercontent.com/kbPRnnOmWPXIb35ygxKvXt2a_745AVUkAUeFMqOUxbKx8T_I0f1JUfK3G43-_xUldK16-KrU2cj43i0=w2560-h1066-p-l90-rj",
+    "summary": "초기에는 포스트 펑크 리바이벌로 큰 인기를 끌었으며, 현재까지도 인디 록, 바로크 팝의 경계를 넘나들며 대중적, 평론적으로 모두 성공한 몇 안되는 현대 밴드로 손꼽힌다. 프런트맨 알렉스 터너의 매력적인 보이스와 전성기 시절 까리하고 멋진 비주얼은 그들의 트레이드마크였다.",
+    "members": [
+      {
+        "name": "Alex Turner",
+        "role": "보컬"
+      },
+      {
+        "name": "Matt Helders",
+        "role": "드럼"
+      },
+      {
+        "name": "Jamie Cook",
+        "role": "기타, 키보드"
+      },
+      {
+        "name": "Nick O'Malley",
+        "role": "베이스"
+      }
+    ],
+    "albums": [
+      {
+        "title": "Whatever People Say I Am, That's What I'm Not",
+        "year": 2006,
+        "image": "https://cdn.sonemic.net/i/150/w/ab596ac943253338856a0ff1f7480dc4/7346711"
+      },
+      {
+        "title": "Favourite Worst Nightmare",
+        "year": 2007,
+        "image": "https://cdn.sonemic.net/i/150/w/779b8732304a31adf90b21e3c06ef7da/12462942"
+      },
+      {
+        "title": "Humbug",
+        "year": 2009,
+        "image": "https://cdn.sonemic.net/i/150/w/836a42c25af740e2eb872be18ccb1056/7738606"
+      },
+      {
+        "title": "Suck It and See",
+        "year": 2011,
+        "image": "https://cdn.sonemic.net/i/150/w/888fb1ef802ca4044517d00be6e7f986/3673372"
+      },
+      {
+        "title": "AM",
+        "year": 2013,
+        "image": "https://cdn.sonemic.net/i/150/w/ba22174337b721601ce480e534028d5a/8917608"
+      },
+      {
+        "title": "Tranquility Base Hotel + Casino",
+        "year": 2018,
+        "image": "https://cdn.sonemic.net/i/150/w/a7203661270637f3e606915facfb1724/14954911"
+      },
+      {
+        "title": "The Car",
+        "year": 2022,
+        "image": "https://cdn.sonemic.net/i/150/w/08ae69b64c8c7e4259a1790dfd79f214/10362894"
+      }
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/intl-ko/artist/7Ln80lUS6He07XvHI8qqHH",
+      "rym": "https://rateyourmusic.com/artist/arctic-monkeys",
+      "wikipedia": "https://en.wikipedia.org/wiki/Arctic_Monkeys",
+      "youtube": "https://www.youtube.com/@arcticmonkeys/videos"
+    }
   }
 ]
