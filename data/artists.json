@@ -691,5 +691,132 @@
       "wikipedia": "https://en.wikipedia.org/wiki/Pink_Floyd",
       "youtube": "https://www.youtube.com/@pinkfloyd/videos"
     }
+  },
+  {
+    "id": "ac-dc",
+    "name": "AC/DC",
+    "genres": [
+      "hard-rock",
+      "blues-rock"
+    ],
+    "country": "AU",
+    "debut": 1975,
+    "image": "https://i.namu.wiki/i/RVa-8yOmv4EKsk92Xbf7A7LS_aRiy8mKkSj1up_a0BLA82QnfWA-FC9_rlvsvbvw2AlcVljWzBc_WLmMH9hEMQ.webp",
+    "summary": "말콤 영, 앵거스 영 형제 중심으로 형성된 하드 록 밴드이다. (말콤 영은 2017년 사망했다.) 이들이 대단한 것은 보통은 장르를 잠깐씩이라도 실험하며 바꿀 수 있음에도 50년 넘게 하드록, 헤비메탈 외길을 걸어온 밴드이다. 즉, 하드 록 장르의 역사를 함께하고 있는 전설적인 밴드라 할 수 있다.\n\n여담으로 이 밴드의 등장은 호주 락 팬들에게 하나의 자부심이 되어 주었다고 한다.",
+    "members": [
+      {
+        "name": "Angus Young",
+        "role": "기타"
+      },
+      {
+        "name": "Phil Rudd",
+        "role": "드럼"
+      },
+      {
+        "name": "Cliff Williams",
+        "role": "베이스"
+      },
+      {
+        "name": "Brian Johnson",
+        "role": "보컬"
+      },
+      {
+        "name": "Stevie Young",
+        "role": "기타"
+      }
+    ],
+    "albums": [
+      {
+        "title": "High Voltage",
+        "year": 1975,
+        "image": "https://cdn.sonemic.net/i/150/w/219fe8764dddf9eefcbd249df70f22f1/1728964"
+      },
+      {
+        "title": "T.N.T",
+        "year": 1975,
+        "image": "https://cdn.sonemic.net/i/150/w/43bcc90b97d1d254b6cdc0584c9def78/11291335"
+      },
+      {
+        "title": "Dirty Deeds Done Dirt Cheap",
+        "year": 1976,
+        "image": "https://cdn.sonemic.net/i/150/w/7aabf5e41e39dd3008a6123686f064b0/1728973"
+      },
+      {
+        "title": "Let There Be Rock",
+        "year": 1977,
+        "image": "https://cdn.sonemic.net/i/150/w/980a89111356d71a50afcf0a3dfbf966/11550761"
+      },
+      {
+        "title": "Powerage",
+        "year": 1978,
+        "image": "https://cdn.sonemic.net/i/150/w/9d5db1febd439d33dc08ec5b0963f552/2812690"
+      },
+      {
+        "title": "Highway to Hell",
+        "year": 1979,
+        "image": "https://cdn.sonemic.net/i/150/w/8e45189f4cadf5185684f274a50dec4c/1275719"
+      },
+      {
+        "title": "Back in Black",
+        "year": 1980,
+        "image": "https://cdn.sonemic.net/i/150/w/aa4ee33dce31e867194dcbfd541310b7/10747281"
+      },
+      {
+        "title": "For Those About to Rock (We Salute You)",
+        "year": 1981,
+        "image": "https://cdn.sonemic.net/i/150/w/69a08c0008a9c39f8733a524ad79245d/2505104"
+      },
+      {
+        "title": "Flick of the Switch",
+        "year": 1983,
+        "image": "https://cdn.sonemic.net/i/150/w/950457eaa203e3880e967c249e16e945/1987589"
+      },
+      {
+        "title": "Fly on the Wall",
+        "year": 1985,
+        "image": "https://cdn.sonemic.net/i/150/w/8c91d277153bb721f84dec2f6f66e0e6/1439289"
+      },
+      {
+        "title": "Blow Up Your Video",
+        "year": 1988,
+        "image": "https://cdn.sonemic.net/i/150/w/eacf96dabd1a90e2a480d96fbbe48384/3531651"
+      },
+      {
+        "title": "The Razors Edge",
+        "year": 1990,
+        "image": "https://cdn.sonemic.net/i/150/w/5f2920fb85ab616103c726ab44cc1be8/2534042"
+      },
+      {
+        "title": "Ballbreaker",
+        "year": 1995,
+        "image": "https://cdn.sonemic.net/i/150/w/249a11a9713fae66058faa70de6a86e6/2519116"
+      },
+      {
+        "title": "Stiff Upper Lip",
+        "year": 2000,
+        "image": "https://cdn.sonemic.net/i/150/w/002a2266b6013b6fcc19625c50fc043c/1753355"
+      },
+      {
+        "title": "Black Ice",
+        "year": 2008,
+        "image": "https://cdn.sonemic.net/i/150/w/05563109308f8dd8df289d07bd14fa25/2759928"
+      },
+      {
+        "title": "Rock or Bust",
+        "year": 2014,
+        "image": "https://cdn.sonemic.net/i/150/w/00a8a7e611ab33507a9cf28efda32aeb/6174715"
+      },
+      {
+        "title": "PWR/UP",
+        "year": 2020,
+        "image": "https://cdn.sonemic.net/i/150/w/f6f86094d497328df420a30183cf133f/8494756"
+      }
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/intl-ko/artist/711MCceyCBcFnzjGY4Q7Un",
+      "rym": "https://rateyourmusic.com/artist/ac_dc",
+      "wikipedia": "https://en.wikipedia.org/wiki/AC/DC",
+      "youtube": "https://www.youtube.com/@acdc/videos"
+    }
   }
 ]
