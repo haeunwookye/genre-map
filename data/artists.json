@@ -902,5 +902,59 @@
       "wikipedia": "https://en.wikipedia.org/wiki/Led_Zeppelin",
       "youtube": "https://www.youtube.com/@ledzeppelin/videos"
     }
+  },
+  {
+    "id": "my-bloody-valentine",
+    "name": "My Bloody Valentine",
+    "genres": [
+      "shoegaze",
+      "dream-pop",
+      "noise-pop"
+    ],
+    "country": "IE",
+    "debut": 1983,
+    "image": "https://i.namu.wiki/i/9MMrxEnoPcIX2fWWZZ91V0b6BT4dT1JknjeWGqmdkDIhYxuxP2DdWIeWzD-YZC8_hmBUJZ5LMir-KXiUPOyHL_e1EvFgZMG2Kc0iWG22ewc4Psts75JRxoyAjUVAe5rdkWJ2SetB5e4AIeqe7dCEBw.webp",
+    "summary": "명실상부 슈게이즈를 대표하는 밴드. 노이즈를 활용한 혁신적인 슈게이징 사운드는 훗날 수많은 아류 후배 밴드를 양성해내게 된다. 소음(노이즈) 같으면서도 몽환적인 그들의 음악은 처음 들으면 당황할 수 있지만 한 번 빠지면 헤어나올 수 없는 매력을 가지고 있다 할 수 있다.",
+    "members": [
+      {
+        "name": "Kevin Shields",
+        "role": "기타, 보조보컬"
+      },
+      {
+        "name": "Bilinda Butcher",
+        "role": "기타, 메인 보컬"
+      },
+      {
+        "name": "Debbie Googe",
+        "role": "베이스"
+      },
+      {
+        "name": "Com Ó Cíosóig",
+        "role": "드"
+      }
+    ],
+    "albums": [
+      {
+        "title": "Isn't Anything",
+        "year": 1988,
+        "image": "https://cdn.sonemic.net/i/150/w/d722bbbfe390833ea7bb20b362459bbf/8079739"
+      },
+      {
+        "title": "Loveless",
+        "year": 1991,
+        "image": "https://cdn.sonemic.net/i/150/w/012a44f39c8a62eac0f721690b68da04/11569981"
+      },
+      {
+        "title": "m b v",
+        "year": 2013,
+        "image": "https://cdn.sonemic.net/i/150/w/93a0def46d61c9862466f9af5ef16772/9686356"
+      }
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/intl-ko/artist/3G3Gdm0ZRAOxLrbyjfhii5",
+      "rym": "https://rateyourmusic.com/artist/my-bloody-valentine",
+      "wikipedia": "https://ko.wikipedia.org/wiki/%EB%A7%88%EC%9D%B4_%EB%B8%94%EB%9F%AC%EB%94%94_%EB%B0%B8%EB%9F%B0%ED%83%80%EC%9D%B8",
+      "youtube": "https://www.youtube.com/@mbvofficial/videos"
+    }
   }
 ]
