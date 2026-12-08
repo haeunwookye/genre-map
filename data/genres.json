@@ -85,6 +85,11 @@
               "name": "Southern Rock",
               "desc": "",
               "side": "left"
+            },
+            {
+              "id": "heartland-rock",
+              "name": "Heartland Rock",
+              "desc": ""
             }
           ]
         }
