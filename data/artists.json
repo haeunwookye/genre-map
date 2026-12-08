@@ -1049,5 +1049,80 @@
       "wikipedia": "https://ko.wikipedia.org/wiki/%EB%9D%BC%EB%94%94%EC%98%A4%ED%97%A4%EB%93%9C",
       "youtube": "https://www.youtube.com/@Radiohead/videos"
     }
+  },
+  {
+    "id": "the-killers",
+    "name": "The killers",
+    "genres": [
+      "alternative-rock",
+      "synth-pop",
+      "post-punk-revival",
+      "heartland-rock"
+    ],
+    "country": "US",
+    "debut": 2001,
+    "image": "https://i.guim.co.uk/img/media/6d8e52eb10064d9555dc197455924516c36bde4f/0_125_2160_1296/master/2160.jpg?width=1200&height=900&quality=85&auto=format&fit=crop&s=d2d2fdff2aaf939a51ab0760d56e46bb",
+    "summary": "포스트펑크 리바이벌로 시작하여 현재는 브루스 스프링스턴식 하트랜드 록과 신스팝을 섞은 음악을 선보이는 밴드이다. 그들의 대표곡 'Mr.Brightside'는 락 명곡 중 인지도 상위권을 다투는 명곡이며, 이를 바탕으로 현재까지 활발히 활동 중이다.\n\n프론트맨 브랜든 플라워스의 뱀파이어 비주얼과 후덕한 외모와 다르게 살벌한 드럼 연주를 보여주는 로니 배누치가 백미인 밴드이다.",
+    "members": [
+      {
+        "name": "Brandon Flowers",
+        "role": "보컬, 키보드"
+      },
+      {
+        "name": "Dave Keuning",
+        "role": "기타"
+      },
+      {
+        "name": "Mark Stoermer",
+        "role": "베이스"
+      },
+      {
+        "name": "Ronnie Vannucci",
+        "role": "드럼"
+      }
+    ],
+    "albums": [
+      {
+        "title": "Hot Fuss",
+        "year": 2004,
+        "image": "https://cdn.sonemic.net/i/150/w/8483cd06462c7881cbbb753a5a59b7a7/6729369"
+      },
+      {
+        "title": "Sam's Town",
+        "year": 2006,
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNW-9U3La5MIAWDx89vrnNVMrMEYFM_Q4dvXllEMyk7A&s=10"
+      },
+      {
+        "title": "Day & Age",
+        "year": 2008,
+        "image": "https://cdn.sonemic.net/i/150/w/e6fbf2f91f104b207392df74e2e4ae8b/2439075"
+      },
+      {
+        "title": "Battle Born",
+        "year": 2012,
+        "image": "https://cdn.sonemic.net/i/150/w/090a350e460ace7f4cd69fbdb659b6e3/4364118"
+      },
+      {
+        "title": "Wonderful Wonderful",
+        "year": 2017,
+        "image": "https://cdn.sonemic.net/i/150/w/51f673674e8f2231fdc1c8af416c5b2a/6614446"
+      },
+      {
+        "title": "Imploding the Mirage",
+        "year": 2020,
+        "image": "https://cdn.sonemic.net/i/150/w/1d47329098c34e393cda4284f9fba658/8518135"
+      },
+      {
+        "title": "Pressure Machine",
+        "year": 2021,
+        "image": "https://cdn.sonemic.net/i/150/w/884dc9fb0c431adab30134381ce858f3/9176091"
+      }
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/intl-ko/artist/0C0XlULifJtAgn6ZNCW2eu",
+      "rym": "https://rateyourmusic.com/artist/the_killers",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Killers",
+      "youtube": "https://www.youtube.com/@TheKillersMusic/videos"
+    }
   }
 ]
