@@ -673,3 +673,13 @@ img.avatar, .album img, .popup-photo img, .album-row img { font-size: 0; color: 
 .also-in { color: var(--muted); font-size: 14px; margin: -4px 0 14px; }
 .also-in a { color: var(--text); text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 3px; }
 .also-in a:hover { color: var(--accent); }
+
+/* 편집: Spotify 가져오기 */
+.sp-btn { margin-top: 2px; }
+.ed-photo .sp-btn { width: 100%; justify-content: center; font-size: 12px; }
+.sp-box { margin: 10px 0; padding: 12px; background: var(--bg); border: 1px dashed var(--line); border-radius: 10px; }
+.sp-box textarea {
+  width: 100%; margin: 6px 0 8px; padding: 8px 10px;
+  background: var(--panel); color: var(--text); border: 1px solid var(--line); border-radius: 8px;
+  font: 13px/1.5 ui-monospace, monospace; resize: vertical;
+}

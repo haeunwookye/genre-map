@@ -8,6 +8,8 @@ const BRANCH = "main";
 const API = `https://api.github.com/repos/${REPO}`;
 const TOKEN_KEY = "genre-map-token";
 
+const SPOTIFY_ICON = `<img class="site-ico" src="https://www.google.com/s2/favicons?domain=open.spotify.com&sz=64" alt="" onerror="this.remove()">`;
+
 const ed = {
   loaded: false,
   genres: null,   // 장르 트리 (편집용 사본)
@@ -117,6 +119,25 @@ function parseCountry(v) {
   if (m) return m[1].toUpperCase();
   if (/^[A-Za-z]{2}$/.test(v)) return normCountry(v);
   return countryList().find((c) => c.name === v)?.code || "";
+}
+
+/* ---------- Spotify 링크로 사진 가져오기 ----------
+ * Spotify 공개 oEmbed(https://open.spotify.com/oembed)로 앨범/아티스트의 공식 이미지와 이름을 받아옵니다.
+ * 발매 연도는 이 방식으로는 받을 수 없어요.
+ */
+function spotifyUrl(raw, kind) {
+  const v = String(raw || "").trim();
+  let m = v.match(/^spotify:(album|artist):([A-Za-z0-9]+)$/);
+  if (!m) m = v.match(/open\.spotify\.com\/(?:intl-[a-z-]+\/)?(album|artist)\/([A-Za-z0-9]+)/i);
+  if (!m || (kind && m[1].toLowerCase() !== kind)) return "";
+  return `https://open.spotify.com/${m[1].toLowerCase()}/${m[2]}`;
+}
+async function spotifyInfo(url) {
+  const r = await fetch(`https://open.spotify.com/oembed?url=${encodeURIComponent(url)}`);
+  if (!r.ok) throw new Error(`Spotify 응답 ${r.status}`);
+  const j = await r.json();
+  if (!j.thumbnail_url) throw new Error("이미지가 없어요");
+  return { title: j.title || "", image: j.thumbnail_url };
 }
 
 /* ---------- 진입 ---------- */
@@ -247,6 +268,7 @@ function artistForm(a) {
       <div class="ed-photo">
         <div id="f-preview"></div>
         <label class="f">사진 주소 (URL)<input id="f-image" value="${esc(d.image || "")}" placeholder="https://…jpg"></label>
+        <button class="btn sp-btn" id="f-image-sp" type="button" title="아래 링크 칸의 Spotify 아티스트 링크로 사진을 가져와요">${SPOTIFY_ICON} Spotify에서 사진 가져오기</button>
       </div>
       <div class="ed-fields">
         <label class="f">이름 *<input id="f-name" value="${esc(d.name)}"></label>
@@ -274,7 +296,15 @@ function artistForm(a) {
 
     <h3>앨범 <small>— 위에서부터 보이는 순서예요. ↑로 순서를 바꿀 수 있어요</small></h3>
     <div id="f-albums" class="album-rows"></div>
-    <button class="btn" id="f-album-add" type="button">+ 앨범 추가</button>
+    <div class="row" style="flex-wrap:wrap">
+      <button class="btn" id="f-album-add" type="button">+ 앨범 추가</button>
+      <button class="btn sp-btn" id="f-album-sp" type="button">${SPOTIFY_ICON} Spotify 링크로 앨범 추가</button>
+    </div>
+    <div id="f-sp-box" class="sp-box" hidden>
+      <p class="hint">Spotify 앨범 링크를 한 줄에 하나씩 붙여 넣으세요. 이미 같은 이름의 앨범이 있으면 사진만 채우고, 없으면 새로 추가해요. (발매 연도는 직접 넣어 주세요)</p>
+      <textarea id="f-sp-links" rows="5" placeholder="https://open.spotify.com/album/…"></textarea>
+      <div class="row"><button class="btn primary" id="f-sp-go" type="button">가져오기</button><span class="hint" id="f-sp-status"></span></div>
+    </div>
     <h3>링크 <small>— 비워 두면 각 사이트 검색 결과로 연결돼요</small></h3>
     <div class="f-2">
       ${LINK_SITES.map((s) => `<label class="f">${s.label}<input data-link="${s.key}" value="${esc(d.links[s.key] || "")}" placeholder="https://…"></label>`).join("")}
@@ -329,7 +359,7 @@ function artistForm(a) {
           <input data-al="${i}" data-k="title" value="${esc(al.title || "")}" placeholder="앨범 이름">
           <div class="row">
             <input data-al="${i}" data-k="year" type="number" min="1900" max="2100" value="${esc(al.year ?? "")}" placeholder="발매 연도 (선택)" style="max-width:170px">
-            <input data-al="${i}" data-k="image" value="${esc(al.image || "")}" placeholder="앨범 사진 주소 (URL)">
+            <input data-al="${i}" data-k="image" value="${esc(al.image || "")}" placeholder="앨범 사진 주소 또는 Spotify 앨범 링크">
           </div>
         </div>
         <div class="album-btns">
@@ -350,6 +380,49 @@ function artistForm(a) {
     if (up) { const i = +up.dataset.alUp; [d.albums[i - 1], d.albums[i]] = [d.albums[i], d.albums[i - 1]]; drawAlbums(); }
     if (rm) { d.albums.splice(+rm.dataset.alRm, 1); drawAlbums(); }
   };
+  /* 앨범 사진 칸에 Spotify 앨범 링크를 붙여 넣으면 표지 주소로 바꿈 */
+  $("f-albums").addEventListener("change", async (e) => {
+    const t = e.target;
+    if (t.dataset.k !== "image") return;
+    const url = spotifyUrl(t.value, "album");
+    if (!url) return;
+    const i = +t.dataset.al;
+    t.disabled = true;
+    try {
+      const info = await spotifyInfo(url);
+      d.albums[i].image = info.image;
+      if (!d.albums[i].title) d.albums[i].title = info.title;
+      drawAlbums();
+      toast(`표지를 가져왔어요: ${info.title}`);
+    } catch (err) {
+      toast(`Spotify에서 가져오지 못했어요: ${err.message}`, "err");
+      t.disabled = false;
+    }
+  });
+
+  /* Spotify 링크 여러 개로 앨범 추가/사진 채우기 */
+  $("f-album-sp").onclick = () => { $("f-sp-box").hidden = !$("f-sp-box").hidden; if (!$("f-sp-box").hidden) $("f-sp-links").focus(); };
+  $("f-sp-go").onclick = async () => {
+    const urls = [...new Set($("f-sp-links").value.split(/\s+/).map((v) => spotifyUrl(v, "album")).filter(Boolean))];
+    if (!urls.length) return toast("Spotify 앨범 링크를 찾지 못했어요. https://open.spotify.com/album/… 형태인지 확인해 주세요.", "err");
+    const btn = $("f-sp-go"); btn.disabled = true;
+    let added = 0, filled = 0, failed = 0;
+    for (const [k, url] of urls.entries()) {
+      $("f-sp-status").textContent = `${k + 1} / ${urls.length} 가져오는 중…`;
+      try {
+        const info = await spotifyInfo(url);
+        const same = d.albums.find((x) => normQ(x.title) && normQ(x.title) === normQ(info.title));
+        if (same) { same.image = info.image; filled++; }
+        else { d.albums.push({ title: info.title, year: "", image: info.image }); added++; }
+      } catch { failed++; }
+    }
+    drawAlbums();
+    btn.disabled = false;
+    $("f-sp-status").textContent = `새로 추가 ${added} · 사진 채움 ${filled}${failed ? ` · 실패 ${failed}` : ""}`;
+    if (!failed) $("f-sp-links").value = "";
+    toast("가져왔어요. 확인한 뒤 아래 저장 버튼을 눌러야 사이트에 반영돼요.");
+  };
+
   $("f-album-add").onclick = () => { d.albums.push({ title: "", year: "", image: "" }); drawAlbums(); $("f-albums").querySelector(".album-row:last-child input")?.focus(); };
   drawMembers();
   drawAlbums();
@@ -372,6 +445,19 @@ function artistForm(a) {
   };
   if (isNew) $("f-id").oninput = () => { $("f-id").dataset.touched = "1"; };
   $("f-image").oninput = drawPreview;
+  $("f-image-sp").onclick = async () => {
+    const url = spotifyUrl(document.querySelector('[data-link="spotify"]').value, "artist") || spotifyUrl($("f-image").value, "artist");
+    if (!url) return toast("아래 링크 칸의 Spotify에 아티스트 링크(https://open.spotify.com/artist/…)를 먼저 넣어 주세요.", "err");
+    const b = $("f-image-sp"); b.disabled = true;
+    try {
+      const info = await spotifyInfo(url);
+      $("f-image").value = info.image;
+      drawPreview();
+      toast(`사진을 가져왔어요: ${info.title}`);
+    } catch (err) {
+      toast(`Spotify에서 가져오지 못했어요: ${err.message}`, "err");
+    } finally { b.disabled = false; }
+  };
   drawPreview();
   drawGenres();
 
