@@ -1124,5 +1124,109 @@
       "wikipedia": "https://en.wikipedia.org/wiki/The_Killers",
       "youtube": "https://www.youtube.com/@TheKillersMusic/videos"
     }
+  },
+  {
+    "id": "green-day",
+    "name": "Green Day",
+    "genres": [
+      "pop-punk",
+      "alternative-rock"
+    ],
+    "country": "US",
+    "debut": 1989,
+    "image": "https://i.namu.wiki/i/5OKDacBBgj0LDqPwgUCfquNwZFWfyk8V-AtevApLlnFALekv4-osVl6S6EX0v9rQl2w7XdR0GTTpvYYofCIotRpLlIvnS9m9QMMl_cg-h9VBeKTn5CcdncECGr2RtEWFhkWN_mhnaVRBveutq-m2Jw.webp",
+    "summary": "90년대에 등장하여 그런지와 헤비 메탈의 시대 속 펑크 장르를 다시 부활시킨 밴드라 평가 받는다. Dookie와 American Idiot은 많은 사람들이 아는 명반이며, 현재까지도 활발한 활동을 이어가고 있다.",
+    "members": [
+      {
+        "name": "Billie Joe Armstrong",
+        "role": "보컬, 기타"
+      },
+      {
+        "name": "Mike Dirnt",
+        "role": "베이스"
+      },
+      {
+        "name": "Tré Cool",
+        "role": "드럼"
+      }
+    ],
+    "albums": [
+      {
+        "title": "39 / Smooth",
+        "year": 1990,
+        "image": "https://cdn.sonemic.net/i/150/w/8e9a63e0ae3c4c9a3c79ca7c1381d873/2814940"
+      },
+      {
+        "title": "Kerplunk",
+        "year": 1992,
+        "image": "https://cdn.sonemic.net/i/150/w/9dabd0e0baf0492f82809e78936c0837/8669650"
+      },
+      {
+        "title": "Dookie",
+        "year": 1994,
+        "image": "https://cdn.sonemic.net/i/150/w/b8125dfc7aac611f6648bdf827827bc6/12196089"
+      },
+      {
+        "title": "Insomniac",
+        "year": 1995,
+        "image": "https://cdn.sonemic.net/i/150/w/f78d412976b00763699a61c314323891/12174846"
+      },
+      {
+        "title": "Nimrod.",
+        "year": 1997,
+        "image": "https://cdn.sonemic.net/i/150/w/d2c0879ed98467803abd118718a35f07/12196106"
+      },
+      {
+        "title": "Warning",
+        "year": 2000,
+        "image": "https://cdn.sonemic.net/i/150/w/41f0a02d8e4bb56deebc72c7b9365bfe/11720058"
+      },
+      {
+        "title": "American Idiot",
+        "year": 2004,
+        "image": "https://cdn.sonemic.net/i/150/w/f006dd60f808db11a1d4dc44fef7aa90/14435518"
+      },
+      {
+        "title": "21st Century Breakdown",
+        "year": 2009,
+        "image": "https://cdn.sonemic.net/i/150/w/b2e949a1b8ef6f44a8c218ed55cdd723/2608623"
+      },
+      {
+        "title": "¡Uno!",
+        "year": 2012,
+        "image": "https://cdn.sonemic.net/i/150/w/4d6da731373c3d1460a1273d4ed87ec3/4248175"
+      },
+      {
+        "title": "¡Dos!",
+        "year": 2012,
+        "image": "https://cdn.sonemic.net/i/150/w/77010187aa81dbdb0d1d828c517ee6b0/4257915"
+      },
+      {
+        "title": "¡Tré!",
+        "year": 2012,
+        "image": "https://cdn.sonemic.net/i/150/w/467fb2a2797d3d72b3e14f598c511e1b/4269916"
+      },
+      {
+        "title": "Revolution Radio",
+        "year": 2016,
+        "image": "https://cdn.sonemic.net/i/150/w/98a0e2b3599564347c73e82aae5fcc9e/6747007"
+      },
+      {
+        "title": "Father of All",
+        "year": 2020,
+        "image": "https://cdn.sonemic.net/i/150/w/6fbda81334ca00263b3210b51d48e5b7/7720981"
+      },
+      {
+        "title": "Saviors",
+        "year": 2024,
+        "image": "https://cdn.sonemic.net/i/150/w/feb8e6fb79289d59be17135d54cec98c/11441052"
+      }
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/intl-ko/artist/7oPftvlwr6VrsViSDV7fJY",
+      "rym": "https://rateyourmusic.com/artist/green-day",
+      "wikipedia": "https://en.wikipedia.org/wiki/Green_Day",
+      "youtube": "https://www.youtube.com/@GreenDay/videos"
+    }
   }
 ]
