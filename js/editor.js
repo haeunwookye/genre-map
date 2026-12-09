@@ -123,7 +123,7 @@ function parseCountry(v) {
 
 /* ---------- Spotify 링크로 사진 가져오기 ----------
  * Spotify 공개 oEmbed(https://open.spotify.com/oembed)로 앨범/아티스트의 공식 이미지와 이름을 받아옵니다.
- * 발매 연도는 이 방식으로는 받을 수 없어요.
+ * 발매 연도는 여기서 안 나와서 MusicBrainz에서 따로 찾아요.
  */
 function spotifyUrl(raw, kind) {
   const v = String(raw || "").trim();
@@ -138,6 +138,41 @@ async function spotifyInfo(url) {
   const j = await r.json();
   if (!j.thumbnail_url) throw new Error("이미지가 없어요");
   return { title: j.title || "", image: j.thumbnail_url };
+}
+
+/* 리마스터·디럭스판 표기 떼기: "Low (2017 Remaster)" → "Low" */
+function cleanAlbumTitle(t) {
+  return String(t || "")
+    .replace(/\s*[([][^)\]]*(remaster|edition|deluxe|version|anniversary|expanded|mono|stereo|bonus)[^)\]]*[)\]]\s*$/i, "")
+    .replace(/\s+-\s+.*(remaster|edition|deluxe|version).*$/i, "")
+    .trim();
+}
+
+/* ---------- MusicBrainz로 발매 연도 찾기 ----------
+ * 공개 음악 데이터베이스(musicbrainz.org). 초당 1회 정도로만 요청해야 해서 간격을 둡니다.
+ */
+let mbLast = 0;
+async function mbYear(artist, title) {
+  if (!artist || !title) return null;
+  const quote = (v) => `"${String(v).replace(/[\\"]/g, "\\$&")}"`;
+  const q = `releasegroup:${quote(title)} AND artist:${quote(artist)}`;
+  for (let attempt = 0; attempt < 2; attempt++) {
+    const wait = mbLast + 1100 - Date.now();
+    if (wait > 0) await new Promise((r) => setTimeout(r, wait));
+    mbLast = Date.now();
+    const r = await fetch(`https://musicbrainz.org/ws/2/release-group/?fmt=json&limit=10&query=${encodeURIComponent(q)}`);
+    if (r.status === 503) { await new Promise((res) => setTimeout(res, 1500)); continue; }
+    if (!r.ok) return null;
+    const groups = (await r.json())["release-groups"] || [];
+    // 정규 앨범(컴필레이션·라이브 제외)을 먼저, 그중 가장 이른 발매일
+    const ok = groups.filter((g) => g.score >= 90 && g["first-release-date"]);
+    const studio = ok.filter((g) => g["primary-type"] === "Album" && !(g["secondary-types"] || []).length);
+    const pool = studio.length ? studio : ok;
+    const pick = pool.sort((x, y) => x["first-release-date"].localeCompare(y["first-release-date"]))[0];
+    const y = pick ? parseInt(pick["first-release-date"], 10) : NaN;
+    return Number.isFinite(y) ? y : null;
+  }
+  return null;
 }
 
 /* ---------- 진입 ---------- */
@@ -298,9 +333,11 @@ function artistForm(a) {
     <div class="row" style="flex-wrap:wrap">
       <button class="btn" id="f-album-add" type="button">+ 앨범 추가</button>
       <button class="btn sp-btn" id="f-album-sp" type="button">${SPOTIFY_ICON} Spotify 링크로 앨범 추가</button>
+      <button class="btn" id="f-year-fill" type="button" title="MusicBrainz에서 앨범 이름으로 첫 발매 연도를 찾아요">빈 발매 연도 채우기</button>
+      <span class="hint" id="f-year-status"></span>
     </div>
     <div id="f-sp-box" class="sp-box" hidden>
-      <p class="hint">Spotify 앨범 링크를 한 줄에 하나씩 붙여 넣으세요. 이미 같은 이름의 앨범이 있으면 사진만 채우고, 없으면 새로 추가해요. (발매 연도는 직접 넣어 주세요)</p>
+      <p class="hint">Spotify 앨범 링크를 한 줄에 하나씩 붙여 넣으세요. 이미 같은 이름의 앨범이 있으면 사진만 채우고, 없으면 새로 추가해요. 발매 연도가 비어 있으면 MusicBrainz에서 찾아 채워요.</p>
       <textarea id="f-sp-links" rows="5" placeholder="https://open.spotify.com/album/…"></textarea>
       <div class="row"><button class="btn primary" id="f-sp-go" type="button">가져오기</button><span class="hint" id="f-sp-status"></span></div>
     </div>
@@ -389,10 +426,15 @@ function artistForm(a) {
     t.disabled = true;
     try {
       const info = await spotifyInfo(url);
-      d.albums[i].image = info.image;
-      if (!d.albums[i].title) d.albums[i].title = info.title;
+      const al = d.albums[i];
+      al.image = info.image;
+      if (!al.title) al.title = cleanAlbumTitle(info.title);
       drawAlbums();
-      toast(`표지를 가져왔어요: ${info.title}`);
+      if (!al.year) {
+        const y = await mbYear($("f-name").value.trim(), al.title).catch(() => null);
+        if (y) { al.year = y; drawAlbums(); }
+      }
+      toast(`표지를 가져왔어요: ${al.title}${al.year ? ` (${al.year})` : ""}`);
     } catch (err) {
       toast(`Spotify에서 가져오지 못했어요: ${err.message}`, "err");
       t.disabled = false;
@@ -405,21 +447,45 @@ function artistForm(a) {
     const urls = [...new Set($("f-sp-links").value.split(/\s+/).map((v) => spotifyUrl(v, "album")).filter(Boolean))];
     if (!urls.length) return toast("Spotify 앨범 링크를 찾지 못했어요. https://open.spotify.com/album/… 형태인지 확인해 주세요.", "err");
     const btn = $("f-sp-go"); btn.disabled = true;
-    let added = 0, filled = 0, failed = 0;
+    let added = 0, filled = 0, failed = 0, years = 0;
     for (const [k, url] of urls.entries()) {
       $("f-sp-status").textContent = `${k + 1} / ${urls.length} 가져오는 중…`;
       try {
         const info = await spotifyInfo(url);
-        const same = d.albums.find((x) => normQ(x.title) && normQ(x.title) === normQ(info.title));
-        if (same) { same.image = info.image; filled++; }
-        else { d.albums.push({ title: info.title, year: "", image: info.image }); added++; }
+        const title = cleanAlbumTitle(info.title);
+        let album = d.albums.find((x) => normQ(x.title) && normQ(x.title) === normQ(title));
+        if (album) { album.image = info.image; filled++; }
+        else { album = { title, year: "", image: info.image }; d.albums.push(album); added++; }
+        if (!album.year) {
+          $("f-sp-status").textContent = `${k + 1} / ${urls.length} 발매 연도 찾는 중…`;
+          const y = await mbYear($("f-name").value.trim(), album.title).catch(() => null);
+          if (y) { album.year = y; years++; }
+        }
       } catch { failed++; }
     }
     drawAlbums();
     btn.disabled = false;
-    $("f-sp-status").textContent = `새로 추가 ${added} · 사진 채움 ${filled}${failed ? ` · 실패 ${failed}` : ""}`;
+    $("f-sp-status").textContent = `새로 추가 ${added} · 사진 채움 ${filled} · 연도 채움 ${years}${failed ? ` · 실패 ${failed}` : ""}`;
     if (!failed) $("f-sp-links").value = "";
     toast("가져왔어요. 확인한 뒤 아래 저장 버튼을 눌러야 사이트에 반영돼요.");
+  };
+
+  $("f-year-fill").onclick = async () => {
+    const name = $("f-name").value.trim();
+    const todo = d.albums.filter((x) => x.title && !x.year);
+    if (!name) return toast("아티스트 이름을 먼저 입력해 주세요.", "err");
+    if (!todo.length) return toast("발매 연도가 빈 앨범이 없어요.");
+    const b = $("f-year-fill"); b.disabled = true;
+    let ok = 0;
+    for (const [k, al] of todo.entries()) {
+      $("f-year-status").textContent = `${k + 1} / ${todo.length} 찾는 중…`;
+      const y = await mbYear(name, al.title).catch(() => null);
+      if (y) { al.year = y; ok++; }
+    }
+    drawAlbums();
+    b.disabled = false;
+    $("f-year-status").textContent = `${ok} / ${todo.length}개 채움${ok < todo.length ? " (못 찾은 건 직접 넣어 주세요)" : ""}`;
+    toast("발매 연도를 채웠어요. 확인한 뒤 저장을 눌러야 반영돼요.");
   };
 
   $("f-album-add").onclick = () => { d.albums.push({ title: "", year: "", image: "" }); drawAlbums(); $("f-albums").querySelector(".album-row:last-child input")?.focus(); };
