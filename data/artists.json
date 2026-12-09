@@ -1228,5 +1228,82 @@
       "wikipedia": "https://en.wikipedia.org/wiki/Green_Day",
       "youtube": "https://www.youtube.com/@GreenDay/videos"
     }
+  },
+  {
+    "id": "oasis",
+    "name": "Oasis",
+    "genres": [
+      "britpop",
+      "neo-psychedelia"
+    ],
+    "country": "GB",
+    "debut": 1991,
+    "image": "https://i.namu.wiki/i/LUTn6L259-fFfrf9oPcpTMi8DLd-FYIldWXybT1ZdssObVdcF0eT_KRJbAdJJvviskmKKziHekaH1dxuMWbL_gu0qCSJLC_JC55ha5fK7DCvvEElJeLadNCxH0BC1SUvxDq11CEZ5qaGVONBPCd5oQ.webp",
+    "summary": "명실상부 브릿팝 그 자체를 나타내는 밴드라 할 수 있다. 성격은 지랄맞지만 음악 하나는 잘하는 갤러거 형제의 케미가 유명한 밴드이며, 영국의 90년대를 잘 표현하는 영국적인 노래로 알려져 있으며 이 밴드가 끼치는 영향력, 명성은 현재 진행형이다. 2024년 전까지만 해도 둘이 싸운(;;) 뒤 해체 상태의 밴드였지만 돈이 궁해졌는지 뜬금없이 재결합하여 오랫동안 기다려온 팬들을 열광시킬 공연 투어를 현재까지 진행 중이다.",
+    "members": [
+      {
+        "name": "Liam Gallagher",
+        "role": "보컬"
+      },
+      {
+        "name": "Noel Gallagher",
+        "role": "기타, 보컬"
+      },
+      {
+        "name": "Paul Arthurs",
+        "role": "리듬 기타"
+      },
+      {
+        "name": "Gem Archer",
+        "role": "기타"
+      },
+      {
+        "name": "Andy Bell",
+        "role": "베이"
+      }
+    ],
+    "albums": [
+      {
+        "title": "Definitely Maybe",
+        "year": 1994,
+        "image": "https://cdn.sonemic.net/i/150/w/18f90136689de3abb1bb212f86752dc8/3994163"
+      },
+      {
+        "title": "(What's the Story) Morning Glory?",
+        "year": 1995,
+        "image": "https://cdn.sonemic.net/i/150/w/6b2e414535b9d2613a1f9f09067823aa/13246079"
+      },
+      {
+        "title": "Be Here Now",
+        "year": 1997,
+        "image": "https://cdn.sonemic.net/i/150/w/0375e646fd53dc3294a264ac12f06d7c/10852258"
+      },
+      {
+        "title": "Standing on the Shoulder of Giants",
+        "year": 2000,
+        "image": "https://cdn.sonemic.net/i/150/w/f9aa1ab480de4bd44c4372481cdaefcf/1656708"
+      },
+      {
+        "title": "Heathen Chemistry",
+        "year": 2002,
+        "image": "https://cdn.sonemic.net/i/150/w/e1d997cf91adfc0cc6f36d5a1e245b18/2082895"
+      },
+      {
+        "title": "Don't Believe the Truth",
+        "year": 2005,
+        "image": "https://cdn.sonemic.net/i/150/w/ed3a2f1b714c4b4cad40e34acd36cb74/13055078"
+      },
+      {
+        "title": "Dig Out Your Soul",
+        "year": 2008,
+        "image": "https://cdn.sonemic.net/i/150/w/e1af8ef96319049ca2f8760ef3c6bad2/2409246"
+      }
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/intl-ko/artist/2DaxqgrOhkeH0fpeiQq2f4",
+      "rym": "https://rateyourmusic.com/artist/oasis",
+      "wikipedia": "https://en.wikipedia.org/wiki/Oasis_(band)",
+      "youtube": "https://www.youtube.com/@oasisinetofficial/videos"
+    }
   }
 ]
