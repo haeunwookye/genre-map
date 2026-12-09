@@ -428,7 +428,7 @@ function albumsHtml(a, compact = false) {
     <div class="albums ${compact ? "compact" : ""}">
       ${al.map((x) => `
         <figure class="album">
-          ${x.image ? `<img src="${esc(x.image)}" alt="${esc(x.title)}" loading="lazy">` : `<div class="album-blank">♪</div>`}
+          ${x.image ? `<img src="${esc(x.image)}" alt="${esc(x.title)}" loading="lazy" onerror="this.outerHTML='<div class=&quot;album-blank&quot; title=&quot;사진을 불러오지 못했어요&quot;>♪</div>'">` : `<div class="album-blank">♪</div>`}
           <figcaption>${esc(x.title)}${x.year ? `<span>${x.year}</span>` : ""}</figcaption>
         </figure>`).join("")}
     </div>`;
