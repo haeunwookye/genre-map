@@ -1305,5 +1305,70 @@
       "wikipedia": "https://en.wikipedia.org/wiki/Oasis_(band)",
       "youtube": "https://www.youtube.com/@oasisinetofficial/videos"
     }
+  },
+  {
+    "id": "paramore",
+    "name": "Paramore",
+    "genres": [
+      "pop-punk",
+      "emo-core",
+      "indie-rock"
+    ],
+    "country": "US",
+    "debut": 2004,
+    "image": "https://i.namu.wiki/i/7hTovjfWPTN3wOxZZhJS_c3yVliGSWmL7R5egXscLkA_Me4KXbrhKrwCLHE3R4xTA10UTKx6ueG3LRJS4sRfZw.webp",
+    "summary": "00년대부터 지금까지 활동하고 있는 얼터너티브, 인디 록(현재), 팝 펑크(과거) 밴드이다. 앨범마다 대중적인 멜로디의 곡이 많아 팝 펑크 밴드 중에서도 많은 인기를 가진 밴드이며, 보컬 헤일리 윌리엄스의 파워풀한 보컬과 퍼포먼스가 밴드의 특징이다. (헤일리 윌리엄스는 솔로로도 활발히 활동하여 그래미 후보에서도 여러번 오르고 있따.)",
+    "members": [
+      {
+        "name": "Hayley Williams",
+        "role": "보컬, 키보드"
+      },
+      {
+        "name": "Zac Farro",
+        "role": "드럼"
+      },
+      {
+        "name": "Taylor York",
+        "role": "기타, 키보드"
+      }
+    ],
+    "albums": [
+      {
+        "title": "All We Know Is Falling",
+        "year": 2005,
+        "image": "https://cdn.sonemic.net/i/150/w/d58af6e4b9ef0a04bbfdfe4e411b5054/2553254"
+      },
+      {
+        "title": "Riot!",
+        "year": 2007,
+        "image": "https://cdn.sonemic.net/i/150/w/3d6fd3aded9d0e5d82d25e26ab1de214/2140385"
+      },
+      {
+        "title": "Brand New Eyes",
+        "year": 2009,
+        "image": "https://cdn.sonemic.net/i/150/w/8f960f70b39b3fb7523b44f7e2c2161f/2702322"
+      },
+      {
+        "title": "Paramore",
+        "year": 2013,
+        "image": "https://cdn.sonemic.net/i/150/w/718923be10e340708572d5b529570f1f/4619698"
+      },
+      {
+        "title": "After Laughter",
+        "year": 2017,
+        "image": "https://cdn.sonemic.net/i/150/w/9dea566d05c3ddf0ab5a3a0948feb881/6498392"
+      },
+      {
+        "title": "This Is Why",
+        "year": 2023,
+        "image": "https://cdn.sonemic.net/i/150/w/6022ba76ffb5a1b594fc273fb83bfddd/10297048"
+      }
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/intl-ko/artist/74XFHRwlV6OrjEM0A2NCMF",
+      "rym": "https://rateyourmusic.com/artist/paramore",
+      "wikipedia": "https://en.wikipedia.org/wiki/Paramore",
+      "youtube": "https://www.youtube.com/@paramore/videos"
+    }
   }
 ]
