@@ -268,7 +268,6 @@ function artistForm(a) {
       <div class="ed-photo">
         <div id="f-preview"></div>
         <label class="f">사진 주소 (URL)<input id="f-image" value="${esc(d.image || "")}" placeholder="https://…jpg"></label>
-        <button class="btn sp-btn" id="f-image-sp" type="button" title="아래 링크 칸의 Spotify 아티스트 링크로 사진을 가져와요">${SPOTIFY_ICON} Spotify에서 사진 가져오기</button>
       </div>
       <div class="ed-fields">
         <label class="f">이름 *<input id="f-name" value="${esc(d.name)}"></label>
@@ -445,19 +444,6 @@ function artistForm(a) {
   };
   if (isNew) $("f-id").oninput = () => { $("f-id").dataset.touched = "1"; };
   $("f-image").oninput = drawPreview;
-  $("f-image-sp").onclick = async () => {
-    const url = spotifyUrl(document.querySelector('[data-link="spotify"]').value, "artist") || spotifyUrl($("f-image").value, "artist");
-    if (!url) return toast("아래 링크 칸의 Spotify에 아티스트 링크(https://open.spotify.com/artist/…)를 먼저 넣어 주세요.", "err");
-    const b = $("f-image-sp"); b.disabled = true;
-    try {
-      const info = await spotifyInfo(url);
-      $("f-image").value = info.image;
-      drawPreview();
-      toast(`사진을 가져왔어요: ${info.title}`);
-    } catch (err) {
-      toast(`Spotify에서 가져오지 못했어요: ${err.message}`, "err");
-    } finally { b.disabled = false; }
-  };
   drawPreview();
   drawGenres();
 
