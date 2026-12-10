@@ -1454,5 +1454,63 @@
       "wikipedia": "https://en.wikipedia.org/wiki/Muse_(band)",
       "youtube": "https://www.youtube.com/@Museband/videos"
     }
+  },
+  {
+    "id": "my-chemical-romance",
+    "name": "My Chemical Romance",
+    "genres": [
+      "pop-punk",
+      "emo-core"
+    ],
+    "country": "US",
+    "debut": 2002,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNlB1Qn9oQM6nThvK3cDV7qGPKjiCcUh7r6YtLkDJIMgmSRL-eLBXQZBAC&s=10",
+    "summary": "전성기 시절 중2병 넘치는 가사와 펑크, 이모로 가득찬 강렬한 음악을 선보이며 아직까지도 이어지는 강력한 팬덤을 구축하였다. black parade 앨범 당시가 절정이었으며, 수많은 팬과 안티팬을 양성하였다. 그렇지만 팝 펑크 계보를 잇는 그들의 음악성은 호불호와 별개로 호평 받았다. 2010년 마지막 앨범을 내고 2013년 해체되었지만, 2019년 재결합하여 2026년 현재 한국을 포함한 여러 나라에서 투어를 진행 중이다. (앨범은 언제 내냐 -_-)",
+    "members": [
+      {
+        "name": "Gerad Way",
+        "role": "보컬"
+      },
+      {
+        "name": "Ray Toro",
+        "role": "리드 기타"
+      },
+      {
+        "name": "Mikey Way",
+        "role": "베이스 기타"
+      },
+      {
+        "name": "Frank lero",
+        "role": "리듬 기타"
+      }
+    ],
+    "albums": [
+      {
+        "title": "I Brought You My Bullets, You Brought Me Your Love",
+        "year": 2002,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e022e55bc288d7e0888027e22b7"
+      },
+      {
+        "title": "Three Cheers for Sweet Revenge",
+        "year": 2004,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02cab7ae4868e9f9ce6bdfdf43"
+      },
+      {
+        "title": "The Black Parade",
+        "year": 2006,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02663b6ce496144fa5c3670ac0"
+      },
+      {
+        "title": "Danger Days: The True Lives of the Fabulous Killjoys",
+        "year": 2010,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e026fbf4bb780a9cbc34b3f35da"
+      }
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/intl-ko/artist/7FBcuc1gsnv6Y1nwFtNRCb/discography/album",
+      "rym": "https://rateyourmusic.com/artist/my-chemical-romance",
+      "wikipedia": "https://en.wikipedia.org/wiki/My_Chemical_Romance",
+      "youtube": "https://www.youtube.com/@mychemicalromance/videos"
+    }
   }
 ]
