@@ -1370,5 +1370,89 @@
       "wikipedia": "https://en.wikipedia.org/wiki/Paramore",
       "youtube": "https://www.youtube.com/@paramore/videos"
     }
+  },
+  {
+    "id": "muse",
+    "name": "Muse",
+    "genres": [
+      "alternative-rock",
+      "post-britpop"
+    ],
+    "country": "GB",
+    "debut": 1998,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSr10DCFQ_oCnyzOvdld3RIhPaqAlO3WCxzjgzYHINyPA&s=10",
+    "summary": "현시점 가장 대중적인 밴드 중 하나이다. 모호한 장르성 때문에 보통은 얼터너티브록으로 분류된다., 초기에는 하드록, 사이키델릭에 기반한 음악을 선보인 반면, 4집부터는 록오페라, 댄스 록을 시도하며 호불호가 많이 갈렸다.\n\n이들 3명의 연주 실력은 매우 뛰어난 편이기에 스타디움 공연을 심심치 않게 자주 하는 모습을 볼 수 있다. (여담으로 친한파 밴드로도 유명하다.)",
+    "members": [
+      {
+        "name": "Matt Bellamy",
+        "role": "보컬, 리드 기타, 신디사이저"
+      },
+      {
+        "name": "Dominic Howard",
+        "role": "베이스, 백킹 보컬"
+      },
+      {
+        "name": "Chris Wolstenholme",
+        "role": "드럼, 퍼커"
+      }
+    ],
+    "albums": [
+      {
+        "title": "Showbiz",
+        "year": 1999,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0234dd1b3a44cccef2d3c8bfce"
+      },
+      {
+        "title": "Origin of Symmetry",
+        "year": 2001,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e025225e9931a558f6d2f541a7d"
+      },
+      {
+        "title": "Absolution",
+        "year": 2003,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e024d4c8b5bcdf1114d19f2f546"
+      },
+      {
+        "title": "Black Holes and Revelations",
+        "year": 2006,
+        "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0228933b808bfb4cbbd0385400"
+      },
+      {
+        "title": "The Resistance",
+        "year": 2009,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02b6d4566db0d12894a1a3b7a2"
+      },
+      {
+        "title": "The 2nd Law",
+        "year": 2012,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02fc192c54d1823a04ffb6c8c9"
+      },
+      {
+        "title": "Drones",
+        "year": 2015,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02808846f0223d97d5963c420d"
+      },
+      {
+        "title": "Simulation Theory",
+        "year": 2018,
+        "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024cb163c1d111f77307c842b6"
+      },
+      {
+        "title": "Will Of The People",
+        "year": 2022,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02459372f4e09090dd6ecd890f"
+      },
+      {
+        "title": "The Wow! Signal",
+        "year": 2026,
+        "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02b295bd39e098e7b68d57aacf"
+      }
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/intl-ko/artist/12Chz98pHFMPJEknJQMWvI/discography/album",
+      "rym": "https://rateyourmusic.com/artist/muse",
+      "wikipedia": "https://en.wikipedia.org/wiki/Muse_(band)",
+      "youtube": "https://www.youtube.com/@Museband/videos"
+    }
   }
 ]
