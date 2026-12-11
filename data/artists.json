@@ -1512,5 +1512,55 @@
       "wikipedia": "https://en.wikipedia.org/wiki/My_Chemical_Romance",
       "youtube": "https://www.youtube.com/@mychemicalromance/videos"
     }
+  },
+  {
+    "id": "nirvana",
+    "name": "Nirvana",
+    "genres": [
+      "grunge",
+      "alternative-rock",
+      "punk-rock"
+    ],
+    "country": "US",
+    "debut": 1988,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnA7Ibxe3QeeJmzRupiR3ONF4JEmNiOwMmwkzLCHwibQ&s=10",
+    "summary": "",
+    "members": [
+      {
+        "name": "Kurt Cobain",
+        "role": "보컬, 기타"
+      },
+      {
+        "name": "Krist Novoselic",
+        "role": "베이스 기타"
+      },
+      {
+        "name": "Dave Grohl",
+        "role": "드럼"
+      }
+    ],
+    "albums": [
+      {
+        "title": "Bleach",
+        "year": 1989,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0297507fd22fb690cb9085a864"
+      },
+      {
+        "title": "Nevermind",
+        "year": 1991,
+        "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02fbc71c99f9c1296c56dd51b6"
+      },
+      {
+        "title": "In Utero",
+        "year": 1993,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02c4f52ef8782f0e8ede4c1aaf"
+      }
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/intl-ko/artist/6olE6TJLqED3rqDCT0FyPh",
+      "rym": "https://rateyourmusic.com/artist/nirvana",
+      "wikipedia": "https://en.wikipedia.org/wiki/Nirvana_(band)",
+      "youtube": "https://www.youtube.com/@nirvana/videos"
+    }
   }
 ]
