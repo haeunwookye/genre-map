@@ -1562,5 +1562,88 @@
       "wikipedia": "https://en.wikipedia.org/wiki/Nirvana_(band)",
       "youtube": "https://www.youtube.com/@nirvana/videos"
     }
+  },
+  {
+    "id": "arcade-fire",
+    "name": "Arcade Fire",
+    "genres": [
+      "indie-rock",
+      "art-rock",
+      "baroque-pop"
+    ],
+    "country": "CA",
+    "debut": 2003,
+    "image": "https://static01.nyt.com/images/2022/05/04/arts/04ARCADE-REVIEW/04ARCADE-REVIEW-mediumSquareAt3X.jpg",
+    "summary": "2000년대를 호령하던 인디 록 밴드이다. 기존에 얼터너티브, 개러지 록 등의 방법론을 깨고, 수 많은 악기를 도입하여 새로운 사운드(사이키델릭적인 바로크 락, 팝)를 창조한 밴드였다. 그들의 등장은 센세이션했으며, 2010년대 전까지 엄청난 인기를 끌었다. 하지만 이후 전자음과 디스코 음악 등 여러 시도를 했지만 평단의 반응은 미미했고 설상가상으로 2022년 리더 윈 버틀러의 성추문이 퍼지며 밴드의 위상은 나날이 갈수록 추락하고 있다.\n\n(여담으로 이들은 윈 버틀러, 윈의 동생 윌 버틀러 그리고 윈의 아내 레진 샤사누가 소속되어 있는 밴드였지만 밴드의 주축 중 하나였던 윌이 2021년 탈퇴한 뒤 곧바로 윈의 성추문이 터지며 윌이 다 알고 탈퇴한 것 아니냐는 소문이 돌았고 이후 윈과 레진이 이혼까지 하며 밴드 자체 명성이 흔들리고 있는 상황이다. (생각보다 활동은 꾸준히 하고 있지만))\n\n그래도 1-3집까지는 정말 좋은 밴드였던 것은 변함없다. 1집 Funeral은 걸작 그 자체이니 들어보는 것을 추천한다.",
+    "members": [
+      {
+        "name": "Win Butler",
+        "role": "보컬, 기타, 피아노"
+      },
+      {
+        "name": "Régine Chassagne",
+        "role": "보컬, 키보드"
+      },
+      {
+        "name": "Richard Reed Parry",
+        "role": "키보드, 코러스, 각종 타악기"
+      },
+      {
+        "name": "Tim Kingsbury",
+        "role": "기타, 베이스"
+      },
+      {
+        "name": "Jeremy Gara",
+        "role": "드럼, 기"
+      }
+    ],
+    "albums": [
+      {
+        "title": "Funeral",
+        "year": 2004,
+        "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e027870762a58313ad6f981d664"
+      },
+      {
+        "title": "Neon Bible",
+        "year": 2007,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e029e0e42aa866e5fa167b19608"
+      },
+      {
+        "title": "The Suburbs",
+        "year": 2010,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e021d6b4b0418200b6324734062"
+      },
+      {
+        "title": "Reflektor",
+        "year": 2013,
+        "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e022b0c88ad3d7be225c955e08c"
+      },
+      {
+        "title": "Everything Now",
+        "year": 2017,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02e4cbfd77ad5036667c446dbe"
+      },
+      {
+        "title": "WE",
+        "year": 2022,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e024c32fcf04f4469aacb036ae5"
+      },
+      {
+        "title": "Pink Elephant",
+        "year": 2025,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02f71e215b9898006ab559d152"
+      },
+      {
+        "title": "Open Your Heart or Die Trying",
+        "year": 2026,
+        "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d558d7b4b4b63716507712eb"
+      }
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/intl-ko/artist/3kjuyTCjPG1WMFCiyc5IuB",
+      "rym": "https://rateyourmusic.com/artist/arcade-fire",
+      "wikipedia": "https://en.wikipedia.org/wiki/Arcade_Fire",
+      "youtube": "https://www.youtube.com/@arcadefire/videos"
+    }
   }
 ]
