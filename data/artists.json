@@ -1645,5 +1645,83 @@
       "wikipedia": "https://en.wikipedia.org/wiki/Arcade_Fire",
       "youtube": "https://www.youtube.com/@arcadefire/videos"
     }
+  },
+  {
+    "id": "the-strokes",
+    "name": "The Strokes",
+    "genres": [
+      "post-punk-revival",
+      "indie-rock",
+      "garage-rock"
+    ],
+    "country": "US",
+    "debut": 2001,
+    "image": "https://i.namu.wiki/i/MJ1BDK_NICN1fYxlX2WJhxPnVg87hFu_NBqvWyGTUoXtFZSpZAjGmfDvj_p-ECqvoT6yBkkupwoZAS9Q7vwr3A.webp",
+    "summary": "1집 Is This It은 NME 선정 2000년대 명반 1위, 롤링 스톤지에서 2위에 오르는 등 2000년대 록 역사를 논할 때 빠지지 않고 언급되는 밴드이다. 인디 록, 개러지 록을 따르며 펑크 밴드의 영향도 골고루 받은, 포스트 펑크 리바이벌이라는 장르를 개척한 밴드라고 평가받는다. \n\n또한 1집 이후 오랜만에 5집 the new abnormal이 수작으로 평가 받으며 2020년대 현재까지 젊은 세대들에게도 큰 인기를 끌고 있는 밴드이다.",
+    "members": [
+      {
+        "name": "Julian Casablancas",
+        "role": "보컬"
+      },
+      {
+        "name": "Nick Valensi",
+        "role": "기타, 키보드, 백보컬"
+      },
+      {
+        "name": "Albert Hammmond Jr.",
+        "role": "기타, 키보드, 백보컬"
+      },
+      {
+        "name": "Nikolai Fraiture",
+        "role": "베이스"
+      },
+      {
+        "name": "Fabrizio Moretti",
+        "role": "드럼"
+      }
+    ],
+    "albums": [
+      {
+        "title": "Is This It",
+        "year": 2001,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02a388a3f20d1bf2123249cc79"
+      },
+      {
+        "title": "Room On Fire",
+        "year": 2003,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e020f35726025e0f025da4c688f"
+      },
+      {
+        "title": "First Impressions Of Earth",
+        "year": 2005,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e026898a982ff3c6049ba52586c"
+      },
+      {
+        "title": "Angles",
+        "year": 2011,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02397d02cfe1aab2923f9d1697"
+      },
+      {
+        "title": "Comedown Machine",
+        "year": 2013,
+        "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f07ef193e0bb6a238ea37f0a"
+      },
+      {
+        "title": "The New Abnormal",
+        "year": 2020,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02e3f1ba3de4659708c25d0f39"
+      },
+      {
+        "title": "Reality Awaits",
+        "year": 2026,
+        "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026b458d1409d938dad4e3ba2c"
+      }
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/intl-ko/artist/0epOFNiUfyON9EYx7Tpr6V",
+      "rym": "https://rateyourmusic.com/artist/the-strokes-1",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Strokes",
+      "youtube": "https://www.youtube.com/@thestrokes/videos"
+    }
   }
 ]
