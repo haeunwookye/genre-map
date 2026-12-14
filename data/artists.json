@@ -1723,5 +1723,116 @@
       "wikipedia": "https://en.wikipedia.org/wiki/The_Strokes",
       "youtube": "https://www.youtube.com/@thestrokes/videos"
     }
+  },
+  {
+    "id": "foo-fighters",
+    "name": "Foo Fighters",
+    "genres": [
+      "alternative-rock",
+      "post-grunge"
+    ],
+    "country": "US",
+    "debut": 1995,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsFfM97x_HSh0mVx-jmYvfzFAHbxD3hcUljX2bSFm_qQ&s=10",
+    "summary": "너바나의 드러머였던 데이브 그롤이 만든 밴드이다. 주류에서 밀려난 락 음악을 꾸준히 만들고 투어도 활발히 진행하는 밴드이다. 'Everlong', 'The pretender', 'My hero' 등의 곡이 대표적이다.",
+    "members": [
+      {
+        "name": "Dave Grohl",
+        "role": "보컬, 기타"
+      },
+      {
+        "name": "Nate Mendel",
+        "role": "베이스"
+      },
+      {
+        "name": "Pat Smear",
+        "role": "기타"
+      },
+      {
+        "name": "Chris Shiflett",
+        "role": "기타"
+      },
+      {
+        "name": "Rami Jaffee",
+        "role": "키보드"
+      },
+      {
+        "name": "Ilan Rubin",
+        "role": "드럼"
+      }
+    ],
+    "albums": [
+      {
+        "title": "Foo Fighters",
+        "year": null,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0252844939eaf38ec62110fcde"
+      },
+      {
+        "title": "The Colour And The Shape",
+        "year": 1997,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e024bc9bcdbdc9ac34e37d8b6bb"
+      },
+      {
+        "title": "There Is Nothing Left To Lose",
+        "year": 1999,
+        "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026c52084ed1f1748f213783b3"
+      },
+      {
+        "title": "One By One",
+        "year": null,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02bfff163b0602156a983fa079"
+      },
+      {
+        "title": "In Your Honor",
+        "year": 2005,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0250d3fff0dc3d9b55f164d8d6"
+      },
+      {
+        "title": "Echoes, Silence, Patience & Grace",
+        "year": 2007,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e029d957247c6c610cb7c4da1c5"
+      },
+      {
+        "title": "Wasting Light",
+        "year": 2011,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02fc14d5117520d5bce369a543"
+      },
+      {
+        "title": "Sonic Highways",
+        "year": 2014,
+        "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d12b9349b2ab140c4f6364e0"
+      },
+      {
+        "title": "Concrete and Gold",
+        "year": 2017,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02c0fc3e2ea7df505a73658846"
+      },
+      {
+        "title": "Medicine At Midnight",
+        "year": 2021,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0257433fc6f5d094d36584d238"
+      },
+      {
+        "title": "Dee Gees / Hail Satin - Foo Fighters / Live",
+        "year": null,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02bc174e6fa6532fe2cafe73f4"
+      },
+      {
+        "title": "But Here We Are",
+        "year": 2023,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e026fc1b2193f39c1eac7ad253d"
+      },
+      {
+        "title": "Your Favorite Toy",
+        "year": 2026,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02133f31ee504e90d25ca0392d"
+      }
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/intl-ko/artist/7jy3rLJdDQY21OgRLCZ9sD",
+      "rym": "https://rateyourmusic.com/artist/foo-fighters",
+      "wikipedia": "https://en.wikipedia.org/wiki/Foo_Fighters",
+      "youtube": "https://www.youtube.com/@foofighters/videos"
+    }
   }
 ]
