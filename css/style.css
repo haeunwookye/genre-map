@@ -683,3 +683,19 @@ img.avatar, .album img, .popup-photo img, .album-row img { font-size: 0; color: 
   background: var(--panel); color: var(--text); border: 1px solid var(--line); border-radius: 8px;
   font: 13px/1.5 ui-monospace, monospace; resize: vertical;
 }
+
+/* 세계지도: 대륙 버튼 */
+.map-regions { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 12px; }
+.region-btn {
+  padding: 6px 14px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--panel);
+  color: var(--muted);
+  font: inherit;
+  font-size: 13px;
+  cursor: pointer;
+  transition: color 0.15s, border-color 0.15s, background 0.15s;
+}
+.region-btn:hover { color: var(--text); border-color: #45454f; }
+.region-btn.on { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); font-weight: 600; }

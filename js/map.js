@@ -3,7 +3,18 @@
  */
 
 let WORLD = null; // GeoJSON FeatureCollection (한 번만 불러옴)
-const mapUi = { genre: "" }; // 장르 필터는 화면을 옮겨도 유지
+const mapUi = { genre: "", region: "" }; // 장르 필터와 대륙은 화면을 옮겨도 유지
+
+/* 대륙별 확대 범위: [서쪽 경도, 남쪽 위도, 동쪽 경도, 북쪽 위도] */
+const REGIONS = [
+  { id: "", name: "전체" },
+  { id: "na", name: "북아메리카", box: [-168, 8, -52, 72] },
+  { id: "sa", name: "남아메리카", box: [-82, -56, -34, 13] },
+  { id: "eu", name: "유럽", box: [-25, 35, 45, 71] },
+  { id: "af", name: "아프리카", box: [-18, -35, 52, 37] },
+  { id: "as", name: "아시아", box: [34, -11, 148, 56] },
+  { id: "oc", name: "오세아니아", box: [110, -48, 180, 0] },
+];
 
 async function loadWorld() {
   if (WORLD) return WORLD;
@@ -48,6 +59,9 @@ async function renderMap(selected = "") {
         <select id="m-genre"><option value="">전체 장르</option>${genreOptions.join("")}</select>
       </label>
     </div>
+    <div class="map-regions" id="m-regions" role="group" aria-label="대륙별 보기">
+      ${REGIONS.map((r) => `<button class="region-btn" data-region="${r.id}">${r.name}</button>`).join("")}
+    </div>
     <div class="map-layout">
       <div class="map-wrap">
         <svg id="world" role="img" aria-label="나라별 아티스트 수 지도"></svg>
@@ -84,6 +98,11 @@ async function renderMap(selected = "") {
     .translateExtent([[-W * 0.2, -H * 0.2], [W * 1.2, H * 1.2]])
     .on("zoom", (e) => {
       g.attr("transform", e.transform);
+      // 직접 드래그·스크롤로 움직이면 대륙 버튼 선택 해제
+      if (e.sourceEvent && mapUi.region) {
+        mapUi.region = "";
+        document.querySelectorAll(".region-btn").forEach((b) => b.classList.toggle("on", b.dataset.region === ""));
+      }
     });
   svg.call(zoom).on("dblclick.zoom", null);
 
@@ -191,11 +210,41 @@ async function renderMap(selected = "") {
 
   $("m-in").onclick = () => svg.transition().call(zoom.scaleBy, 1.6);
   $("m-out").onclick = () => svg.transition().call(zoom.scaleBy, 1 / 1.6);
-  $("m-reset").onclick = () => svg.transition().duration(500).call(zoom.transform, d3.zoomIdentity);
+  /* 대륙 확대: 경계 상자를 지도 좌표로 바꿔서 그 영역에 맞춤 */
+  function regionTransform(id) {
+    const r = REGIONS.find((x) => x.id === id);
+    if (!r || !r.box) return d3.zoomIdentity;
+    const [w, s, e, n] = r.box;
+    const pts = [];
+    for (let i = 0; i <= 20; i++) {
+      const lon = w + ((e - w) * i) / 20, lat = s + ((n - s) * i) / 20;
+      pts.push([lon, s], [lon, n], [w, lat], [e, lat]);
+    }
+    const xy = pts.map((p) => projection(p)).filter(Boolean);
+    const [x0, x1] = d3.extent(xy, (p) => p[0]);
+    const [y0, y1] = d3.extent(xy, (p) => p[1]);
+    const k = Math.min(12, 0.95 / Math.max((x1 - x0) / W, (y1 - y0) / H));
+    return d3.zoomIdentity.translate(W / 2, H / 2).scale(k).translate(-(x0 + x1) / 2, -(y0 + y1) / 2);
+  }
+  function showRegion(id, animate = true) {
+    mapUi.region = id;
+    document.querySelectorAll(".region-btn").forEach((b) => b.classList.toggle("on", b.dataset.region === id));
+    (animate ? svg.transition().duration(650).ease(d3.easeCubicInOut) : svg).call(zoom.transform, regionTransform(id));
+  }
+  $("m-regions").onclick = (e) => {
+    const b = e.target.closest("[data-region]");
+    if (!b) return;
+    if (selected) { mapUi.region = b.dataset.region; location.hash = "#/map"; return; } // 나라 선택을 풀고 그 대륙으로
+    showRegion(b.dataset.region);
+  };
+
+  $("m-reset").onclick = () => showRegion("");
   $("m-genre").onchange = (e) => { mapUi.genre = e.target.value; compute(); paint(); drawSide(); };
 
   compute();
   paint();
   drawSide();
+  document.querySelectorAll(".region-btn").forEach((b) => b.classList.toggle("on", b.dataset.region === mapUi.region));
   if (selected) focus(false);
+  else if (mapUi.region) showRegion(mapUi.region, false);
 }
