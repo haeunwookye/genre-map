@@ -1834,5 +1834,72 @@
       "wikipedia": "https://en.wikipedia.org/wiki/Foo_Fighters",
       "youtube": "https://www.youtube.com/@foofighters/videos"
     }
+  },
+  {
+    "id": "the-neighbourhood",
+    "name": "The Neighbourhood",
+    "genres": [
+      "synth-pop",
+      "indie-rock"
+    ],
+    "country": "US",
+    "debut": 2013,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzy06frK1gh8eXznFg9223wXCCIjapH3yg60m8sPn5ew&s=10",
+    "summary": "잿빛의 어두운 R&B, 신스팝적 음악을 구사하는 밴드로 평가 받는다. 우울하며 불안하고 분노도 섞여 있는 사운드이며, 힙스터적 분위기로 젋은 세대들에게 인기가 상당한 아티스트이다. 우리나라에서는 인지도가 바닥이지만 무려 스포티파이 청취 순위 77위에 랭크되어 있는 밴드이다.(전체 아티스트 순위)",
+    "members": [
+      {
+        "name": "Jesse Rutherford",
+        "role": "보컬"
+      },
+      {
+        "name": "Zachary Abels",
+        "role": "리드기타"
+      },
+      {
+        "name": "Jeremy Freedman",
+        "role": "리듬기타, 백 보컬"
+      },
+      {
+        "name": "Michael Margott",
+        "role": "베이스"
+      },
+      {
+        "name": "Brandon Fired",
+        "role": "드럼"
+      }
+    ],
+    "albums": [
+      {
+        "title": "I Love You.",
+        "year": 2013,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e028265a736a1eb838ad5a0b921"
+      },
+      {
+        "title": "Wiped Out!",
+        "year": 2015,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e025260c62db020e5861a51556d"
+      },
+      {
+        "title": "Hard To Imagine The Neighbourhood Ever Changing",
+        "year": 2018,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e029b6ac98a52f62d5cb473da40"
+      },
+      {
+        "title": "Chip Chrome & The Mono-Tones",
+        "year": 2020,
+        "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e025aa30ba7fff59083baccc773"
+      },
+      {
+        "title": "(((((ultraSOUND)))))+",
+        "year": 2025,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e029ea16fcc48f914ea0225b5bf"
+      }
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/intl-ko/artist/77SW9BnxLY8rJ0RciFqkHh",
+      "rym": "https://rateyourmusic.com/artist/the-neighbourhood-1",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Neighbourhood",
+      "youtube": "https://www.youtube.com/@TheNBHD/videos"
+    }
   }
 ]
