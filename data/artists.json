@@ -1901,5 +1901,65 @@
       "wikipedia": "https://en.wikipedia.org/wiki/The_Neighbourhood",
       "youtube": "https://www.youtube.com/@TheNBHD/videos"
     }
+  },
+  {
+    "id": "two-door-cinema-club",
+    "name": "Two Door Cinema Club",
+    "genres": [
+      "synth-pop",
+      "post-punk-revival",
+      "indie-rock"
+    ],
+    "country": "GB",
+    "debut": 2007,
+    "image": "https://lastfm-img.freetls.fastly.net/i/u/ar0/e62047a55b7e084c8efbbfb4795f3b73.jpg",
+    "summary": "인디 록에 신스팝, 일렉트로닉 요소를 적극적으로 결합한 밴드이다. 춤추기 좋은 비트들로 이들의 음악을 댄스펑크 리바이벌로 부르기도 한다. (댄스펑크는 포스트 펑크 리바이벌의 하위 장르이기도 하다. 날카로운 클린 톤 기타 리프라는 공통점이 존재한다.) 더 킬러스, 인터폴 등의 주요 포펑리 밴드들의 2세대라고 평가받는다.",
+    "members": [
+      {
+        "name": "Alex Trimble",
+        "role": "보컬, 기타, 신디사이저, 퍼커션"
+      },
+      {
+        "name": "Kevin Baird",
+        "role": "베이스, 보컬"
+      },
+      {
+        "name": "Sam Halliday",
+        "role": "기타, 보"
+      }
+    ],
+    "albums": [
+      {
+        "title": "Tourist History",
+        "year": 2010,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e023701117f3a0a7cbf5bfb5e84"
+      },
+      {
+        "title": "Beacon",
+        "year": 2012,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e025fb8a34087dbf3fba316004e"
+      },
+      {
+        "title": "Gameshow",
+        "year": 2016,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02254e2746a2940621f3257f5e"
+      },
+      {
+        "title": "False Alarm",
+        "year": 2019,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02a6f0112851d2335ce09322e9"
+      },
+      {
+        "title": "Keep On Smiling",
+        "year": 2022,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02dc1c6525ae41e296529bcbbb"
+      }
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/intl-ko/artist/536BYVgOnRky0xjsPT96zl",
+      "rym": "https://rateyourmusic.com/artist/two-door-cinema-club",
+      "wikipedia": "https://en.wikipedia.org/wiki/Two_Door_Cinema_Club",
+      "youtube": "https://www.youtube.com/@twodoorcinemaclub/videos"
+    }
   }
 ]
