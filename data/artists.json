@@ -1961,5 +1961,66 @@
       "wikipedia": "https://en.wikipedia.org/wiki/Two_Door_Cinema_Club",
       "youtube": "https://www.youtube.com/@twodoorcinemaclub/videos"
     }
+  },
+  {
+    "id": "the-white-stripes",
+    "name": "The White Stripes",
+    "genres": [
+      "post-punk-revival",
+      "garage-rock",
+      "blues-rock"
+    ],
+    "country": "US",
+    "debut": 1998,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiO_3VRbPoowgHcXtcQawY0CNdQr0_OIlDyreXb-bbjA&s=10",
+    "summary": "베이스가 없는 기타, 드럼 듀오로 주목을 받은 이들은 미니멀리즘을 결합한 포스트 펑크, 개러지 록 리바이벌 음악을 선보였었다. (또한 블루스 요소도 음악에 드러나 있다.) 대표곡 Seven nation Army는 수많은 곳에서(특히 축구) 아직도 사용되는 음악이며 이것이 수록되어 있는 4집 Elephant는 포스트 펑크 리바이벌을 대표하는 앨범 중 하나로 평가받는다.\n\n밴드 자체는 2011년 해체되었으며 이들의 음악 스타일은 잭 화이트 솔로 프로젝트에서 꾸준히 진행되고 있다. (멤버 둘이 애초에 결혼했다 깨진 사이)",
+    "members": [
+      {
+        "name": "Jack White",
+        "role": "보컬, 기타"
+      },
+      {
+        "name": "Meg White",
+        "role": "드럼"
+      }
+    ],
+    "albums": [
+      {
+        "title": "The White Stripes",
+        "year": 1999,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e025aa65964dd829b735c9a66a9"
+      },
+      {
+        "title": "De Stijl",
+        "year": 2000,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02185038e768091a37433ae209"
+      },
+      {
+        "title": "White Blood Cells",
+        "year": 2001,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02033dbfae219de887bd94952a"
+      },
+      {
+        "title": "Elephant",
+        "year": 2003,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e027028981d09d2e5833c9c78ad"
+      },
+      {
+        "title": "Get Behind Me Satan",
+        "year": 2005,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02e8a1ae591befe4bb0a9261ab"
+      },
+      {
+        "title": "Icky Thump",
+        "year": 2007,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0275a9cde08f286d9420709048"
+      }
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/intl-ko/artist/4F84IBURUo98rz4r61KF70",
+      "rym": "https://rateyourmusic.com/artist/the-white-stripes",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_White_Stripes",
+      "youtube": "https://www.youtube.com/@thewhitestripes/videos"
+    }
   }
 ]
