@@ -2022,5 +2022,73 @@
       "wikipedia": "https://en.wikipedia.org/wiki/The_White_Stripes",
       "youtube": "https://www.youtube.com/@thewhitestripes/videos"
     }
+  },
+  {
+    "id": "nothig-but-thieves",
+    "name": "Nothig But Thieves",
+    "genres": [
+      "alternative-rock",
+      "pop-rock",
+      "synth-pop"
+    ],
+    "country": "GB",
+    "debut": 2015,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJSnNyu7sVIndglTuYVQGHsRxDZB-8ai4fnNqnxRvgzR8qfJR-XXQTKaXY&s=10",
+    "summary": "얼터너티브 록 밴드로, 중성적 보컬 코너 메이슨의 호소력 짙은 가창력, 서정적인 멜로디와 한번씩 터뜨리는 폭발적인 하드록 사운드가 큰 특징인 밴드이다. 현대 밴드 중 가장 대중적인 음악을 만든다고 해도 과언이 아니며, 최근 앨범부터는 신스팝, 댄스 디스코 등의 장르도 시도하여 좋은 평가를 받고 있다.\n\n'Impossible', 'If I get high', 'Amsterdam', 'Welcome to the DCC' 곡을 추천한다.",
+    "members": [
+      {
+        "name": "Conor Mason",
+        "role": "보컬"
+      },
+      {
+        "name": "Joe Langridge-Brown",
+        "role": "기타"
+      },
+      {
+        "name": "Philip Blake",
+        "role": "베이스"
+      },
+      {
+        "name": "Dominic Craik",
+        "role": "기타, 키보드"
+      },
+      {
+        "name": "James Price",
+        "role": "드럼"
+      }
+    ],
+    "albums": [
+      {
+        "title": "Nothing But Thieves (Track by Track)",
+        "year": 2015,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02176e29e598499208ff338ae1"
+      },
+      {
+        "title": "Broken Machine",
+        "year": 2017,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e023285a80aaf7ba04a0c41135a"
+      },
+      {
+        "title": "Moral Panic",
+        "year": 2020,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0233715465dffd78cbb63a0464"
+      },
+      {
+        "title": "Dead Club City",
+        "year": 2023,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e025340930dd48fb071fe422510"
+      },
+      {
+        "title": "Stray Dogs",
+        "year": 2026,
+        "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f3e7bc9d0214acf09f279f75"
+      }
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/intl-ko/artist/1kDGbuxWknIKx4FlgWxiSp",
+      "rym": "https://rateyourmusic.com/artist/nothing-but-thieves",
+      "wikipedia": "https://en.wikipedia.org/wiki/Nothing_but_Thieves",
+      "youtube": "https://www.youtube.com/@NothingButThieves/videos"
+    }
   }
 ]
