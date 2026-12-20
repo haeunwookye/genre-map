@@ -2090,5 +2090,50 @@
       "wikipedia": "https://en.wikipedia.org/wiki/Nothing_but_Thieves",
       "youtube": "https://www.youtube.com/@NothingButThieves/videos"
     }
+  },
+  {
+    "id": "catfish-and-the-bottlemen",
+    "name": "Catfish and the bottlemen",
+    "genres": [
+      "indie-rock",
+      "post-punk-revival"
+    ],
+    "country": "GB",
+    "debut": 2009,
+    "image": "https://i.scdn.co/image/ab6761610000e5ebaa7e4337ef3969e7ce27876e",
+    "summary": "웨일스의 4인조 밴드. 인디록, 포스트 펑크 리바이벌 밴드로, 매우 브리티쉬한 느낌을 주는 밴드이다. 활동 기간은 오래되었지만 잘 알려지지 않은 밴드이다. (지금은 무슨 일인 건지 멤버가 두 명밖에 남지 않았다..?)\n곡들 중에서는 'Kathleen', '7', '2all'을 추천한다.",
+    "members": [
+      {
+        "name": "Van McCann",
+        "role": "보컬"
+      },
+      {
+        "name": "Benji Blakeway",
+        "role": "베이스"
+      }
+    ],
+    "albums": [
+      {
+        "title": "The Balcony",
+        "year": 2014,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02b87da477ad10e87b09b88d1e"
+      },
+      {
+        "title": "The Ride",
+        "year": 2016,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0274558885d860bb58d78d1de8"
+      },
+      {
+        "title": "The Balance",
+        "year": 2019,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02835a9e77dae1c928f871ac73"
+      }
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/intl-ko/artist/2xaAOVImG2O6lURwqperlD",
+      "rym": "https://rateyourmusic.com/artist/catfish-and-the-bottlemen",
+      "wikipedia": "https://en.wikipedia.org/wiki/Catfish_and_the_Bottlemen",
+      "youtube": "https://www.youtube.com/@CatfishandtheBottlemenOfficial/videos"
+    }
   }
 ]
