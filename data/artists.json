@@ -2135,5 +2135,41 @@
       "wikipedia": "https://en.wikipedia.org/wiki/Catfish_and_the_Bottlemen",
       "youtube": "https://www.youtube.com/@CatfishandtheBottlemenOfficial/videos"
     }
+  },
+  {
+    "id": "hozier",
+    "name": "Hozier",
+    "genres": [
+      "blues-rock",
+      "alternative-rock"
+    ],
+    "country": "IE",
+    "debut": 2013,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTI-ai8mk9199rWQUeDMqDS_QohfPVdl7D3Q6tzTzj8Aw&s=10",
+    "summary": "'Take me to church'라는 곡으로 2014년부터 명성을 얻기 시작했으며, 현대 블루스 아티스트, 아일랜드 출신으로 성공한 몇 안되는 아티스트이다. 그의 별명은 'The Bard of the Risen People로, 저항하는 이들의 음유시인이란 뜻이다. 비판적이고 사회 운동을 위한 목소리를 적극적으로 내는 아티스트. (생긴 것도 그렇고 그냥 멋있는 것 같다.)",
+    "members": [],
+    "albums": [
+      {
+        "title": "Hozier",
+        "year": 2014,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e027a9bf5f82e32d33d4503fe7b"
+      },
+      {
+        "title": "Wasteland, Baby!",
+        "year": 2019,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02299e8e9983e2b0455e5e8505"
+      },
+      {
+        "title": "Unreal Unearth",
+        "year": 2023,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e024a60a2e02534ecabc839dbe9"
+      }
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/intl-ko/artist/2FXC3k01G6Gw61bmprjgqS",
+      "rym": "https://rateyourmusic.com/artist/hozier",
+      "wikipedia": "https://en.wikipedia.org/wiki/Hozier",
+      "youtube": "https://www.youtube.com/@hozier/videos"
+    }
   }
 ]
