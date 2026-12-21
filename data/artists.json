@@ -2171,5 +2171,41 @@
       "wikipedia": "https://en.wikipedia.org/wiki/Hozier",
       "youtube": "https://www.youtube.com/@hozier/videos"
     }
+  },
+  {
+    "id": "phobe-bridgers",
+    "name": "Phobe Bridgers",
+    "genres": [
+      "indie-rock",
+      "folk-rock"
+    ],
+    "country": "GB",
+    "debut": 2014,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4YFonQrgWb_ymwmeVF7uMOTyMHYlEhldjvpqHm-JVPA&s=10",
+    "summary": "인디록, 인디포크를 기반에 둔 음악을 선보이고 있다. 잔잔하면서도 몽환적인 느낌을 주는 음악이 많다. 곡 중에서는 'Motion Sickness'라는 곡을 추천한다.\n\n그 외에도 boygenius란 그룹을 결성하여 마찬가지로 좋은 음악을 발매 중이다.",
+    "members": [],
+    "albums": [
+      {
+        "title": "Stranger in the Alps",
+        "year": 2017,
+        "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026c26e4a2e4df94a55591c48f"
+      },
+      {
+        "title": "Punisher",
+        "year": 2020,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02a91b75c9ef65ed8d760ff600"
+      },
+      {
+        "title": "Lost Weekend",
+        "year": 2026,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0225a647ace83ba32770ab5d0f"
+      }
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/intl-ko/artist/1r1uxoy19fzMxunt3ONAkG/discography/album",
+      "rym": "https://rateyourmusic.com/artist/phoebe-bridgers",
+      "wikipedia": "https://en.wikipedia.org/wiki/Phoebe_Bridgers",
+      "youtube": "https://www.youtube.com/@phoebebridgersmusic/videos"
+    }
   }
 ]
