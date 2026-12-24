@@ -2207,5 +2207,144 @@
       "wikipedia": "https://en.wikipedia.org/wiki/Phoebe_Bridgers",
       "youtube": "https://www.youtube.com/@phoebebridgersmusic/videos"
     }
+  },
+  {
+    "id": "scorpions",
+    "name": "Scorpions",
+    "genres": [
+      "heavy-metal",
+      "hard-rock",
+      "glam-metal",
+      "krautrock"
+    ],
+    "country": "DE",
+    "debut": 1972,
+    "image": "https://cdn-images.dzcdn.net/images/artist/e0be3d1b437f88084204c6b9b3be6600/1900x1900-000000-80-0-0.jpg",
+    "summary": "독일의 대표적 헤비 메탈 밴드이다. 'Still Loving You', 'Rock You Like A Hurricane' 등의 명곡들을 만들었고 50년 넘는 현재도 활발히 활동 중이다.\n초키 크라우트록을 보였고 이후는 글램메탈, 하드록의 사운드를 선보이고 있다.",
+    "members": [
+      {
+        "name": "Rudolf Schenker",
+        "role": "보컬, 기타"
+      },
+      {
+        "name": "Klaus Meine",
+        "role": "기타, 백 보컬"
+      },
+      {
+        "name": "Matthias Jabs",
+        "role": "기타, 백 보컬"
+      },
+      {
+        "name": "Pawel Maciwoda",
+        "role": "베이스 기타"
+      },
+      {
+        "name": "Mikkey Dee",
+        "role": "드럼"
+      }
+    ],
+    "albums": [
+      {
+        "title": "Lonesome Crow",
+        "year": 1972,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02cdb55f66a808a2a6fd4fadb1"
+      },
+      {
+        "title": "Fly to the Rainbow",
+        "year": 1974,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02e35bb0c6e08926eb670600b1"
+      },
+      {
+        "title": "In Trance",
+        "year": 1975,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0277a93113ccd8ab06308bc326"
+      },
+      {
+        "title": "Virgin Killer",
+        "year": 1976,
+        "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02be478816adb7493826c1838f"
+      },
+      {
+        "title": "Taken by Force",
+        "year": 1977,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02f8aebf7e3acf14e5d4cdc866"
+      },
+      {
+        "title": "Lovedrive",
+        "year": 1979,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02f35497447472b2434fd1d2ca"
+      },
+      {
+        "title": "Animal Magnetism",
+        "year": 1980,
+        "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02eec025647ca335355188a199"
+      },
+      {
+        "title": "Blackout",
+        "year": 1982,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0214c8f63b23a322030b2bd95f"
+      },
+      {
+        "title": "Love At First Sting",
+        "year": 1984,
+        "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029b0d8dc07c6d21bb337b78b4"
+      },
+      {
+        "title": "Savage Amusement",
+        "year": 1988,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e023622f0d3f2f9aba3cc7cde64"
+      },
+      {
+        "title": "Crazy World",
+        "year": 1990,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02787674b6a114f98cad6f834b"
+      },
+      {
+        "title": "Face The Heat",
+        "year": 1993,
+        "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0260d870f9c383739f761bcccb"
+      },
+      {
+        "title": "Pure Instinct",
+        "year": 1996,
+        "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a47fedafeb83b818a55aa1fa"
+      },
+      {
+        "title": "Eye II Eye",
+        "year": 1999,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e021a416f59aec16295e77ace74"
+      },
+      {
+        "title": "Unbreakable",
+        "year": 2004,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e022ef7403d7f8ae1294855c560"
+      },
+      {
+        "title": "Humanity - Hour I",
+        "year": 2007,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e025e1c20bfd8e699c594779a1d"
+      },
+      {
+        "title": "Sting in the Tail",
+        "year": 2010,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e023c14bb3688628fb6599e58cb"
+      },
+      {
+        "title": "Comeblack",
+        "year": 2011,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e029f2023d391c3bd4acf4d51c6"
+      },
+      {
+        "title": "Rock Believer",
+        "year": 2022,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02eeacad9436d5ba5052d46c43"
+      }
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/intl-ko/artist/27T030eWyCQRmDyuvr1kxY",
+      "rym": "https://rateyourmusic.com/artist/scorpions",
+      "wikipedia": "https://en.wikipedia.org/wiki/Scorpions_(band)",
+      "youtube": "https://www.youtube.com/@scorpions/videos"
+    }
   }
 ]
