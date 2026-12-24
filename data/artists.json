@@ -2346,5 +2346,89 @@
       "wikipedia": "https://en.wikipedia.org/wiki/Scorpions_(band)",
       "youtube": "https://www.youtube.com/@scorpions/videos"
     }
+  },
+  {
+    "id": "blur",
+    "name": "Blur",
+    "genres": [
+      "britpop",
+      "alternative-rock",
+      "indie-rock"
+    ],
+    "country": "GB",
+    "debut": 1990,
+    "image": "https://i.scdn.co/image/ab6761670000ecd4e77eab8f22e779c3e5ac7dfe",
+    "summary": "초기에는 4대 브릿팝 밴드(오아시스, 블러, 펄프, 스웨이드) 중 하나로 명성을 떨쳤으며, 오아시스와 라이벌 구도를 형성하였다. 하지만 브릿팝의 몰락 이후 계속 브릿팝을 고집한 오아시스와 다르게 이들은 매번 시대에 맞춰 다양한 음악적 실험을 선보이며 세기말의 카멜레온이라는 평가를 받는, 아주 똑똑한 밴드라고 할 수 있다.\n\n지금까지도 활발한 활동을 이어가고 있으며, 프런트맨 데이먼 알반은 현재 고릴라즈 밴드 프로젝트도 진행중에 있다.(자세한 내용은 밴드 Gorrilaz 참조) 이들은 90년대 이후 브릿팝, 나아가 전체 록 역사에 빠질 수 없는 밴드이다.",
+    "members": [
+      {
+        "name": "Damon Albarn",
+        "role": "보컬, 키보드, 기타"
+      },
+      {
+        "name": "Alex James",
+        "role": "베이스"
+      },
+      {
+        "name": "Dave Rowntree",
+        "role": "드럼, 퍼커션"
+      },
+      {
+        "name": "Graham Coxon",
+        "role": "기타, 퍼커션"
+      }
+    ],
+    "albums": [
+      {
+        "title": "Leisure",
+        "year": 1991,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0272bde512e9cdcace2dec2571"
+      },
+      {
+        "title": "Modern Life Is Rubbish",
+        "year": 1993,
+        "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028d1e9652358d8c436dd5c746"
+      },
+      {
+        "title": "Parklife",
+        "year": 1994,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e027f04eef099ddb5c34a1f3afc"
+      },
+      {
+        "title": "The Great Escape",
+        "year": 1995,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02d2076e92f4d4bcef3c9722d6"
+      },
+      {
+        "title": "Blur",
+        "year": 1997,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e024baa9746d93e7cc8b3beca61"
+      },
+      {
+        "title": "13",
+        "year": 1999,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0294983882a5effd77742a9f52"
+      },
+      {
+        "title": "Think Tank",
+        "year": 2003,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02dc4348d07a51d47cc13e6116"
+      },
+      {
+        "title": "The Magic Whip",
+        "year": 2015,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e029dd4e688b220635941abfad4"
+      },
+      {
+        "title": "The Ballad of Darren",
+        "year": 2023,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0293060f760e614ee2dc74e205"
+      }
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/intl-ko/artist/7MhMgCo0Bl0Kukl93PZbYS",
+      "rym": "https://rateyourmusic.com/artist/blur",
+      "wikipedia": "https://en.wikipedia.org/wiki/Blur_(band)",
+      "youtube": "https://www.youtube.com/@blur/videos"
+    }
   }
 ]
