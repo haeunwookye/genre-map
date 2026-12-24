@@ -194,7 +194,14 @@
         {
           "id": "heavy-metal",
           "name": "Heavy Metal",
-          "desc": ""
+          "desc": "",
+          "children": [
+            {
+              "id": "glam-metal",
+              "name": "Glam Metal",
+              "desc": ""
+            }
+          ]
         },
         {
           "id": "extreme-metal",
