@@ -2697,5 +2697,98 @@
       "wikipedia": "https://en.wikipedia.org/wiki/Pulp_(band)",
       "youtube": "https://www.youtube.com/@welovepulp/videos"
     }
+  },
+  {
+    "id": "suede",
+    "name": "Suede",
+    "genres": [
+      "britpop",
+      "art-rock",
+      "glam-rock"
+    ],
+    "country": "GB",
+    "debut": 1992,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuTJqApJVPerV_uvwlfRexHQV24rlDa16_Q_YIdz7T9XJd2oBO8XGmw9A&s=10",
+    "summary": "4대 브릿팝 밴드 중 하나로, 네 밴드 중 가장 먼저 브릿팝으로 성공했고, 가장 빨리 멀어진 밴드이다. 사실 브릿팝적 성향이 강한 앨범은 3집 하나이고 나머지는 글램록, 아트 록의 성향을 띠는 앨범이 다수이다. 또한 이들의 음악은 상당히 우울하다. 블러의 전 라이벌 밴드로도 유명하다. (오아시스 블러 라이벌 구도 이전)\n\n여담으로 프론트맨 브렛 앤더슨은 본인 밴드가 브릿팝으로 분류되는 건 물론이고 브릿팝 장르 자체를 싫어한다고 한다.(브릿팝이 남성중심적이고 국수주의적이라는 이유)",
+    "members": [
+      {
+        "name": "Brett Anderson",
+        "role": "보컬"
+      },
+      {
+        "name": "Mat Osman",
+        "role": "베이스"
+      },
+      {
+        "name": "Simon Gilbert",
+        "role": "드럼"
+      },
+      {
+        "name": "Richard Oakes",
+        "role": "기타"
+      },
+      {
+        "name": "Neil Codling",
+        "role": "키보드, 리듬 기타"
+      }
+    ],
+    "albums": [
+      {
+        "title": "Suede",
+        "year": 1993,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02b73ce986ba95f523678f0acf"
+      },
+      {
+        "title": "Dog Man Star",
+        "year": 1994,
+        "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02deba15fea2ce087f0821357f"
+      },
+      {
+        "title": "Coming Up",
+        "year": 1996,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0206aaab327ebf489eb95ae643"
+      },
+      {
+        "title": "Head Music",
+        "year": 1999,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02014de121fc5daeda79a7d14a"
+      },
+      {
+        "title": "A New Morning",
+        "year": 2002,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0264031f95725c4c334785a1f3"
+      },
+      {
+        "title": "Bloodsports",
+        "year": 2013,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e028fd1398691cf08fccb397375"
+      },
+      {
+        "title": "Night Thoughts",
+        "year": 2016,
+        "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e0fffec167c8da85f5036417"
+      },
+      {
+        "title": "The Blue Hour",
+        "year": 2018,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02537075f1f87c60f80d9ac883"
+      },
+      {
+        "title": "Autofiction",
+        "year": 2022,
+        "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02adc7d7c18a3d9d2b37474d53"
+      },
+      {
+        "title": "Antidepressants",
+        "year": 2025,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02ca9c5dce246f785cfdf83653"
+      }
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/intl-ko/artist/6PHIK3kjWggLtVygsOtpqS",
+      "rym": "https://rateyourmusic.com/artist/suede",
+      "wikipedia": "https://en.wikipedia.org/wiki/Suede_(band)",
+      "youtube": "https://www.youtube.com/@SuedeHQ/videos"
+    }
   }
 ]
