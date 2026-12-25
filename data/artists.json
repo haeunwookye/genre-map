@@ -2518,5 +2518,104 @@
       "wikipedia": "https://en.wikipedia.org/wiki/Pixies_(band)",
       "youtube": "https://www.youtube.com/@PixiesOfficialTV/videos"
     }
+  },
+  {
+    "id": "the-smashing-pumpkins",
+    "name": "The Smashing Pumpkins",
+    "genres": [
+      "alternative-rock",
+      "synth-pop",
+      "alternative-metal"
+    ],
+    "country": "US",
+    "debut": 1990,
+    "image": "https://rockcellarmagazine.com/wp-content/uploads/2026/10/the-smashing-pumpkins-pic-2026.jpg",
+    "summary": "초기 얼터너티브록 부흥의 주역 중 하나인 밴드이다. 폭발적이고도 서정적인 사운드로 인기를 끈 밴드이다. 빌리 코건 외에는 멤버 교체가 잦은 밴드이지만 현재는 다아시 레츠키를 제외한 원년 멤버들이 다시 모여 앨범, 투어 활동 중이다. \n\n정규 3집은 정말 거를 타선이 없는 곡들로 가득차 있는 명반이니 꼭 들어보길 바란다. 빌리 코건의 독단적이고 괴짜같은 행적으로 안티들도 꽤 있지만 그들의 음악성은 절대 무시할 수 없는 건 확실하다. (라이브도 좋다 부산락페 2025를 보면 안다..!)",
+    "members": [
+      {
+        "name": "Billy Corgan",
+        "role": "보컬, 기타"
+      },
+      {
+        "name": "James Iha",
+        "role": "기타"
+      },
+      {
+        "name": "Jimmy Chamberlin",
+        "role": "드럼"
+      },
+      {
+        "name": "D'arcy Wretzky",
+        "role": "베이스(원년멤버 1988~1999)"
+      }
+    ],
+    "albums": [
+      {
+        "title": "Gish",
+        "year": 1991,
+        "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02595413e021bc54c8d1c4a86a"
+      },
+      {
+        "title": "Siamese Dream",
+        "year": 1993,
+        "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e025274788f34fc7656d2856dfd"
+      },
+      {
+        "title": "Mellon Collie And The Infinite Sadness",
+        "year": 1995,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e024c42e40240028664f939f81c"
+      },
+      {
+        "title": "Adore",
+        "year": 1998,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e022ed6a15181caa09db82d1f75"
+      },
+      {
+        "title": "Machina / The Machines Of God",
+        "year": 2000,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02e24f7aaa97e6311d8fa89e1c"
+      },
+      {
+        "title": "Oceania",
+        "year": 2012,
+        "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a3373aa93bf68a0a7f4f6ff0"
+      },
+      {
+        "title": "Monuments to an Elegy",
+        "year": 2014,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02cdab2141cf648ec2000454de"
+      },
+      {
+        "title": "SHINY AND OH SO BRIGHT, VOL. 1 / LP: NO PAST. NO FUTURE. NO SUN.",
+        "year": 2018,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02aee003d46b8fb14239bca97d"
+      },
+      {
+        "title": "CYR",
+        "year": 2020,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02eb8618260c730686a0340986"
+      },
+      {
+        "title": "ATUM",
+        "year": 2023,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02b2aac857cb216665ec37503a"
+      },
+      {
+        "title": "Aghori Mhori Mei",
+        "year": 2024,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02f20789265ff7f79b54cb218d"
+      },
+      {
+        "title": "Zodeon at Crystal Hall",
+        "year": 2026,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e023e17ae17bf6509f044b1041c"
+      }
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/intl-ko/artist/40Yq4vzPs9VNUrIBG5Jr2i",
+      "rym": "https://rateyourmusic.com/artist/the-smashing-pumpkins",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Smashing_Pumpkins",
+      "youtube": "https://www.youtube.com/@smashingpumpkins/videos"
+    }
   }
 ]
