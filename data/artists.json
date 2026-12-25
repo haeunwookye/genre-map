@@ -2430,5 +2430,93 @@
       "wikipedia": "https://en.wikipedia.org/wiki/Blur_(band)",
       "youtube": "https://www.youtube.com/@blur/videos"
     }
+  },
+  {
+    "id": "pixies",
+    "name": "Pixies",
+    "genres": [
+      "alternative-rock",
+      "indie-rock",
+      "noise-pop"
+    ],
+    "country": "US",
+    "debut": 1987,
+    "image": "https://static.bandonthewall.org/app/uploads/2022/07/Pixies_186-web-ready-1600x900.jpg",
+    "summary": "초기 얼터너티브 록 형성에 지대한 영향을 끼친 밴드이다. 노이즈 기타 기반의 파격적이고 실험적인 음악 스타일과 아름다운 대중적인 멜로디가 잘 융합되어 큰 인기를 끌었다고 할 수 있다.(이들의 음악은 아주 기괴한 가사로도 유명하다.)  90년대 록 음악 변화의 선두 주자라 할 수 있고, 지금까지(10년 정도 공백은 있었지만) 활발히 활동하고 있는 밴드이다.\n\n프론트맨 블랙 프랜시스는 상당히 독단적인 리더였다. 흔히 말해 에고가 강한 성격이라 특히 마찬가지로 에고가 강했던 킴 딜과 자주 갈등을 빚었고 결국 킴 딜은 탈퇴하게 된다. 하지만 킴딜의 초기 앨범에 끼친 영향이 상당한데, 이를 뒷받침하듯 다른 밴드 The Breeders를 결성하여 훌륭한 인디 음악 활동을 이어갔다.\n\n앞서 말했듯 얼터너티브 록의 시초와도 같기 때문에 초기 앨범들은 필수 청취 앨범이라고 할 수 있다. 특히 Doolittle은 거를 타선이 없는 앨범이니 꼭 들어보도록 하자.",
+    "members": [
+      {
+        "name": "Black Francis",
+        "role": "보컬, 기타"
+      },
+      {
+        "name": "Joey Santiago",
+        "role": "기타"
+      },
+      {
+        "name": "David Lovering",
+        "role": "드럼"
+      },
+      {
+        "name": "Emma Richardson",
+        "role": "베이스"
+      },
+      {
+        "name": "Kim Deal",
+        "role": "베이스(1986-2013)"
+      }
+    ],
+    "albums": [
+      {
+        "title": "Surfer Rosa",
+        "year": 1988,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e028aa545a0ea869940cce358b5"
+      },
+      {
+        "title": "Doolittle",
+        "year": 1989,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02e1b208a8d3229b61263899d1"
+      },
+      {
+        "title": "Bossanova",
+        "year": 1990,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0267b1e90642787fe722e01af2"
+      },
+      {
+        "title": "Trompe le Monde",
+        "year": 1991,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02865d3683ca35959a3ee95429"
+      },
+      {
+        "title": "Indie Cindy",
+        "year": 2014,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e029db72277ddf429a462505a6a"
+      },
+      {
+        "title": "Head Carrier",
+        "year": 2016,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02e420e17950e1432fa2aea4d1"
+      },
+      {
+        "title": "Beneath the Eyrie",
+        "year": 2019,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02dc5e15428de90bea71f61cf4"
+      },
+      {
+        "title": "Doggerel",
+        "year": 2022,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02a8bba809a15bb29b883901ec"
+      },
+      {
+        "title": "The Night the Zombies Came",
+        "year": 2024,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0253d6009423364063856cef6b"
+      }
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/intl-ko/artist/6zvul52xwTWzilBZl6BUbT",
+      "rym": "https://rateyourmusic.com/artist/pixies",
+      "wikipedia": "https://en.wikipedia.org/wiki/Pixies_(band)",
+      "youtube": "https://www.youtube.com/@PixiesOfficialTV/videos"
+    }
   }
 ]
