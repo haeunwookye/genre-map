@@ -2617,5 +2617,85 @@
       "wikipedia": "https://en.wikipedia.org/wiki/The_Smashing_Pumpkins",
       "youtube": "https://www.youtube.com/@smashingpumpkins/videos"
     }
+  },
+  {
+    "id": "pulp",
+    "name": "Pulp",
+    "genres": [
+      "britpop",
+      "art-rock",
+      "post-punk",
+      "alternative-rock"
+    ],
+    "country": "GB",
+    "debut": 1983,
+    "image": "https://lastfm-img.freetls.fastly.net/i/u/ar0/b7076d66fb9057e3ed3b212cda0ddf4c.jpg",
+    "summary": "4대 브릿팝 밴드로 불리우지만 데뷔시기를 보다시피 빛을 늦게 본 밴드이다. Different Class 앨범은 브릿팝을 대표하는 명반이며 이 앨범 속 'Common People'은 말로 설명할 수 없는 명곡이니 꼭 들어보도록 하자. \n\n이 밴드는 훌륭한 라이브 실력과 프론트밴 자비스 코커의 작사, 작곡, 퍼포먼스가 유명하다.",
+    "members": [
+      {
+        "name": "Jarvis Cocker",
+        "role": "보컬"
+      },
+      {
+        "name": "Candida Doyle",
+        "role": "키보드"
+      },
+      {
+        "name": "Nick Banks",
+        "role": "드럼"
+      },
+      {
+        "name": "Mark Webber",
+        "role": "기타"
+      }
+    ],
+    "albums": [
+      {
+        "title": "It",
+        "year": 1983,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0281437339ad87b72a5e730d52"
+      },
+      {
+        "title": "Freaks",
+        "year": 1987,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02c436b626f72eacc0262fa345"
+      },
+      {
+        "title": "Separations",
+        "year": 1992,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0211c52eabb317e1a9ff8cfdd3"
+      },
+      {
+        "title": "His N Hers",
+        "year": 1994,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e020a7d1e9face30d0357e21dcd"
+      },
+      {
+        "title": "Different Class",
+        "year": 1995,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02fd952bece8f049dbcd7df93f"
+      },
+      {
+        "title": "This Is Hardcore",
+        "year": 1998,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e025b667f3a86add77b2176833f"
+      },
+      {
+        "title": "We Love Life",
+        "year": 2001,
+        "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024bb250b10b7a95b496584ebe"
+      },
+      {
+        "title": "More",
+        "year": 2025,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02a6e4196a01e935da6659fa39"
+      }
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/intl-ko/artist/36E7oYfz3LLRto6l2WmDcD",
+      "rym": "https://rateyourmusic.com/artist/pulp",
+      "wikipedia": "https://en.wikipedia.org/wiki/Pulp_(band)",
+      "youtube": "https://www.youtube.com/@welovepulp/videos"
+    }
   }
 ]
