@@ -2889,5 +2889,74 @@
       "wikipedia": "https://en.wikipedia.org/wiki/Pearl_Jam",
       "youtube": "https://www.youtube.com/@pearljam/videos"
     }
+  },
+  {
+    "id": "soundgarden",
+    "name": "Soundgarden",
+    "genres": [
+      "grunge",
+      "alternative-metal",
+      "hard-rock"
+    ],
+    "country": "US",
+    "debut": 1987,
+    "image": "https://cdn.britannica.com/76/274776-050-F1341BCE/Rock-Band-Soundgarden-Member-Kim-Thayil-Chris-Cornell-Ben-Shepherd-And-Matt-Cameron.jpg",
+    "summary": "그런지 4인방으로 분류되는 밴드 중 가장 먼저 결성된 고참 밴드이며, 음악 스타일도 그런지 보다는 얼터너티브 메탈에 가깝다는 평가를 받는다. 여러모로 위치가 펄프와 비슷하다는 생각이 든다. 킴 타일의 독창적 기타 리프의 크리스 코넬의 놀라운 보컬 역량이 돋보이는 밴드이다.\n\n상업적 비평적으로는 4집이 제일 성공하였다. 그런지 음악으로서는 3집이 가장 고평가받는다.",
+    "members": [
+      {
+        "name": "Chris Cornell",
+        "role": "보컬"
+      },
+      {
+        "name": "Kim Thayil",
+        "role": "기타"
+      },
+      {
+        "name": "Matt Cameron",
+        "role": "드럼"
+      },
+      {
+        "name": "Ben Shepherd",
+        "role": "베이스 기타"
+      }
+    ],
+    "albums": [
+      {
+        "title": "Ultramega OK",
+        "year": 1988,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02bf2bfcbb44d19e0ac0bc8025"
+      },
+      {
+        "title": "Louder Than Love",
+        "year": 1989,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e024afd3baacb2653eff44f640a"
+      },
+      {
+        "title": "Badmotorfinger",
+        "year": 1991,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0286ea45263405a29c7f433d3d"
+      },
+      {
+        "title": "Superunknown",
+        "year": 19,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e025124ed45a94033830b320500"
+      },
+      {
+        "title": "Down On The Upside",
+        "year": 1996,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e026d70b73bcb327515e9fa8fac"
+      },
+      {
+        "title": "King Animal",
+        "year": 2012,
+        "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0253e6380c4354c7404ef4f297"
+      }
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/intl-ko/artist/5xUf6j4upBrXZPg6AI4MRK",
+      "rym": "https://rateyourmusic.com/artist/soundgarden",
+      "wikipedia": "https://en.wikipedia.org/wiki/Soundgarden",
+      "youtube": "https://www.youtube.com/@Soundgarden/videos"
+    }
   }
 ]
