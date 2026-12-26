@@ -2790,5 +2790,104 @@
       "wikipedia": "https://en.wikipedia.org/wiki/Suede_(band)",
       "youtube": "https://www.youtube.com/@SuedeHQ/videos"
     }
+  },
+  {
+    "id": "pearl-jam",
+    "name": "Pearl Jam",
+    "genres": [
+      "grunge",
+      "hard-rock",
+      "alternative-rock"
+    ],
+    "country": "US",
+    "debut": 1991,
+    "image": "https://www.salon.com/app/uploads/2021/09/pearl-jam-0901211-1024x691.jpg",
+    "summary": "90년대 영국에 브릿팝 4대장이 있다면 미국에는 90년대 그런지를 대표하는 시애틀 4인방이 존재한다.(너바나, 펄 잼, 사운드가든, 앨리스 인 체인스) 그 중 펄 잼은 정통파 아메리칸 하드 록의 계보를 잇는 그런지 밴드이다. \n그들의 앨범 중 명반은 단연코 데뷔 앨범 'Ten'이라고 할 수 있다. 'Alive', 'Even Flow' 등의 노래를 들어보도록 하자.\n\n(여담으로 그런지 4인방 중 프론트맨의 이른 죽음이 유일하게 없던 밴드로 그 덕분에 지금까지 가장 롱런중인 밴드이다. 'Alive' 노래가 이 드립으로 쓰이기도 한다.)",
+    "members": [
+      {
+        "name": "Eddie Vedder",
+        "role": "보컬"
+      },
+      {
+        "name": "Jeff Ament",
+        "role": "베이스 기타"
+      },
+      {
+        "name": "Stone Gossard",
+        "role": "리듬 기타"
+      },
+      {
+        "name": "Mike McCready",
+        "role": "리드 기타"
+      }
+    ],
+    "albums": [
+      {
+        "title": "Ten",
+        "year": 1991,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e022d0e5ab5bd2e234fbcffa3e0"
+      },
+      {
+        "title": "Vs.",
+        "year": 1993,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e023cd811ba3d8e0b67feb08e75"
+      },
+      {
+        "title": "Vitalogy",
+        "year": 1994,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e020ccbe4584f7827e66fa2ab3a"
+      },
+      {
+        "title": "No Code",
+        "year": 1996,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e020ebb30b4d3285b3017cc225b"
+      },
+      {
+        "title": "Yield",
+        "year": 1998,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0261f735e295a29d948d4f4223"
+      },
+      {
+        "title": "Binaural",
+        "year": 2000,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02403e57da4e5005b0ab8c13aa"
+      },
+      {
+        "title": "Riot Act",
+        "year": 2002,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e022d9b122696316dc3775ad156"
+      },
+      {
+        "title": "Pearl Jam",
+        "year": 2006,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02abd6980a0f2f2c9cc13581e0"
+      },
+      {
+        "title": "Backspacer",
+        "year": 2009,
+        "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02cd1c5e0054c122d9aa3f829a"
+      },
+      {
+        "title": "Lightning Bolt",
+        "year": 2013,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02fa475954245b93ca3167469e"
+      },
+      {
+        "title": "Gigaton",
+        "year": 2020,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e029be7966e92574b4641a82c17"
+      },
+      {
+        "title": "Dark Matter",
+        "year": 2024,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e026fcdcbbd9cae9001ca5b20d5"
+      }
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/intl-ko/artist/1w5Kfo2jwwIPruYS2UWh56",
+      "rym": "https://rateyourmusic.com/artist/pearl-jam",
+      "wikipedia": "https://en.wikipedia.org/wiki/Pearl_Jam",
+      "youtube": "https://www.youtube.com/@pearljam/videos"
+    }
   }
 ]
