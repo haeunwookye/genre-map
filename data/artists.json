@@ -2958,5 +2958,77 @@
       "wikipedia": "https://en.wikipedia.org/wiki/Soundgarden",
       "youtube": "https://www.youtube.com/@Soundgarden/videos"
     }
+  },
+  {
+    "id": "alice-in-chains",
+    "name": "Alice In Chains",
+    "genres": [
+      "grunge",
+      "alternative-metal"
+    ],
+    "country": "US",
+    "debut": 1990,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-I7VKEEqvVgo8o3nqmxkwjlqdKepnCvGWSE-M7Zr3CYWk1g9jOem_KmQ&s=10",
+    "summary": "시애틀 그런지 4인방 중 한 밴드이다. 이들 중 가장 어두운 메탈적 음악을 구사한다.\n시애틀 출신 꽃미남 프론트맨이자 약물에 시달린 커트 코베인과 상당히 유사한 면을 산 레인 스테일리가 보컬로 있던 밴드였지만 그가 2002년 생을 마감한 뒤로 새 보컬 윌리엄 듀발을 영입하여 지금까지 활동중이다.",
+    "members": [
+      {
+        "name": "Jerry Cantrell",
+        "role": "기타, 백보컬"
+      },
+      {
+        "name": "Sean Kinney",
+        "role": "드럼"
+      },
+      {
+        "name": "Mike Inez",
+        "role": "베이스"
+      },
+      {
+        "name": "William DuVall",
+        "role": "보컬 (현재)"
+      },
+      {
+        "name": "Layne Staley",
+        "role": "보컬(~2002)"
+      }
+    ],
+    "albums": [
+      {
+        "title": "Facelift",
+        "year": 1990,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e023cf83c82a8e976d7b51e2d00"
+      },
+      {
+        "title": "Dirt",
+        "year": 1992,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e022d1447994ec24301429681cb"
+      },
+      {
+        "title": "Alice In Chains",
+        "year": 1995,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02bdcb34c7c881080832a051e2"
+      },
+      {
+        "title": "Black Gives Way To Blue",
+        "year": 2009,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e022aac6b7dae4a8813f5e28454"
+      },
+      {
+        "title": "The Devil Put Dinosaurs Here",
+        "year": 2013,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02d1a97721b8379918ee20a42c"
+      },
+      {
+        "title": "Rainier Fog",
+        "year": 2018,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0219bf53b5371029aba27d8732"
+      }
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/intl-ko/artist/64tNsm6TnZe2zpcMVMOoHL",
+      "rym": "https://rateyourmusic.com/artist/alice-in-chains",
+      "wikipedia": "https://en.wikipedia.org/wiki/Alice_in_Chains",
+      "youtube": "https://www.youtube.com/@aliceinchains/videos"
+    }
   }
 ]
