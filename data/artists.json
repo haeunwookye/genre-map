@@ -3030,5 +3030,88 @@
       "wikipedia": "https://en.wikipedia.org/wiki/Alice_in_Chains",
       "youtube": "https://www.youtube.com/@aliceinchains/videos"
     }
+  },
+  {
+    "id": "stone-temple-pilots",
+    "name": "Stone Temple Pilots",
+    "genres": [
+      "grunge",
+      "hard-rock",
+      "alternative-rock"
+    ],
+    "country": "US",
+    "debut": 1992,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToVNaTnxjpoSy-mecYHwzgmXHGN0kdYxAx9lL-6g_7Jw&s=10",
+    "summary": "시애틀 4인방은 아니지만 이들도 90년대 대표적 그런지 밴드이다. 매우 다양한 스펙트럼을 자랑하는 밴드이며 처음 들으면 그런지 장르인지 잘 모를 수도 있다. 록에 팝 요소 적극 활용했기에 이는 비평적 평가가 절하된 요인이지만, 상업적으로는 매우 성공하였다. 이들이 의도치는 않았지만 포스트 그런지 장르 탄생에도 영향을 주었다고 한다.\n\n여담으로 아주 잠깐(2013~2015)이지만 린킨 파크의 보컬 체스터 베닝턴이 보컬로 소속되어 있기도 하였다.",
+    "members": [
+      {
+        "name": "Robert DeLeo",
+        "role": "베이스"
+      },
+      {
+        "name": "Eric Kretz",
+        "role": "드럼"
+      },
+      {
+        "name": "Dean DeLeo",
+        "role": "기타"
+      },
+      {
+        "name": "Jeff Gutt",
+        "role": "보컬(현재)"
+      },
+      {
+        "name": "Scott Weiland",
+        "role": "보컬(~2013) (2015년 사망)"
+      }
+    ],
+    "albums": [
+      {
+        "title": "Core",
+        "year": 1992,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02147e0a8a7c795a4eb7c511db"
+      },
+      {
+        "title": "Purple",
+        "year": 1994,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02fc90a8ed9924435d62235aa8"
+      },
+      {
+        "title": "Tiny Music...Songs from the Vatican Gift Shop",
+        "year": 1996,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0260a8e6e611fd351815ae9b11"
+      },
+      {
+        "title": "No. 4",
+        "year": 1999,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02591dba0385e1ee1059aa1e6f"
+      },
+      {
+        "title": "Shangri-LA DEE DA",
+        "year": 2001,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02fc048a36f3c457be985beb97"
+      },
+      {
+        "title": "Stone Temple Pilots",
+        "year": 2010,
+        "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02b96c3d2d80a287036ecfcc63"
+      },
+      {
+        "title": "Stone Temple Pilots (2018)",
+        "year": 2018,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02fc13eb1eb1f80d759731ef15"
+      },
+      {
+        "title": "Perdida",
+        "year": 2020,
+        "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02615932ac1492d54ad3f1db13"
+      }
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/intl-ko/artist/2UazAtjfzqBF0Nho2awK4z",
+      "rym": "https://rateyourmusic.com/artist/stone-temple-pilots",
+      "wikipedia": "https://en.wikipedia.org/wiki/Stone_Temple_Pilots",
+      "youtube": "https://www.youtube.com/@stptv/videos"
+    }
   }
 ]
