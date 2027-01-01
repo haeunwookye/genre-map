@@ -381,6 +381,7 @@
     {
       "id": "alternative",
       "name": "Alternative",
+      "side": "left",
       "desc": "",
       "children": [
         {
