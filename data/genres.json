@@ -249,7 +249,10 @@
                 {
                   "id": "groove-metal",
                   "name": "Groove Metal",
-                  "desc": ""
+                  "desc": "",
+                  "alsoUnder": [
+                    "hardcore-punk"
+                  ]
                 }
               ]
             },
