@@ -238,7 +238,14 @@
         {
           "id": "progressive-metal",
           "name": "Progressive Metal",
-          "desc": ""
+          "desc": "",
+          "children": [
+            {
+              "id": "extreme-progressive-metal",
+              "name": "Extreme Progressive Metal",
+              "desc": ""
+            }
+          ]
         },
         {
           "id": "alternative-metal",
