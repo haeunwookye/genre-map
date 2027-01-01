@@ -218,6 +218,11 @@
               "id": "power-metal",
               "name": "Power Metal",
               "desc": ""
+            },
+            {
+              "id": "neoclassical-metal",
+              "name": "Neoclassical Metal",
+              "desc": ""
             }
           ]
         },
