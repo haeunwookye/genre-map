@@ -206,7 +206,14 @@
         {
           "id": "extreme-metal",
           "name": "Extreme Metal",
-          "desc": ""
+          "desc": "",
+          "children": [
+            {
+              "id": "trash-metal",
+              "name": "Trash Metal",
+              "desc": ""
+            }
+          ]
         },
         {
           "id": "progressive-metal",
