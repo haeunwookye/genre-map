@@ -200,6 +200,11 @@
               "id": "glam-metal",
               "name": "Glam Metal",
               "desc": ""
+            },
+            {
+              "id": "doom-metal",
+              "name": "Doom Metal",
+              "desc": ""
             }
           ]
         },
