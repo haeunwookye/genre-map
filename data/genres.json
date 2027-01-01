@@ -228,7 +228,10 @@
             {
               "id": "gothic-metal",
               "name": "Gothic Metal",
-              "desc": ""
+              "desc": "",
+              "alsoUnder": [
+                "gothic-rock"
+              ]
             }
           ]
         },
