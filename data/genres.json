@@ -245,6 +245,11 @@
                   "id": "melodic-death-metal",
                   "name": "Melodic Death Metal",
                   "desc": ""
+                },
+                {
+                  "id": "groove-metal",
+                  "name": "Groove Metal",
+                  "desc": ""
                 }
               ]
             },
