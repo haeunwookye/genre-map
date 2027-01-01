@@ -224,6 +224,11 @@
               "id": "black-metal",
               "name": "Black Metal",
               "desc": ""
+            },
+            {
+              "id": "gothic-metal",
+              "name": "Gothic Metal",
+              "desc": ""
             }
           ]
         },
