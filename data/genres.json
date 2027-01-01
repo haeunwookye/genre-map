@@ -235,6 +235,11 @@
                   "id": "death-metal",
                   "name": "Death Metal",
                   "desc": ""
+                },
+                {
+                  "id": "melodic-death-metal",
+                  "name": "Melodic Death Metal",
+                  "desc": ""
                 }
               ]
             },
