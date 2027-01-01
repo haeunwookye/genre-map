@@ -211,7 +211,14 @@
             {
               "id": "trash-metal",
               "name": "Thrash Metal",
-              "desc": ""
+              "desc": "",
+              "children": [
+                {
+                  "id": "death-metal",
+                  "name": "Death Metal",
+                  "desc": ""
+                }
+              ]
             },
             {
               "id": "black-metal",
