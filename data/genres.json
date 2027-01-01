@@ -212,6 +212,11 @@
               "id": "trash-metal",
               "name": "Trash Metal",
               "desc": ""
+            },
+            {
+              "id": "black-metal",
+              "name": "Black Metal",
+              "desc": ""
             }
           ]
         },
