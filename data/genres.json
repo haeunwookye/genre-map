@@ -213,6 +213,11 @@
               "id": "nwobhm",
               "name": "NWOBHM",
               "desc": ""
+            },
+            {
+              "id": "power-metal",
+              "name": "Power Metal",
+              "desc": ""
             }
           ]
         },
