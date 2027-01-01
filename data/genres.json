@@ -299,6 +299,11 @@
               "desc": ""
             }
           ]
+        },
+        {
+          "id": "symphonic-metal",
+          "name": "Symphonic Metal",
+          "desc": ""
         }
       ]
     },
